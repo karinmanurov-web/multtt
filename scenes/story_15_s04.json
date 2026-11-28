@@ -1,0 +1,576 @@
+{
+ "id": "story_15_s04",
+ "start": {
+  "location": "field",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": -300,
+    "face": "right"
+   },
+   "bld": {
+    "x": -400,
+    "face": "right"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "hill",
+   "prop": "hill",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "house",
+   "prop": "hs_house",
+   "x": 0,
+   "y": 730,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "dstep",
+   "prop": "door_step",
+   "x": 1190,
+   "y": 730,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 500,
+   "y": 930,
+   "zoom": 0.5,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "st",
+   "prop": "st_C3",
+   "x": -212,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n09",
+   "t": 0.3
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 0.0,
+   "id": "cl",
+   "prop": "storm_cloud",
+   "x": -300,
+   "y": -120,
+   "layer": "front",
+   "scale": 1.5
+  },
+  {
+   "do": "move",
+   "with": "n09",
+   "gap": 0.05,
+   "id": "cl",
+   "x": 900,
+   "dur": 1.4,
+   "ease": "easeOut"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 0.8,
+   "id": "rn0",
+   "prop": "rain",
+   "x": -1080,
+   "y": 0,
+   "layer": "front"
+  },
+  {
+   "do": "remove",
+   "with": "n09",
+   "gap": 3.0,
+   "id": "rn0"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 0.8,
+   "id": "rn1",
+   "prop": "rain",
+   "x": 0,
+   "y": 0,
+   "layer": "front"
+  },
+  {
+   "do": "remove",
+   "with": "n09",
+   "gap": 3.0,
+   "id": "rn1"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 0.8,
+   "id": "rn2",
+   "prop": "rain",
+   "x": 1080,
+   "y": 0,
+   "layer": "front"
+  },
+  {
+   "do": "remove",
+   "with": "n09",
+   "gap": 3.0,
+   "id": "rn2"
+  },
+  {
+   "do": "remove",
+   "with": "n09",
+   "gap": 3.1,
+   "id": "cl"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 3.0,
+   "id": "mb0",
+   "prop": "mud_ball",
+   "x": 840,
+   "y": 530,
+   "layer": "front"
+  },
+  {
+   "do": "move",
+   "with": "n09",
+   "gap": 3.02,
+   "id": "mb0",
+   "x": 16.0,
+   "y": 1120.0,
+   "dur": 0.6,
+   "ease": "easeIn"
+  },
+  {
+   "do": "remove",
+   "with": "n09",
+   "gap": 3.62,
+   "id": "mb0"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 3.62,
+   "id": "mh0",
+   "prop": "mud_heap",
+   "x": 16.0,
+   "y": 1120.0,
+   "layer": "front"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 3.35,
+   "id": "mb1",
+   "prop": "mud_ball",
+   "x": 870,
+   "y": 530,
+   "layer": "front"
+  },
+  {
+   "do": "move",
+   "with": "n09",
+   "gap": 3.37,
+   "id": "mb1",
+   "x": 304.0,
+   "y": 990.0,
+   "dur": 0.6,
+   "ease": "easeIn"
+  },
+  {
+   "do": "remove",
+   "with": "n09",
+   "gap": 3.97,
+   "id": "mb1"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 3.97,
+   "id": "mh1",
+   "prop": "mud_heap",
+   "x": 304.0,
+   "y": 990.0,
+   "layer": "front"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 3.7,
+   "id": "mb2",
+   "prop": "mud_ball",
+   "x": 900,
+   "y": 530,
+   "layer": "front"
+  },
+  {
+   "do": "move",
+   "with": "n09",
+   "gap": 3.72,
+   "id": "mb2",
+   "x": 592.0,
+   "y": 860.0,
+   "dur": 0.6,
+   "ease": "easeIn"
+  },
+  {
+   "do": "remove",
+   "with": "n09",
+   "gap": 4.32,
+   "id": "mb2"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 4.32,
+   "id": "mh2",
+   "prop": "mud_heap",
+   "x": 592.0,
+   "y": 860.0,
+   "layer": "front"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 4.05,
+   "id": "mb3",
+   "prop": "mud_ball",
+   "x": 930,
+   "y": 530,
+   "layer": "front"
+  },
+  {
+   "do": "move",
+   "with": "n09",
+   "gap": 4.069999999999999,
+   "id": "mb3",
+   "x": -170.0,
+   "y": 1185.0,
+   "dur": 0.6,
+   "ease": "easeIn"
+  },
+  {
+   "do": "remove",
+   "with": "n09",
+   "gap": 4.67,
+   "id": "mb3"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 4.67,
+   "id": "mh3",
+   "prop": "mud_heap",
+   "x": -170.0,
+   "y": 1185.0,
+   "layer": "front"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 4.4,
+   "id": "mb4",
+   "prop": "mud_ball",
+   "x": 960,
+   "y": 530,
+   "layer": "front"
+  },
+  {
+   "do": "move",
+   "with": "n09",
+   "gap": 4.42,
+   "id": "mb4",
+   "x": 304.0,
+   "y": 990.0,
+   "dur": 0.6,
+   "ease": "easeIn"
+  },
+  {
+   "do": "remove",
+   "with": "n09",
+   "gap": 5.0200000000000005,
+   "id": "mb4"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 5.0200000000000005,
+   "id": "mh4",
+   "prop": "mud_heap",
+   "x": 304.0,
+   "y": 990.0,
+   "layer": "front"
+  },
+  {
+   "do": "spawn",
+   "with": "n09",
+   "gap": 3.5,
+   "id": "sh1",
+   "prop": "snd_shlep",
+   "x": 300,
+   "y": 500,
+   "layer": "front",
+   "scale": 1.4
+  },
+  {
+   "do": "remove",
+   "with": "n09",
+   "gap": 4.4,
+   "id": "sh1"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n10",
+   "after": "n09",
+   "gap": 0.25
+  },
+  {
+   "do": "walk",
+   "with": "n10",
+   "gap": 0.0,
+   "who": "bld",
+   "x": -300,
+   "y": 0,
+   "dur": 0.9
+  },
+  {
+   "do": "give",
+   "with": "n10",
+   "gap": 0.0,
+   "who": "bld",
+   "id": "sv",
+   "prop": "shovel"
+  },
+  {
+   "do": "pose",
+   "with": "n10",
+   "gap": 0.9,
+   "who": "bld",
+   "pose": "rake",
+   "dur": 1.4
+  },
+  {
+   "do": "remove",
+   "with": "n10",
+   "gap": 0.6,
+   "id": "mh0"
+  },
+  {
+   "do": "remove",
+   "with": "n10",
+   "gap": 0.8999999999999999,
+   "id": "mh1"
+  },
+  {
+   "do": "remove",
+   "with": "n10",
+   "gap": 1.2,
+   "id": "mh2"
+  },
+  {
+   "do": "remove",
+   "with": "n10",
+   "gap": 1.5,
+   "id": "mh3"
+  },
+  {
+   "do": "stow",
+   "with": "n10",
+   "gap": 2.0,
+   "id": "sv"
+  },
+  {
+   "do": "give",
+   "with": "n10",
+   "gap": 2.05,
+   "who": "bld",
+   "id": "hm",
+   "prop": "hammer"
+  },
+  {
+   "do": "pose",
+   "with": "n10",
+   "gap": 2.1,
+   "who": "bld",
+   "pose": "hammer",
+   "dur": 1.8
+  },
+  {
+   "do": "spawn",
+   "with": "n10",
+   "gap": 2.3,
+   "id": "wall",
+   "prop": "ret_wall",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "do": "fx",
+   "with": "n10",
+   "gap": 2.3,
+   "kind": "dust",
+   "x": 600,
+   "y": 1000,
+   "dur": 0.8
+  },
+  {
+   "do": "fx",
+   "with": "n10",
+   "gap": 2.5,
+   "kind": "dust",
+   "x": 760,
+   "y": 780,
+   "dur": 0.8
+  },
+  {
+   "do": "spawn",
+   "with": "n10",
+   "gap": 2.5,
+   "id": "sw1",
+   "prop": "snd_tuk",
+   "x": 640,
+   "y": 560,
+   "layer": "front",
+   "scale": 1.4
+  },
+  {
+   "do": "remove",
+   "with": "n10",
+   "gap": 3.6,
+   "id": "sw1"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n11",
+   "after": "n10",
+   "gap": 0.25
+  },
+  {
+   "do": "inset",
+   "with": "n11",
+   "gap": 0.2,
+   "id": "ia",
+   "prop": "aer_w",
+   "x": 560,
+   "y": -120,
+   "scale": 2.2,
+   "dur": 3.2
+  },
+  {
+   "do": "emote",
+   "with": "n11",
+   "gap": 0.4,
+   "who": "eng",
+   "emotion": "surprised",
+   "dur": 1.5
+  },
+  {
+   "do": "inset",
+   "with": "n11",
+   "gap": 3.6,
+   "id": "ib",
+   "prop": "aer_w2",
+   "x": 560,
+   "y": -120,
+   "scale": 2.2,
+   "dur": 2.4
+  },
+  {
+   "do": "remove",
+   "with": "n11",
+   "gap": 3.7,
+   "id": "st"
+  },
+  {
+   "do": "pop",
+   "with": "n11",
+   "gap": 3.7,
+   "id": "st2",
+   "prop": "st_D",
+   "x": -360,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "do": "spawn",
+   "with": "n11",
+   "gap": 3.8000000000000003,
+   "id": "xst2",
+   "prop": "snd_bum",
+   "x": -60,
+   "y": 850,
+   "layer": "front",
+   "scale": 1.3
+  },
+  {
+   "do": "remove",
+   "with": "n11",
+   "gap": 4.7,
+   "id": "xst2"
+  },
+  {
+   "do": "walk",
+   "with": "n11",
+   "gap": 3.7,
+   "who": "eng",
+   "x": -470,
+   "y": 0,
+   "dur": 0.8
+  },
+  {
+   "do": "walk",
+   "with": "n11",
+   "gap": 3.7,
+   "who": "bld",
+   "x": -560,
+   "y": 0,
+   "dur": 0.8
+  },
+  {
+   "do": "pose",
+   "with": "n11",
+   "gap": 4.6,
+   "who": "eng",
+   "pose": "facepalm",
+   "dur": 2.0
+  },
+  {
+   "do": "emote",
+   "after": "n11",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

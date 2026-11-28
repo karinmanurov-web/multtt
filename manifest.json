@@ -1,932 +1,1004 @@
 {
-  "scenes": [
-    {
-      "id": "demo_01",
-      "title": "Демо 1: чертёж и рулетка (стройка → магазин)",
-      "file": "scenes/demo_01.json",
-      "langs": {
-        "ru": "lang/demo_01.ru.json",
-        "en": "lang/demo_01.en.json"
-      }
-    },
-    {
-      "id": "demo_02",
-      "title": "Демо 2: подпись в прорабской",
-      "file": "scenes/demo_02.json",
-      "langs": {
-        "ru": "lang/demo_02.ru.json",
-        "en": "lang/demo_02.en.json"
-      }
-    },
-    {
-      "id": "demo_03",
-      "title": "Демо 3: принтер (цепочка раздражителей, массовка, акценты)",
-      "file": "scenes/demo_03.json",
-      "langs": {
-        "ru": "lang/demo_03.ru.json",
-        "en": "lang/demo_03.en.json"
-      }
-    },
-    {
-      "id": "ep01_s01",
-      "title": "Изм. №10 · s01 · Стена готова",
-      "file": "scenes/ep01_s01.json",
-      "langs": {
-        "ru": "lang/ep01.ru.json"
-      }
-    },
-    {
-      "id": "ep01_s02",
-      "title": "Изм. №10 · s02 · Окно сдвинулось",
-      "file": "scenes/ep01_s02.json",
-      "langs": {
-        "ru": "lang/ep01.ru.json"
-      }
-    },
-    {
-      "id": "ep01_s03",
-      "title": "Изм. №10 · s03 · Фото для отчёта",
-      "file": "scenes/ep01_s03.json",
-      "langs": {
-        "ru": "lang/ep01.ru.json"
-      }
-    },
-    {
-      "id": "ep01_s04",
-      "title": "Изм. №10 · s04 · Одиннадцатое",
-      "file": "scenes/ep01_s04.json",
-      "langs": {
-        "ru": "lang/ep01.ru.json"
-      }
-    },
-    {
-      "id": "demo_04",
-      "title": "Демо 4: три толчка и пролитый кофе",
-      "file": "scenes/demo_04.json",
-      "langs": {
-        "ru": "lang/demo_04.ru.json"
-      }
-    },
-    {
-      "id": "demo_05",
-      "title": "Демо 5: перфоратор",
-      "file": "scenes/demo_05.json",
-      "langs": {
-        "ru": "lang/demo_05.ru.json"
-      }
-    },
-    {
-      "id": "demo_09",
-      "title": "Демо 9: Архитекторша",
-      "file": "scenes/demo_09.json",
-      "langs": {
-        "ru": "lang/demo_09.ru.json"
-      }
-    },
-    {
-      "id": "demo_10",
-      "title": "Демо 10 · Сметчица (жена Строителя)",
-      "file": "scenes/demo_10.json",
-      "langs": {
-        "ru": "lang/demo_10.ru.json"
-      }
-    },
-    {
-      "id": "insert",
-      "title": "Ракурс · предметный кадр",
-      "file": "scenes/insert.json",
-      "langs": {
-        "ru": "lang/insert.ru.json"
-      }
-    },
-    {
-      "id": "blueprint_pov",
-      "title": "Ракурс · чертёж от первого лица",
-      "file": "scenes/blueprint_pov.json",
-      "langs": {
-        "ru": "lang/blueprint_pov.ru.json"
-      }
-    },
-    {
-      "id": "demo_06",
-      "title": "Демо 6: ракурсы и портретная камера",
-      "file": "scenes/demo_06.json",
-      "langs": {
-        "ru": "lang/demo_06.ru.json",
-        "en": "lang/demo_06.en.json"
-      }
-    },
-    {
-      "id": "demo_07",
-      "title": "Демо 7: углы героев (спиной, три четверти в портрете)",
-      "file": "scenes/demo_07.json",
-      "langs": {
-        "ru": "lang/demo_07.ru.json",
-        "en": "lang/demo_07.en.json"
-      }
-    },
-    {
-      "id": "demo_08",
-      "title": "Демо 8: камера за спинами (герои меняются местами)",
-      "file": "scenes/demo_08.json",
-      "langs": {
-        "ru": "lang/demo_08.ru.json",
-        "en": "lang/demo_08.en.json"
-      }
-    },
-    {
-      "id": "story_03_s01",
-      "title": "Сюжет №3 · Полка · s01",
-      "file": "scenes/story_03_s01.json",
-      "langs": {
-        "ru": "lang/story_03.ru.json",
-        "de": "lang/story_03.de.json",
-        "es": "lang/story_03.es.json",
-        "pl": "lang/story_03.pl.json"
-      }
-    },
-    {
-      "id": "story_03_s02",
-      "title": "Сюжет №3 · Полка · s02",
-      "file": "scenes/story_03_s02.json",
-      "langs": {
-        "ru": "lang/story_03.ru.json",
-        "de": "lang/story_03.de.json",
-        "es": "lang/story_03.es.json",
-        "pl": "lang/story_03.pl.json"
-      }
-    },
-    {
-      "id": "story_03_s03",
-      "title": "Сюжет №3 · Полка · s03",
-      "file": "scenes/story_03_s03.json",
-      "langs": {
-        "ru": "lang/story_03.ru.json",
-        "de": "lang/story_03.de.json",
-        "es": "lang/story_03.es.json",
-        "pl": "lang/story_03.pl.json"
-      }
-    },
-    {
-      "id": "story_03_s03_1",
-      "title": "Сюжет №3 · s03.1 · Лишние детали",
-      "file": "scenes/story_03_s03_1.json",
-      "langs": {
-        "ru": "lang/story_03.ru.json",
-        "de": "lang/story_03.de.json",
-        "es": "lang/story_03.es.json",
-        "pl": "lang/story_03.pl.json"
-      }
-    },
-    {
-      "id": "story_03_s04",
-      "title": "Сюжет №3 · Полка · s04",
-      "file": "scenes/story_03_s04.json",
-      "langs": {
-        "ru": "lang/story_03.ru.json",
-        "de": "lang/story_03.de.json",
-        "es": "lang/story_03.es.json",
-        "pl": "lang/story_03.pl.json"
-      }
-    },
-    {
-      "id": "story_04_s01",
-      "title": "Сюжет №4 · Кран · s01 · Рабочий день",
-      "file": "scenes/story_04_s01.json",
-      "langs": {
-        "ru": "lang/story_04.ru.json",
-        "de": "lang/story_04.de.json",
-        "es": "lang/story_04.es.json",
-        "pl": "lang/story_04.pl.json"
-      }
-    },
-    {
-      "id": "story_04_s02",
-      "title": "Сюжет №4 · Кран · s02 · Чай",
-      "file": "scenes/story_04_s02.json",
-      "langs": {
-        "ru": "lang/story_04.ru.json",
-        "de": "lang/story_04.de.json",
-        "es": "lang/story_04.es.json",
-        "pl": "lang/story_04.pl.json"
-      }
-    },
-    {
-      "id": "story_04_s03",
-      "title": "Сюжет №4 · Кран · s03 · Аварийное перекрытие",
-      "file": "scenes/story_04_s03.json",
-      "langs": {
-        "ru": "lang/story_04.ru.json",
-        "de": "lang/story_04.de.json",
-        "es": "lang/story_04.es.json",
-        "pl": "lang/story_04.pl.json"
-      }
-    },
-    {
-      "id": "story_04_s04",
-      "title": "Сюжет №4 · Кран · s04 · Инструкция из интернета",
-      "file": "scenes/story_04_s04.json",
-      "langs": {
-        "ru": "lang/story_04.ru.json",
-        "de": "lang/story_04.de.json",
-        "es": "lang/story_04.es.json",
-        "pl": "lang/story_04.pl.json"
-      }
-    },
-    {
-      "id": "story_04_s05",
-      "title": "Сюжет №4 · Кран · s05 · Возвращение к работе",
-      "file": "scenes/story_04_s05.json",
-      "langs": {
-        "ru": "lang/story_04.ru.json",
-        "de": "lang/story_04.de.json",
-        "es": "lang/story_04.es.json",
-        "pl": "lang/story_04.pl.json"
-      }
-    },
-    {
-      "id": "story_04_s06",
-      "title": "Сюжет №4 · Кран · s06 · Финал",
-      "file": "scenes/story_04_s06.json",
-      "langs": {
-        "ru": "lang/story_04.ru.json",
-        "de": "lang/story_04.de.json",
-        "es": "lang/story_04.es.json",
-        "pl": "lang/story_04.pl.json"
-      }
-    },
-    {
-      "id": "story_05_s01",
-      "title": "Сюжет №5 · Дорога · s01 · Трава высокая",
-      "file": "scenes/story_05_s01.json",
-      "langs": {
-        "ru": "lang/story_05.ru.json",
-        "de": "lang/story_05.de.json",
-        "es": "lang/story_05.es.json",
-        "pl": "lang/story_05.pl.json"
-      }
-    },
-    {
-      "id": "story_05_s02",
-      "title": "Сюжет №5 · Дорога · s02 · Путь большой",
-      "file": "scenes/story_05_s02.json",
-      "langs": {
-        "ru": "lang/story_05.ru.json",
-        "de": "lang/story_05.de.json",
-        "es": "lang/story_05.es.json",
-        "pl": "lang/story_05.pl.json"
-      }
-    },
-    {
-      "id": "story_05_s03",
-      "title": "Сюжет №5 · Дорога · s03 · Трава снова выросла",
-      "file": "scenes/story_05_s03.json",
-      "langs": {
-        "ru": "lang/story_05.ru.json",
-        "de": "lang/story_05.de.json",
-        "es": "lang/story_05.es.json",
-        "pl": "lang/story_05.pl.json"
-      }
-    },
-    {
-      "id": "story_05_s04",
-      "title": "Сюжет №5 · Дорога · s04 · Бульдозер",
-      "file": "scenes/story_05_s04.json",
-      "langs": {
-        "ru": "lang/story_05.ru.json",
-        "de": "lang/story_05.de.json",
-        "es": "lang/story_05.es.json",
-        "pl": "lang/story_05.pl.json"
-      }
-    },
-    {
-      "id": "story_05_s05",
-      "title": "Сюжет №5 · Дорога · s05 · Дождь",
-      "file": "scenes/story_05_s05.json",
-      "langs": {
-        "ru": "lang/story_05.ru.json",
-        "de": "lang/story_05.de.json",
-        "es": "lang/story_05.es.json",
-        "pl": "lang/story_05.pl.json"
-      }
-    },
-    {
-      "id": "story_05_s06",
-      "title": "Сюжет №5 · Дорога · s06 · Грунтовая дорога",
-      "file": "scenes/story_05_s06.json",
-      "langs": {
-        "ru": "lang/story_05.ru.json",
-        "de": "lang/story_05.de.json",
-        "es": "lang/story_05.es.json",
-        "pl": "lang/story_05.pl.json"
-      }
-    },
-    {
-      "id": "story_05_s07",
-      "title": "Сюжет №5 · Дорога · s07 · По дороге ездят другие",
-      "file": "scenes/story_05_s07.json",
-      "langs": {
-        "ru": "lang/story_05.ru.json",
-        "de": "lang/story_05.de.json",
-        "es": "lang/story_05.es.json",
-        "pl": "lang/story_05.pl.json"
-      }
-    },
-    {
-      "id": "story_05_s08",
-      "title": "Сюжет №5 · Дорога · s08 · Дорогу нужно улучшить",
-      "file": "scenes/story_05_s08.json",
-      "langs": {
-        "ru": "lang/story_05.ru.json",
-        "de": "lang/story_05.de.json",
-        "es": "lang/story_05.es.json",
-        "pl": "lang/story_05.pl.json"
-      }
-    },
-    {
-      "id": "story_05_s09",
-      "title": "Сюжет №5 · Дорога · s09 · Дорога становится трассой",
-      "file": "scenes/story_05_s09.json",
-      "langs": {
-        "ru": "lang/story_05.ru.json",
-        "de": "lang/story_05.de.json",
-        "es": "lang/story_05.es.json",
-        "pl": "lang/story_05.pl.json"
-      }
-    },
-    {
-      "id": "story_05_s10",
-      "title": "Сюжет №5 · Дорога · s10 · Деревня становится городом",
-      "file": "scenes/story_05_s10.json",
-      "langs": {
-        "ru": "lang/story_05.ru.json",
-        "de": "lang/story_05.de.json",
-        "es": "lang/story_05.es.json",
-        "pl": "lang/story_05.pl.json"
-      }
-    },
-    {
-      "id": "story_05_s11",
-      "title": "Сюжет №5 · Дорога · s11 · Почти приехал",
-      "file": "scenes/story_05_s11.json",
-      "langs": {
-        "ru": "lang/story_05.ru.json",
-        "de": "lang/story_05.de.json",
-        "es": "lang/story_05.es.json",
-        "pl": "lang/story_05.pl.json"
-      }
-    },
-    {
-      "id": "story_06_s01",
-      "title": "Сюжет №6 · Пол · s01 · Заливка",
-      "file": "scenes/story_06_s01.json",
-      "langs": {
-        "ru": "lang/story_06.ru.json"
-      }
-    },
-    {
-      "id": "story_06_s02",
-      "title": "Сюжет №6 · Пол · s02 · Дверь не открывается",
-      "file": "scenes/story_06_s02.json",
-      "langs": {
-        "ru": "lang/story_06.ru.json"
-      }
-    },
-    {
-      "id": "story_06_s03",
-      "title": "Сюжет №6 · Пол · s03 · Подрезаем дверь",
-      "file": "scenes/story_06_s03.json",
-      "langs": {
-        "ru": "lang/story_06.ru.json"
-      }
-    },
-    {
-      "id": "story_06_s04",
-      "title": "Сюжет №6 · Пол · s04 · Потолок ниже",
-      "file": "scenes/story_06_s04.json",
-      "langs": {
-        "ru": "lang/story_06.ru.json"
-      }
-    },
-    {
-      "id": "story_06_s05",
-      "title": "Сюжет №6 · Пол · s05 · Взгляд",
-      "file": "scenes/story_06_s05.json",
-      "langs": {
-        "ru": "lang/story_06.ru.json"
-      }
-    },
-    {
-      "id": "story_07_s01",
-      "title": "Сюжет №7 · Забор · s01 · Ведро",
-      "file": "scenes/story_07_s01.json",
-      "langs": {
-        "ru": "lang/story_07.ru.json"
-      }
-    },
-    {
-      "id": "story_07_s02",
-      "title": "Сюжет №7 · Забор · s02 · Краска кончилась",
-      "file": "scenes/story_07_s02.json",
-      "langs": {
-        "ru": "lang/story_07.ru.json"
-      }
-    },
-    {
-      "id": "story_07_s03",
-      "title": "Сюжет №7 · Забор · s03 · Облупилось",
-      "file": "scenes/story_07_s03.json",
-      "langs": {
-        "ru": "lang/story_07.ru.json"
-      }
-    },
-    {
-      "id": "story_07_s04",
-      "title": "Сюжет №7 · Забор · s04 · Заново",
-      "file": "scenes/story_07_s04.json",
-      "langs": {
-        "ru": "lang/story_07.ru.json"
-      }
-    },
-    {
-      "id": "story_07_s05",
-      "title": "Сюжет №7 · Забор · s05 · Взгляд",
-      "file": "scenes/story_07_s05.json",
-      "langs": {
-        "ru": "lang/story_07.ru.json"
-      }
-    },
-    {
-      "id": "story_08_s01",
-      "title": "Сюжет №8 · Мост · s01 · Камни",
-      "file": "scenes/story_08_s01.json",
-      "langs": {
-        "ru": "lang/story_08.ru.json"
-      }
-    },
-    {
-      "id": "story_08_s02",
-      "title": "Сюжет №8 · Мост · s02 · Бревно",
-      "file": "scenes/story_08_s02.json",
-      "langs": {
-        "ru": "lang/story_08.ru.json"
-      }
-    },
-    {
-      "id": "story_08_s03",
-      "title": "Сюжет №8 · Мост · s03 · Очередь",
-      "file": "scenes/story_08_s03.json",
-      "langs": {
-        "ru": "lang/story_08.ru.json"
-      }
-    },
-    {
-      "id": "story_08_s04",
-      "title": "Сюжет №8 · Мост · s04 · Шире",
-      "file": "scenes/story_08_s04.json",
-      "langs": {
-        "ru": "lang/story_08.ru.json"
-      }
-    },
-    {
-      "id": "story_08_s05",
-      "title": "Сюжет №8 · Мост · s05 · Телега",
-      "file": "scenes/story_08_s05.json",
-      "langs": {
-        "ru": "lang/story_08.ru.json"
-      }
-    },
-    {
-      "id": "story_08_s06",
-      "title": "Сюжет №8 · Мост · s06 · Опоры",
-      "file": "scenes/story_08_s06.json",
-      "langs": {
-        "ru": "lang/story_08.ru.json"
-      }
-    },
-    {
-      "id": "story_08_s07",
-      "title": "Сюжет №8 · Мост · s07 · Пробка",
-      "file": "scenes/story_08_s07.json",
-      "langs": {
-        "ru": "lang/story_08.ru.json"
-      }
-    },
-    {
-      "id": "story_08_s08",
-      "title": "Сюжет №8 · Мост · s08 · Шире и шире",
-      "file": "scenes/story_08_s08.json",
-      "langs": {
-        "ru": "lang/story_08.ru.json"
-      }
-    },
-    {
-      "id": "story_08_s09",
-      "title": "Сюжет №8 · Мост · s09 · Полноценный мост",
-      "file": "scenes/story_08_s09.json",
-      "langs": {
-        "ru": "lang/story_08.ru.json"
-      }
-    },
-    {
-      "id": "story_08_s10",
-      "title": "Сюжет №8 · Мост · s10 · Финал",
-      "file": "scenes/story_08_s10.json",
-      "langs": {
-        "ru": "lang/story_08.ru.json"
-      }
-    },
-    {
-      "id": "story_09_s01",
-      "title": "Сюжет №9 · Отопление · s01 · Осень",
-      "file": "scenes/story_09_s01.json",
-      "langs": {
-        "ru": "lang/story_09.ru.json"
-      }
-    },
-    {
-      "id": "story_09_s02",
-      "title": "Сюжет №9 · Отопление · s02 · Закономерность",
-      "file": "scenes/story_09_s02.json",
-      "langs": {
-        "ru": "lang/story_09.ru.json"
-      }
-    },
-    {
-      "id": "story_09_s03",
-      "title": "Сюжет №9 · Отопление · s03 · Кастрюли",
-      "file": "scenes/story_09_s03.json",
-      "langs": {
-        "ru": "lang/story_09.ru.json"
-      }
-    },
-    {
-      "id": "story_09_s04",
-      "title": "Сюжет №9 · Отопление · s04 · Счёт",
-      "file": "scenes/story_09_s04.json",
-      "langs": {
-        "ru": "lang/story_09.ru.json"
-      }
-    },
-    {
-      "id": "story_09_s05",
-      "title": "Сюжет №9 · Отопление · s05 · Костёр",
-      "file": "scenes/story_09_s05.json",
-      "langs": {
-        "ru": "lang/story_09.ru.json"
-      }
-    },
-    {
-      "id": "story_09_s06",
-      "title": "Сюжет №9 · Отопление · s06 · Печь",
-      "file": "scenes/story_09_s06.json",
-      "langs": {
-        "ru": "lang/story_09.ru.json"
-      }
-    },
-    {
-      "id": "story_09_s07",
-      "title": "Сюжет №9 · Отопление · s07 · Холодная гостиная",
-      "file": "scenes/story_09_s07.json",
-      "langs": {
-        "ru": "lang/story_09.ru.json"
-      }
-    },
-    {
-      "id": "story_09_s08",
-      "title": "Сюжет №9 · Отопление · s08 · Трубы",
-      "file": "scenes/story_09_s08.json",
-      "langs": {
-        "ru": "lang/story_09.ru.json"
-      }
-    },
-    {
-      "id": "story_09_s09",
-      "title": "Сюжет №9 · Отопление · s09 · Первый этаж",
-      "file": "scenes/story_09_s09.json",
-      "langs": {
-        "ru": "lang/story_09.ru.json"
-      }
-    },
-    {
-      "id": "story_09_s10",
-      "title": "Сюжет №9 · Отопление · s10 · Не останавливаться",
-      "file": "scenes/story_09_s10.json",
-      "langs": {
-        "ru": "lang/story_09.ru.json"
-      }
-    },
-    {
-      "id": "story_09_s11",
-      "title": "Сюжет №9 · Отопление · s11 · Полноценное отопление",
-      "file": "scenes/story_09_s11.json",
-      "langs": {
-        "ru": "lang/story_09.ru.json"
-      }
-    },
-    {
-      "id": "story_09_s12",
-      "title": "Сюжет №9 · Отопление · s12 · Финал",
-      "file": "scenes/story_09_s12.json",
-      "langs": {
-        "ru": "lang/story_09.ru.json"
-      }
-    },
-    {
-      "id": "story_10_s01",
-      "title": "Сюжет №10 · Хотел поспать · s01 · Тишина",
-      "file": "scenes/story_10_s01.json",
-      "langs": {
-        "ru": "lang/story_10.ru.json"
-      }
-    },
-    {
-      "id": "story_10_s02",
-      "title": "Сюжет №10 · Хотел поспать · s02 · Кап-кап",
-      "file": "scenes/story_10_s02.json",
-      "langs": {
-        "ru": "lang/story_10.ru.json"
-      }
-    },
-    {
-      "id": "story_10_s03",
-      "title": "Сюжет №10 · Хотел поспать · s03 · Холодильник",
-      "file": "scenes/story_10_s03.json",
-      "langs": {
-        "ru": "lang/story_10.ru.json"
-      }
-    },
-    {
-      "id": "story_10_s04",
-      "title": "Сюжет №10 · Хотел поспать · s04 · Отопление",
-      "file": "scenes/story_10_s04.json",
-      "langs": {
-        "ru": "lang/story_10.ru.json"
-      }
-    },
-    {
-      "id": "story_10_s05",
-      "title": "Сюжет №10 · Хотел поспать · s05 · Насос",
-      "file": "scenes/story_10_s05.json",
-      "langs": {
-        "ru": "lang/story_10.ru.json"
-      }
-    },
-    {
-      "id": "story_10_s06",
-      "title": "Сюжет №10 · Хотел поспать · s06 · Участок",
-      "file": "scenes/story_10_s06.json",
-      "langs": {
-        "ru": "lang/story_10.ru.json"
-      }
-    },
-    {
-      "id": "story_10_s07",
-      "title": "Сюжет №10 · Хотел поспать · s07 · Ветер",
-      "file": "scenes/story_10_s07.json",
-      "langs": {
-        "ru": "lang/story_10.ru.json"
-      }
-    },
-    {
-      "id": "story_10_s08",
-      "title": "Сюжет №10 · Хотел поспать · s08 · Полная тишина",
-      "file": "scenes/story_10_s08.json",
-      "langs": {
-        "ru": "lang/story_10.ru.json"
-      }
-    },
-    {
-      "id": "story_10_s09",
-      "title": "Сюжет №10 · Хотел поспать · s09 · Финал",
-      "file": "scenes/story_10_s09.json",
-      "langs": {
-        "ru": "lang/story_10.ru.json"
-      }
-    },
-    {
-      "id": "story_11_s01",
-      "title": "Сюжет №11 · Небольшие изменения · s01 · Идеальный проект",
-      "file": "scenes/story_11_s01.json",
-      "langs": {
-        "ru": "lang/story_11.ru.json"
-      }
-    },
-    {
-      "id": "story_11_s02",
-      "title": "Сюжет №11 · Небольшие изменения · s02 · Небольшие изменения",
-      "file": "scenes/story_11_s02.json",
-      "langs": {
-        "ru": "lang/story_11.ru.json"
-      }
-    },
-    {
-      "id": "story_11_s03",
-      "title": "Сюжет №11 · Небольшие изменения · s03 · Архитекторша",
-      "file": "scenes/story_11_s03.json",
-      "langs": {
-        "ru": "lang/story_11.ru.json"
-      }
-    },
-    {
-      "id": "story_11_s04",
-      "title": "Сюжет №11 · Небольшие изменения · s04 · Геология",
-      "file": "scenes/story_11_s04.json",
-      "langs": {
-        "ru": "lang/story_11.ru.json"
-      }
-    },
-    {
-      "id": "story_11_s05",
-      "title": "Сюжет №11 · Небольшие изменения · s05 · Размеры",
-      "file": "scenes/story_11_s05.json",
-      "langs": {
-        "ru": "lang/story_11.ru.json"
-      }
-    },
-    {
-      "id": "story_11_s06",
-      "title": "Сюжет №11 · Небольшие изменения · s06 · Парящий дом",
-      "file": "scenes/story_11_s06.json",
-      "langs": {
-        "ru": "lang/story_11.ru.json"
-      }
-    },
-    {
-      "id": "story_11_s07",
-      "title": "Сюжет №11 · Небольшие изменения · s07 · Сроки",
-      "file": "scenes/story_11_s07.json",
-      "langs": {
-        "ru": "lang/story_11.ru.json"
-      }
-    },
-    {
-      "id": "story_11_s08",
-      "title": "Сюжет №11 · Небольшие изменения · s08 · Последнее изменение",
-      "file": "scenes/story_11_s08.json",
-      "langs": {
-        "ru": "lang/story_11.ru.json"
-      }
-    },
-    {
-      "id": "story_11_s09",
-      "title": "Сюжет №11 · Небольшие изменения · s09 · Результат",
-      "file": "scenes/story_11_s09.json",
-      "langs": {
-        "ru": "lang/story_11.ru.json"
-      }
-    },
-    {
-      "id": "story_12_s01",
-      "title": "Сюжет №12 · Ровная дорога · s01 · Одна маленькая яма",
-      "file": "scenes/story_12_s01.json",
-      "langs": {
-        "ru": "lang/story_12.ru.json"
-      }
-    },
-    {
-      "id": "story_12_s02",
-      "title": "Сюжет №12 · Ровная дорога · s02 · Рядом",
-      "file": "scenes/story_12_s02.json",
-      "langs": {
-        "ru": "lang/story_12.ru.json"
-      }
-    },
-    {
-      "id": "story_12_s03",
-      "title": "Сюжет №12 · Ровная дорога · s03 · Причина",
-      "file": "scenes/story_12_s03.json",
-      "langs": {
-        "ru": "lang/story_12.ru.json"
-      }
-    },
-    {
-      "id": "story_12_s04",
-      "title": "Сюжет №12 · Ровная дорога · s04 · Трубы",
-      "file": "scenes/story_12_s04.json",
-      "langs": {
-        "ru": "lang/story_12.ru.json"
-      }
-    },
-    {
-      "id": "story_12_s05",
-      "title": "Сюжет №12 · Ровная дорога · s05 · Новый асфальт",
-      "file": "scenes/story_12_s05.json",
-      "langs": {
-        "ru": "lang/story_12.ru.json"
-      }
-    },
-    {
-      "id": "story_12_s06",
-      "title": "Сюжет №12 · Ровная дорога · s06 · Укрепление",
-      "file": "scenes/story_12_s06.json",
-      "langs": {
-        "ru": "lang/story_12.ru.json"
-      }
-    },
-    {
-      "id": "story_12_s07",
-      "title": "Сюжет №12 · Ровная дорога · s07 · Идеальная геометрия",
-      "file": "scenes/story_12_s07.json",
-      "langs": {
-        "ru": "lang/story_12.ru.json"
-      }
-    },
-    {
-      "id": "story_12_s08",
-      "title": "Сюжет №12 · Ровная дорога · s08 · Финальная катастрофа",
-      "file": "scenes/story_12_s08.json",
-      "langs": {
-        "ru": "lang/story_12.ru.json"
-      }
-    },
-    {
-      "id": "story_12_s09",
-      "title": "Сюжет №12 · Ровная дорога · s09 · Финал",
-      "file": "scenes/story_12_s09.json",
-      "langs": {
-        "ru": "lang/story_12.ru.json"
-      }
-    },
-    {
-      "id": "story_13_s01",
-      "title": "Сюжет №13 · Небольшая экономия · s01 · Смета",
-      "file": "scenes/story_13_s01.json",
-      "langs": {
-        "ru": "lang/story_13.ru.json"
-      }
-    },
-    {
-      "id": "story_13_s02",
-      "title": "Сюжет №13 · Небольшая экономия · s02 · Экономия на кирпичах",
-      "file": "scenes/story_13_s02.json",
-      "langs": {
-        "ru": "lang/story_13.ru.json"
-      }
-    },
-    {
-      "id": "story_13_s03",
-      "title": "Сюжет №13 · Небольшая экономия · s03 · Экономия на фундаменте",
-      "file": "scenes/story_13_s03.json",
-      "langs": {
-        "ru": "lang/story_13.ru.json"
-      }
-    },
-    {
-      "id": "story_13_s04",
-      "title": "Сюжет №13 · Небольшая экономия · s04 · Экономия на крыше",
-      "file": "scenes/story_13_s04.json",
-      "langs": {
-        "ru": "lang/story_13.ru.json"
-      }
-    },
-    {
-      "id": "story_13_s05",
-      "title": "Сюжет №13 · Небольшая экономия · s05 · Финал",
-      "file": "scenes/story_13_s05.json",
-      "langs": {
-        "ru": "lang/story_13.ru.json"
-      }
-    },
-    {
-      "id": "story_14_s01",
-      "title": "Сюжет №14 · Правило пяти часов · s01 · Пробуждение",
-      "file": "scenes/story_14_s01.json",
-      "langs": {
-        "ru": "lang/story_14.ru.json"
-      }
-    },
-    {
-      "id": "story_14_s02",
-      "title": "Сюжет №14 · Правило пяти часов · s02 · Обед",
-      "file": "scenes/story_14_s02.json",
-      "langs": {
-        "ru": "lang/story_14.ru.json"
-      }
-    },
-    {
-      "id": "story_14_s03",
-      "title": "Сюжет №14 · Правило пяти часов · s03 · Разговор",
-      "file": "scenes/story_14_s03.json",
-      "langs": {
-        "ru": "lang/story_14.ru.json"
-      }
-    },
-    {
-      "id": "story_14_s04",
-      "title": "Сюжет №14 · Правило пяти часов · s04 · Чистка зубов",
-      "file": "scenes/story_14_s04.json",
-      "langs": {
-        "ru": "lang/story_14.ru.json"
-      }
-    },
-    {
-      "id": "story_14_s05",
-      "title": "Сюжет №14 · Правило пяти часов · s05 · Ночь",
-      "file": "scenes/story_14_s05.json",
-      "langs": {
-        "ru": "lang/story_14.ru.json"
-      }
-    }
-  ]
+ "scenes": [
+  {
+   "id": "demo_01",
+   "title": "Демо 1: чертёж и рулетка (стройка → магазин)",
+   "file": "scenes/demo_01.json",
+   "langs": {
+    "ru": "lang/demo_01.ru.json",
+    "en": "lang/demo_01.en.json"
+   }
+  },
+  {
+   "id": "demo_02",
+   "title": "Демо 2: подпись в прорабской",
+   "file": "scenes/demo_02.json",
+   "langs": {
+    "ru": "lang/demo_02.ru.json",
+    "en": "lang/demo_02.en.json"
+   }
+  },
+  {
+   "id": "demo_03",
+   "title": "Демо 3: принтер (цепочка раздражителей, массовка, акценты)",
+   "file": "scenes/demo_03.json",
+   "langs": {
+    "ru": "lang/demo_03.ru.json",
+    "en": "lang/demo_03.en.json"
+   }
+  },
+  {
+   "id": "ep01_s01",
+   "title": "Изм. №10 · s01 · Стена готова",
+   "file": "scenes/ep01_s01.json",
+   "langs": {
+    "ru": "lang/ep01.ru.json"
+   }
+  },
+  {
+   "id": "ep01_s02",
+   "title": "Изм. №10 · s02 · Окно сдвинулось",
+   "file": "scenes/ep01_s02.json",
+   "langs": {
+    "ru": "lang/ep01.ru.json"
+   }
+  },
+  {
+   "id": "ep01_s03",
+   "title": "Изм. №10 · s03 · Фото для отчёта",
+   "file": "scenes/ep01_s03.json",
+   "langs": {
+    "ru": "lang/ep01.ru.json"
+   }
+  },
+  {
+   "id": "ep01_s04",
+   "title": "Изм. №10 · s04 · Одиннадцатое",
+   "file": "scenes/ep01_s04.json",
+   "langs": {
+    "ru": "lang/ep01.ru.json"
+   }
+  },
+  {
+   "id": "demo_04",
+   "title": "Демо 4: три толчка и пролитый кофе",
+   "file": "scenes/demo_04.json",
+   "langs": {
+    "ru": "lang/demo_04.ru.json"
+   }
+  },
+  {
+   "id": "demo_05",
+   "title": "Демо 5: перфоратор",
+   "file": "scenes/demo_05.json",
+   "langs": {
+    "ru": "lang/demo_05.ru.json"
+   }
+  },
+  {
+   "id": "demo_09",
+   "title": "Демо 9: Архитекторша",
+   "file": "scenes/demo_09.json",
+   "langs": {
+    "ru": "lang/demo_09.ru.json"
+   }
+  },
+  {
+   "id": "demo_10",
+   "title": "Демо 10 · Сметчица (жена Строителя)",
+   "file": "scenes/demo_10.json",
+   "langs": {
+    "ru": "lang/demo_10.ru.json"
+   }
+  },
+  {
+   "id": "insert",
+   "title": "Ракурс · предметный кадр",
+   "file": "scenes/insert.json",
+   "langs": {
+    "ru": "lang/insert.ru.json"
+   }
+  },
+  {
+   "id": "blueprint_pov",
+   "title": "Ракурс · чертёж от первого лица",
+   "file": "scenes/blueprint_pov.json",
+   "langs": {
+    "ru": "lang/blueprint_pov.ru.json"
+   }
+  },
+  {
+   "id": "demo_06",
+   "title": "Демо 6: ракурсы и портретная камера",
+   "file": "scenes/demo_06.json",
+   "langs": {
+    "ru": "lang/demo_06.ru.json",
+    "en": "lang/demo_06.en.json"
+   }
+  },
+  {
+   "id": "demo_07",
+   "title": "Демо 7: углы героев (спиной, три четверти в портрете)",
+   "file": "scenes/demo_07.json",
+   "langs": {
+    "ru": "lang/demo_07.ru.json",
+    "en": "lang/demo_07.en.json"
+   }
+  },
+  {
+   "id": "demo_08",
+   "title": "Демо 8: камера за спинами (герои меняются местами)",
+   "file": "scenes/demo_08.json",
+   "langs": {
+    "ru": "lang/demo_08.ru.json",
+    "en": "lang/demo_08.en.json"
+   }
+  },
+  {
+   "id": "story_03_s01",
+   "title": "Сюжет №3 · Полка · s01",
+   "file": "scenes/story_03_s01.json",
+   "langs": {
+    "ru": "lang/story_03.ru.json",
+    "de": "lang/story_03.de.json",
+    "es": "lang/story_03.es.json",
+    "pl": "lang/story_03.pl.json"
+   }
+  },
+  {
+   "id": "story_03_s02",
+   "title": "Сюжет №3 · Полка · s02",
+   "file": "scenes/story_03_s02.json",
+   "langs": {
+    "ru": "lang/story_03.ru.json",
+    "de": "lang/story_03.de.json",
+    "es": "lang/story_03.es.json",
+    "pl": "lang/story_03.pl.json"
+   }
+  },
+  {
+   "id": "story_03_s03",
+   "title": "Сюжет №3 · Полка · s03",
+   "file": "scenes/story_03_s03.json",
+   "langs": {
+    "ru": "lang/story_03.ru.json",
+    "de": "lang/story_03.de.json",
+    "es": "lang/story_03.es.json",
+    "pl": "lang/story_03.pl.json"
+   }
+  },
+  {
+   "id": "story_03_s03_1",
+   "title": "Сюжет №3 · s03.1 · Лишние детали",
+   "file": "scenes/story_03_s03_1.json",
+   "langs": {
+    "ru": "lang/story_03.ru.json",
+    "de": "lang/story_03.de.json",
+    "es": "lang/story_03.es.json",
+    "pl": "lang/story_03.pl.json"
+   }
+  },
+  {
+   "id": "story_03_s04",
+   "title": "Сюжет №3 · Полка · s04",
+   "file": "scenes/story_03_s04.json",
+   "langs": {
+    "ru": "lang/story_03.ru.json",
+    "de": "lang/story_03.de.json",
+    "es": "lang/story_03.es.json",
+    "pl": "lang/story_03.pl.json"
+   }
+  },
+  {
+   "id": "story_04_s01",
+   "title": "Сюжет №4 · Кран · s01 · Рабочий день",
+   "file": "scenes/story_04_s01.json",
+   "langs": {
+    "ru": "lang/story_04.ru.json",
+    "de": "lang/story_04.de.json",
+    "es": "lang/story_04.es.json",
+    "pl": "lang/story_04.pl.json"
+   }
+  },
+  {
+   "id": "story_04_s02",
+   "title": "Сюжет №4 · Кран · s02 · Чай",
+   "file": "scenes/story_04_s02.json",
+   "langs": {
+    "ru": "lang/story_04.ru.json",
+    "de": "lang/story_04.de.json",
+    "es": "lang/story_04.es.json",
+    "pl": "lang/story_04.pl.json"
+   }
+  },
+  {
+   "id": "story_04_s03",
+   "title": "Сюжет №4 · Кран · s03 · Аварийное перекрытие",
+   "file": "scenes/story_04_s03.json",
+   "langs": {
+    "ru": "lang/story_04.ru.json",
+    "de": "lang/story_04.de.json",
+    "es": "lang/story_04.es.json",
+    "pl": "lang/story_04.pl.json"
+   }
+  },
+  {
+   "id": "story_04_s04",
+   "title": "Сюжет №4 · Кран · s04 · Инструкция из интернета",
+   "file": "scenes/story_04_s04.json",
+   "langs": {
+    "ru": "lang/story_04.ru.json",
+    "de": "lang/story_04.de.json",
+    "es": "lang/story_04.es.json",
+    "pl": "lang/story_04.pl.json"
+   }
+  },
+  {
+   "id": "story_04_s05",
+   "title": "Сюжет №4 · Кран · s05 · Возвращение к работе",
+   "file": "scenes/story_04_s05.json",
+   "langs": {
+    "ru": "lang/story_04.ru.json",
+    "de": "lang/story_04.de.json",
+    "es": "lang/story_04.es.json",
+    "pl": "lang/story_04.pl.json"
+   }
+  },
+  {
+   "id": "story_04_s06",
+   "title": "Сюжет №4 · Кран · s06 · Финал",
+   "file": "scenes/story_04_s06.json",
+   "langs": {
+    "ru": "lang/story_04.ru.json",
+    "de": "lang/story_04.de.json",
+    "es": "lang/story_04.es.json",
+    "pl": "lang/story_04.pl.json"
+   }
+  },
+  {
+   "id": "story_05_s01",
+   "title": "Сюжет №5 · Дорога · s01 · Трава высокая",
+   "file": "scenes/story_05_s01.json",
+   "langs": {
+    "ru": "lang/story_05.ru.json",
+    "de": "lang/story_05.de.json",
+    "es": "lang/story_05.es.json",
+    "pl": "lang/story_05.pl.json"
+   }
+  },
+  {
+   "id": "story_05_s02",
+   "title": "Сюжет №5 · Дорога · s02 · Путь большой",
+   "file": "scenes/story_05_s02.json",
+   "langs": {
+    "ru": "lang/story_05.ru.json",
+    "de": "lang/story_05.de.json",
+    "es": "lang/story_05.es.json",
+    "pl": "lang/story_05.pl.json"
+   }
+  },
+  {
+   "id": "story_05_s03",
+   "title": "Сюжет №5 · Дорога · s03 · Трава снова выросла",
+   "file": "scenes/story_05_s03.json",
+   "langs": {
+    "ru": "lang/story_05.ru.json",
+    "de": "lang/story_05.de.json",
+    "es": "lang/story_05.es.json",
+    "pl": "lang/story_05.pl.json"
+   }
+  },
+  {
+   "id": "story_05_s04",
+   "title": "Сюжет №5 · Дорога · s04 · Бульдозер",
+   "file": "scenes/story_05_s04.json",
+   "langs": {
+    "ru": "lang/story_05.ru.json",
+    "de": "lang/story_05.de.json",
+    "es": "lang/story_05.es.json",
+    "pl": "lang/story_05.pl.json"
+   }
+  },
+  {
+   "id": "story_05_s05",
+   "title": "Сюжет №5 · Дорога · s05 · Дождь",
+   "file": "scenes/story_05_s05.json",
+   "langs": {
+    "ru": "lang/story_05.ru.json",
+    "de": "lang/story_05.de.json",
+    "es": "lang/story_05.es.json",
+    "pl": "lang/story_05.pl.json"
+   }
+  },
+  {
+   "id": "story_05_s06",
+   "title": "Сюжет №5 · Дорога · s06 · Грунтовая дорога",
+   "file": "scenes/story_05_s06.json",
+   "langs": {
+    "ru": "lang/story_05.ru.json",
+    "de": "lang/story_05.de.json",
+    "es": "lang/story_05.es.json",
+    "pl": "lang/story_05.pl.json"
+   }
+  },
+  {
+   "id": "story_05_s07",
+   "title": "Сюжет №5 · Дорога · s07 · По дороге ездят другие",
+   "file": "scenes/story_05_s07.json",
+   "langs": {
+    "ru": "lang/story_05.ru.json",
+    "de": "lang/story_05.de.json",
+    "es": "lang/story_05.es.json",
+    "pl": "lang/story_05.pl.json"
+   }
+  },
+  {
+   "id": "story_05_s08",
+   "title": "Сюжет №5 · Дорога · s08 · Дорогу нужно улучшить",
+   "file": "scenes/story_05_s08.json",
+   "langs": {
+    "ru": "lang/story_05.ru.json",
+    "de": "lang/story_05.de.json",
+    "es": "lang/story_05.es.json",
+    "pl": "lang/story_05.pl.json"
+   }
+  },
+  {
+   "id": "story_05_s09",
+   "title": "Сюжет №5 · Дорога · s09 · Дорога становится трассой",
+   "file": "scenes/story_05_s09.json",
+   "langs": {
+    "ru": "lang/story_05.ru.json",
+    "de": "lang/story_05.de.json",
+    "es": "lang/story_05.es.json",
+    "pl": "lang/story_05.pl.json"
+   }
+  },
+  {
+   "id": "story_05_s10",
+   "title": "Сюжет №5 · Дорога · s10 · Деревня становится городом",
+   "file": "scenes/story_05_s10.json",
+   "langs": {
+    "ru": "lang/story_05.ru.json",
+    "de": "lang/story_05.de.json",
+    "es": "lang/story_05.es.json",
+    "pl": "lang/story_05.pl.json"
+   }
+  },
+  {
+   "id": "story_05_s11",
+   "title": "Сюжет №5 · Дорога · s11 · Почти приехал",
+   "file": "scenes/story_05_s11.json",
+   "langs": {
+    "ru": "lang/story_05.ru.json",
+    "de": "lang/story_05.de.json",
+    "es": "lang/story_05.es.json",
+    "pl": "lang/story_05.pl.json"
+   }
+  },
+  {
+   "id": "story_06_s01",
+   "title": "Сюжет №6 · Пол · s01 · Заливка",
+   "file": "scenes/story_06_s01.json",
+   "langs": {
+    "ru": "lang/story_06.ru.json"
+   }
+  },
+  {
+   "id": "story_06_s02",
+   "title": "Сюжет №6 · Пол · s02 · Дверь не открывается",
+   "file": "scenes/story_06_s02.json",
+   "langs": {
+    "ru": "lang/story_06.ru.json"
+   }
+  },
+  {
+   "id": "story_06_s03",
+   "title": "Сюжет №6 · Пол · s03 · Подрезаем дверь",
+   "file": "scenes/story_06_s03.json",
+   "langs": {
+    "ru": "lang/story_06.ru.json"
+   }
+  },
+  {
+   "id": "story_06_s04",
+   "title": "Сюжет №6 · Пол · s04 · Потолок ниже",
+   "file": "scenes/story_06_s04.json",
+   "langs": {
+    "ru": "lang/story_06.ru.json"
+   }
+  },
+  {
+   "id": "story_06_s05",
+   "title": "Сюжет №6 · Пол · s05 · Взгляд",
+   "file": "scenes/story_06_s05.json",
+   "langs": {
+    "ru": "lang/story_06.ru.json"
+   }
+  },
+  {
+   "id": "story_07_s01",
+   "title": "Сюжет №7 · Забор · s01 · Ведро",
+   "file": "scenes/story_07_s01.json",
+   "langs": {
+    "ru": "lang/story_07.ru.json"
+   }
+  },
+  {
+   "id": "story_07_s02",
+   "title": "Сюжет №7 · Забор · s02 · Краска кончилась",
+   "file": "scenes/story_07_s02.json",
+   "langs": {
+    "ru": "lang/story_07.ru.json"
+   }
+  },
+  {
+   "id": "story_07_s03",
+   "title": "Сюжет №7 · Забор · s03 · Облупилось",
+   "file": "scenes/story_07_s03.json",
+   "langs": {
+    "ru": "lang/story_07.ru.json"
+   }
+  },
+  {
+   "id": "story_07_s04",
+   "title": "Сюжет №7 · Забор · s04 · Заново",
+   "file": "scenes/story_07_s04.json",
+   "langs": {
+    "ru": "lang/story_07.ru.json"
+   }
+  },
+  {
+   "id": "story_07_s05",
+   "title": "Сюжет №7 · Забор · s05 · Взгляд",
+   "file": "scenes/story_07_s05.json",
+   "langs": {
+    "ru": "lang/story_07.ru.json"
+   }
+  },
+  {
+   "id": "story_08_s01",
+   "title": "Сюжет №8 · Мост · s01 · Камни",
+   "file": "scenes/story_08_s01.json",
+   "langs": {
+    "ru": "lang/story_08.ru.json"
+   }
+  },
+  {
+   "id": "story_08_s02",
+   "title": "Сюжет №8 · Мост · s02 · Бревно",
+   "file": "scenes/story_08_s02.json",
+   "langs": {
+    "ru": "lang/story_08.ru.json"
+   }
+  },
+  {
+   "id": "story_08_s03",
+   "title": "Сюжет №8 · Мост · s03 · Очередь",
+   "file": "scenes/story_08_s03.json",
+   "langs": {
+    "ru": "lang/story_08.ru.json"
+   }
+  },
+  {
+   "id": "story_08_s04",
+   "title": "Сюжет №8 · Мост · s04 · Шире",
+   "file": "scenes/story_08_s04.json",
+   "langs": {
+    "ru": "lang/story_08.ru.json"
+   }
+  },
+  {
+   "id": "story_08_s05",
+   "title": "Сюжет №8 · Мост · s05 · Телега",
+   "file": "scenes/story_08_s05.json",
+   "langs": {
+    "ru": "lang/story_08.ru.json"
+   }
+  },
+  {
+   "id": "story_08_s06",
+   "title": "Сюжет №8 · Мост · s06 · Опоры",
+   "file": "scenes/story_08_s06.json",
+   "langs": {
+    "ru": "lang/story_08.ru.json"
+   }
+  },
+  {
+   "id": "story_08_s07",
+   "title": "Сюжет №8 · Мост · s07 · Пробка",
+   "file": "scenes/story_08_s07.json",
+   "langs": {
+    "ru": "lang/story_08.ru.json"
+   }
+  },
+  {
+   "id": "story_08_s08",
+   "title": "Сюжет №8 · Мост · s08 · Шире и шире",
+   "file": "scenes/story_08_s08.json",
+   "langs": {
+    "ru": "lang/story_08.ru.json"
+   }
+  },
+  {
+   "id": "story_08_s09",
+   "title": "Сюжет №8 · Мост · s09 · Полноценный мост",
+   "file": "scenes/story_08_s09.json",
+   "langs": {
+    "ru": "lang/story_08.ru.json"
+   }
+  },
+  {
+   "id": "story_08_s10",
+   "title": "Сюжет №8 · Мост · s10 · Финал",
+   "file": "scenes/story_08_s10.json",
+   "langs": {
+    "ru": "lang/story_08.ru.json"
+   }
+  },
+  {
+   "id": "story_09_s01",
+   "title": "Сюжет №9 · Отопление · s01 · Осень",
+   "file": "scenes/story_09_s01.json",
+   "langs": {
+    "ru": "lang/story_09.ru.json"
+   }
+  },
+  {
+   "id": "story_09_s02",
+   "title": "Сюжет №9 · Отопление · s02 · Закономерность",
+   "file": "scenes/story_09_s02.json",
+   "langs": {
+    "ru": "lang/story_09.ru.json"
+   }
+  },
+  {
+   "id": "story_09_s03",
+   "title": "Сюжет №9 · Отопление · s03 · Кастрюли",
+   "file": "scenes/story_09_s03.json",
+   "langs": {
+    "ru": "lang/story_09.ru.json"
+   }
+  },
+  {
+   "id": "story_09_s04",
+   "title": "Сюжет №9 · Отопление · s04 · Счёт",
+   "file": "scenes/story_09_s04.json",
+   "langs": {
+    "ru": "lang/story_09.ru.json"
+   }
+  },
+  {
+   "id": "story_09_s05",
+   "title": "Сюжет №9 · Отопление · s05 · Костёр",
+   "file": "scenes/story_09_s05.json",
+   "langs": {
+    "ru": "lang/story_09.ru.json"
+   }
+  },
+  {
+   "id": "story_09_s06",
+   "title": "Сюжет №9 · Отопление · s06 · Печь",
+   "file": "scenes/story_09_s06.json",
+   "langs": {
+    "ru": "lang/story_09.ru.json"
+   }
+  },
+  {
+   "id": "story_09_s07",
+   "title": "Сюжет №9 · Отопление · s07 · Холодная гостиная",
+   "file": "scenes/story_09_s07.json",
+   "langs": {
+    "ru": "lang/story_09.ru.json"
+   }
+  },
+  {
+   "id": "story_09_s08",
+   "title": "Сюжет №9 · Отопление · s08 · Трубы",
+   "file": "scenes/story_09_s08.json",
+   "langs": {
+    "ru": "lang/story_09.ru.json"
+   }
+  },
+  {
+   "id": "story_09_s09",
+   "title": "Сюжет №9 · Отопление · s09 · Первый этаж",
+   "file": "scenes/story_09_s09.json",
+   "langs": {
+    "ru": "lang/story_09.ru.json"
+   }
+  },
+  {
+   "id": "story_09_s10",
+   "title": "Сюжет №9 · Отопление · s10 · Не останавливаться",
+   "file": "scenes/story_09_s10.json",
+   "langs": {
+    "ru": "lang/story_09.ru.json"
+   }
+  },
+  {
+   "id": "story_09_s11",
+   "title": "Сюжет №9 · Отопление · s11 · Полноценное отопление",
+   "file": "scenes/story_09_s11.json",
+   "langs": {
+    "ru": "lang/story_09.ru.json"
+   }
+  },
+  {
+   "id": "story_09_s12",
+   "title": "Сюжет №9 · Отопление · s12 · Финал",
+   "file": "scenes/story_09_s12.json",
+   "langs": {
+    "ru": "lang/story_09.ru.json"
+   }
+  },
+  {
+   "id": "story_10_s01",
+   "title": "Сюжет №10 · Хотел поспать · s01 · Тишина",
+   "file": "scenes/story_10_s01.json",
+   "langs": {
+    "ru": "lang/story_10.ru.json"
+   }
+  },
+  {
+   "id": "story_10_s02",
+   "title": "Сюжет №10 · Хотел поспать · s02 · Кап-кап",
+   "file": "scenes/story_10_s02.json",
+   "langs": {
+    "ru": "lang/story_10.ru.json"
+   }
+  },
+  {
+   "id": "story_10_s03",
+   "title": "Сюжет №10 · Хотел поспать · s03 · Холодильник",
+   "file": "scenes/story_10_s03.json",
+   "langs": {
+    "ru": "lang/story_10.ru.json"
+   }
+  },
+  {
+   "id": "story_10_s04",
+   "title": "Сюжет №10 · Хотел поспать · s04 · Отопление",
+   "file": "scenes/story_10_s04.json",
+   "langs": {
+    "ru": "lang/story_10.ru.json"
+   }
+  },
+  {
+   "id": "story_10_s05",
+   "title": "Сюжет №10 · Хотел поспать · s05 · Насос",
+   "file": "scenes/story_10_s05.json",
+   "langs": {
+    "ru": "lang/story_10.ru.json"
+   }
+  },
+  {
+   "id": "story_10_s06",
+   "title": "Сюжет №10 · Хотел поспать · s06 · Участок",
+   "file": "scenes/story_10_s06.json",
+   "langs": {
+    "ru": "lang/story_10.ru.json"
+   }
+  },
+  {
+   "id": "story_10_s07",
+   "title": "Сюжет №10 · Хотел поспать · s07 · Ветер",
+   "file": "scenes/story_10_s07.json",
+   "langs": {
+    "ru": "lang/story_10.ru.json"
+   }
+  },
+  {
+   "id": "story_10_s08",
+   "title": "Сюжет №10 · Хотел поспать · s08 · Полная тишина",
+   "file": "scenes/story_10_s08.json",
+   "langs": {
+    "ru": "lang/story_10.ru.json"
+   }
+  },
+  {
+   "id": "story_10_s09",
+   "title": "Сюжет №10 · Хотел поспать · s09 · Финал",
+   "file": "scenes/story_10_s09.json",
+   "langs": {
+    "ru": "lang/story_10.ru.json"
+   }
+  },
+  {
+   "id": "story_11_s01",
+   "title": "Сюжет №11 · Небольшие изменения · s01 · Идеальный проект",
+   "file": "scenes/story_11_s01.json",
+   "langs": {
+    "ru": "lang/story_11.ru.json"
+   }
+  },
+  {
+   "id": "story_11_s02",
+   "title": "Сюжет №11 · Небольшие изменения · s02 · Небольшие изменения",
+   "file": "scenes/story_11_s02.json",
+   "langs": {
+    "ru": "lang/story_11.ru.json"
+   }
+  },
+  {
+   "id": "story_11_s03",
+   "title": "Сюжет №11 · Небольшие изменения · s03 · Архитекторша",
+   "file": "scenes/story_11_s03.json",
+   "langs": {
+    "ru": "lang/story_11.ru.json"
+   }
+  },
+  {
+   "id": "story_11_s04",
+   "title": "Сюжет №11 · Небольшие изменения · s04 · Геология",
+   "file": "scenes/story_11_s04.json",
+   "langs": {
+    "ru": "lang/story_11.ru.json"
+   }
+  },
+  {
+   "id": "story_11_s05",
+   "title": "Сюжет №11 · Небольшие изменения · s05 · Размеры",
+   "file": "scenes/story_11_s05.json",
+   "langs": {
+    "ru": "lang/story_11.ru.json"
+   }
+  },
+  {
+   "id": "story_11_s06",
+   "title": "Сюжет №11 · Небольшие изменения · s06 · Парящий дом",
+   "file": "scenes/story_11_s06.json",
+   "langs": {
+    "ru": "lang/story_11.ru.json"
+   }
+  },
+  {
+   "id": "story_11_s07",
+   "title": "Сюжет №11 · Небольшие изменения · s07 · Сроки",
+   "file": "scenes/story_11_s07.json",
+   "langs": {
+    "ru": "lang/story_11.ru.json"
+   }
+  },
+  {
+   "id": "story_11_s08",
+   "title": "Сюжет №11 · Небольшие изменения · s08 · Последнее изменение",
+   "file": "scenes/story_11_s08.json",
+   "langs": {
+    "ru": "lang/story_11.ru.json"
+   }
+  },
+  {
+   "id": "story_11_s09",
+   "title": "Сюжет №11 · Небольшие изменения · s09 · Результат",
+   "file": "scenes/story_11_s09.json",
+   "langs": {
+    "ru": "lang/story_11.ru.json"
+   }
+  },
+  {
+   "id": "story_12_s01",
+   "title": "Сюжет №12 · Ровная дорога · s01 · Одна маленькая яма",
+   "file": "scenes/story_12_s01.json",
+   "langs": {
+    "ru": "lang/story_12.ru.json"
+   }
+  },
+  {
+   "id": "story_12_s02",
+   "title": "Сюжет №12 · Ровная дорога · s02 · Рядом",
+   "file": "scenes/story_12_s02.json",
+   "langs": {
+    "ru": "lang/story_12.ru.json"
+   }
+  },
+  {
+   "id": "story_12_s03",
+   "title": "Сюжет №12 · Ровная дорога · s03 · Причина",
+   "file": "scenes/story_12_s03.json",
+   "langs": {
+    "ru": "lang/story_12.ru.json"
+   }
+  },
+  {
+   "id": "story_12_s04",
+   "title": "Сюжет №12 · Ровная дорога · s04 · Трубы",
+   "file": "scenes/story_12_s04.json",
+   "langs": {
+    "ru": "lang/story_12.ru.json"
+   }
+  },
+  {
+   "id": "story_12_s05",
+   "title": "Сюжет №12 · Ровная дорога · s05 · Новый асфальт",
+   "file": "scenes/story_12_s05.json",
+   "langs": {
+    "ru": "lang/story_12.ru.json"
+   }
+  },
+  {
+   "id": "story_12_s06",
+   "title": "Сюжет №12 · Ровная дорога · s06 · Укрепление",
+   "file": "scenes/story_12_s06.json",
+   "langs": {
+    "ru": "lang/story_12.ru.json"
+   }
+  },
+  {
+   "id": "story_12_s07",
+   "title": "Сюжет №12 · Ровная дорога · s07 · Идеальная геометрия",
+   "file": "scenes/story_12_s07.json",
+   "langs": {
+    "ru": "lang/story_12.ru.json"
+   }
+  },
+  {
+   "id": "story_12_s08",
+   "title": "Сюжет №12 · Ровная дорога · s08 · Финальная катастрофа",
+   "file": "scenes/story_12_s08.json",
+   "langs": {
+    "ru": "lang/story_12.ru.json"
+   }
+  },
+  {
+   "id": "story_12_s09",
+   "title": "Сюжет №12 · Ровная дорога · s09 · Финал",
+   "file": "scenes/story_12_s09.json",
+   "langs": {
+    "ru": "lang/story_12.ru.json"
+   }
+  },
+  {
+   "id": "story_13_s01",
+   "title": "Сюжет №13 · Небольшая экономия · s01 · Смета",
+   "file": "scenes/story_13_s01.json",
+   "langs": {
+    "ru": "lang/story_13.ru.json"
+   }
+  },
+  {
+   "id": "story_13_s02",
+   "title": "Сюжет №13 · Небольшая экономия · s02 · Экономия на кирпичах",
+   "file": "scenes/story_13_s02.json",
+   "langs": {
+    "ru": "lang/story_13.ru.json"
+   }
+  },
+  {
+   "id": "story_13_s03",
+   "title": "Сюжет №13 · Небольшая экономия · s03 · Экономия на фундаменте",
+   "file": "scenes/story_13_s03.json",
+   "langs": {
+    "ru": "lang/story_13.ru.json"
+   }
+  },
+  {
+   "id": "story_13_s04",
+   "title": "Сюжет №13 · Небольшая экономия · s04 · Экономия на крыше",
+   "file": "scenes/story_13_s04.json",
+   "langs": {
+    "ru": "lang/story_13.ru.json"
+   }
+  },
+  {
+   "id": "story_13_s05",
+   "title": "Сюжет №13 · Небольшая экономия · s05 · Финал",
+   "file": "scenes/story_13_s05.json",
+   "langs": {
+    "ru": "lang/story_13.ru.json"
+   }
+  },
+  {
+   "id": "story_14_s01",
+   "title": "Сюжет №14 · Правило пяти часов · s01 · Пробуждение",
+   "file": "scenes/story_14_s01.json",
+   "langs": {
+    "ru": "lang/story_14.ru.json"
+   }
+  },
+  {
+   "id": "story_14_s02",
+   "title": "Сюжет №14 · Правило пяти часов · s02 · Обед",
+   "file": "scenes/story_14_s02.json",
+   "langs": {
+    "ru": "lang/story_14.ru.json"
+   }
+  },
+  {
+   "id": "story_14_s03",
+   "title": "Сюжет №14 · Правило пяти часов · s03 · Разговор",
+   "file": "scenes/story_14_s03.json",
+   "langs": {
+    "ru": "lang/story_14.ru.json"
+   }
+  },
+  {
+   "id": "story_14_s04",
+   "title": "Сюжет №14 · Правило пяти часов · s04 · Чистка зубов",
+   "file": "scenes/story_14_s04.json",
+   "langs": {
+    "ru": "lang/story_14.ru.json"
+   }
+  },
+  {
+   "id": "story_14_s05",
+   "title": "Сюжет №14 · Правило пяти часов · s05 · Ночь",
+   "file": "scenes/story_14_s05.json",
+   "langs": {
+    "ru": "lang/story_14.ru.json"
+   }
+  },
+  {
+   "id": "story_15_s01",
+   "title": "Сюжет №15 · Лестница · s01 · Небольшой подъём",
+   "file": "scenes/story_15_s01.json",
+   "langs": {
+    "ru": "lang/story_15.ru.json"
+   }
+  },
+  {
+   "id": "story_15_s02",
+   "title": "Сюжет №15 · Лестница · s02 · Слишком высоко",
+   "file": "scenes/story_15_s02.json",
+   "langs": {
+    "ru": "lang/story_15.ru.json"
+   }
+  },
+  {
+   "id": "story_15_s03",
+   "title": "Сюжет №15 · Лестница · s03 · Площадка",
+   "file": "scenes/story_15_s03.json",
+   "langs": {
+    "ru": "lang/story_15.ru.json"
+   }
+  },
+  {
+   "id": "story_15_s04",
+   "title": "Сюжет №15 · Лестница · s04 · Склон осыпается",
+   "file": "scenes/story_15_s04.json",
+   "langs": {
+    "ru": "lang/story_15.ru.json"
+   }
+  },
+  {
+   "id": "story_15_s05",
+   "title": "Сюжет №15 · Лестница · s05 · Лестница вокруг холма",
+   "file": "scenes/story_15_s05.json",
+   "langs": {
+    "ru": "lang/story_15.ru.json"
+   }
+  },
+  {
+   "id": "story_15_s06",
+   "title": "Сюжет №15 · Лестница · s06 · Последняя проблема",
+   "file": "scenes/story_15_s06.json",
+   "langs": {
+    "ru": "lang/story_15.ru.json"
+   }
+  },
+  {
+   "id": "story_15_s07",
+   "title": "Сюжет №15 · Лестница · s07 · Фуникулёр",
+   "file": "scenes/story_15_s07.json",
+   "langs": {
+    "ru": "lang/story_15.ru.json"
+   }
+  },
+  {
+   "id": "story_15_s08",
+   "title": "Сюжет №15 · Лестница · s08 · Первый подъём",
+   "file": "scenes/story_15_s08.json",
+   "langs": {
+    "ru": "lang/story_15.ru.json"
+   }
+  },
+  {
+   "id": "story_15_s09",
+   "title": "Сюжет №15 · Лестница · s09 · Последняя ступенька",
+   "file": "scenes/story_15_s09.json",
+   "langs": {
+    "ru": "lang/story_15.ru.json"
+   }
+  }
+ ]
 }

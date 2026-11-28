@@ -1,0 +1,297 @@
+{
+ "id": "story_15_s01",
+ "start": {
+  "location": "field",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": -10,
+    "face": "right"
+   },
+   "bld": {
+    "x": 225,
+    "face": "right"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "hill",
+   "prop": "hill",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "house",
+   "prop": "hs_house",
+   "x": 0,
+   "y": 730,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "dstep",
+   "prop": "door_step",
+   "x": 1190,
+   "y": 730,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 620,
+   "y": 1030,
+   "zoom": 0.75,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "give",
+   "who": "bld",
+   "id": "sv",
+   "prop": "shovel"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n01",
+   "t": 0.3
+  },
+  {
+   "do": "pose",
+   "with": "n01",
+   "gap": 0.3,
+   "who": "eng",
+   "pose": "point",
+   "dur": 3.2
+  },
+  {
+   "do": "emote",
+   "with": "n01",
+   "gap": 0.3,
+   "who": "eng",
+   "emotion": "happy",
+   "dur": 3.0
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n02",
+   "after": "n01",
+   "gap": 0.25
+  },
+  {
+   "do": "pose",
+   "with": "n02",
+   "gap": 0.0,
+   "who": "bld",
+   "pose": "rake",
+   "dur": 2.6
+  },
+  {
+   "do": "pop",
+   "with": "n02",
+   "gap": 0.2,
+   "id": "sa1",
+   "prop": "sa1",
+   "x": 320.0,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "do": "spawn",
+   "with": "n02",
+   "gap": 0.25,
+   "id": "sd0",
+   "prop": "snd_shlep",
+   "x": 380.0,
+   "y": 1000.0,
+   "layer": "front",
+   "scale": 0.9
+  },
+  {
+   "do": "remove",
+   "with": "n02",
+   "gap": 0.95,
+   "id": "sd0"
+  },
+  {
+   "do": "pop",
+   "with": "n02",
+   "gap": 0.8999999999999999,
+   "id": "sa2",
+   "prop": "sa2",
+   "x": 445.0,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "do": "spawn",
+   "with": "n02",
+   "gap": 0.95,
+   "id": "sd1",
+   "prop": "snd_shlep",
+   "x": 505.0,
+   "y": 870.0,
+   "layer": "front",
+   "scale": 0.9
+  },
+  {
+   "do": "remove",
+   "with": "n02",
+   "gap": 1.65,
+   "id": "sd1"
+  },
+  {
+   "do": "pop",
+   "with": "n02",
+   "gap": 1.5999999999999999,
+   "id": "sa3",
+   "prop": "sa3",
+   "x": 570.0,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "do": "spawn",
+   "with": "n02",
+   "gap": 1.65,
+   "id": "sd2",
+   "prop": "snd_shlep",
+   "x": 630.0,
+   "y": 740.0,
+   "layer": "front",
+   "scale": 0.9
+  },
+  {
+   "do": "remove",
+   "with": "n02",
+   "gap": 2.3499999999999996,
+   "id": "sd2"
+  },
+  {
+   "do": "pop",
+   "with": "n02",
+   "gap": 2.3,
+   "id": "sa4",
+   "prop": "sa4",
+   "x": 695.0,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "do": "spawn",
+   "with": "n02",
+   "gap": 2.3499999999999996,
+   "id": "sd3",
+   "prop": "snd_shlep",
+   "x": 755.0,
+   "y": 610.0,
+   "layer": "front",
+   "scale": 0.9
+  },
+  {
+   "do": "remove",
+   "with": "n02",
+   "gap": 3.05,
+   "id": "sd3"
+  },
+  {
+   "do": "stow",
+   "with": "n02",
+   "gap": 3.0,
+   "id": "sv"
+  },
+  {
+   "do": "give",
+   "with": "n02",
+   "gap": 3.05,
+   "who": "bld",
+   "id": "hm",
+   "prop": "hammer"
+  },
+  {
+   "do": "pose",
+   "with": "n02",
+   "gap": 3.1,
+   "who": "bld",
+   "pose": "hammer",
+   "dur": 1.4
+  },
+  {
+   "do": "spawn",
+   "with": "n02",
+   "gap": 3.3,
+   "id": "rail",
+   "prop": "rail_A",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "do": "fx",
+   "with": "n02",
+   "gap": 3.3,
+   "kind": "dust",
+   "x": 700,
+   "y": 900,
+   "dur": 0.8
+  },
+  {
+   "do": "spawn",
+   "with": "n02",
+   "gap": 3.4,
+   "id": "sdt",
+   "prop": "snd_tuk",
+   "x": 700,
+   "y": 640,
+   "layer": "front",
+   "scale": 1.0
+  },
+  {
+   "do": "remove",
+   "with": "n02",
+   "gap": 4.4,
+   "id": "sdt"
+  },
+  {
+   "do": "emote",
+   "with": "n02",
+   "gap": 4.0,
+   "who": "eng",
+   "emotion": "smug",
+   "dur": 1.5
+  },
+  {
+   "do": "pose",
+   "with": "n02",
+   "gap": 4.2,
+   "who": "eng",
+   "pose": "hips",
+   "dur": 1.5
+  },
+  {
+   "do": "emote",
+   "after": "n02",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

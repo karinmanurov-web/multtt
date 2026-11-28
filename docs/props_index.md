@@ -21,7 +21,7 @@
 ## Предметы (имя · размер примерно W×H · отметки)
 
 - **accent**: `accent_rays` 690×500
-- **aer**: `aer_barriers` 572×7600; `aer_bypass` 4600×4600; `aer_cross` 12000×2000; `aer_lights` 712×7252; `aer_road1` 120×7600; `aer_road2` 240×7600; `aer_road4` 520×7600
+- **aer**: `aer_0` 760×500 up; `aer_1` 760×500 up; `aer_barriers` 572×7600; `aer_bypass` 4600×4600; `aer_cross` 12000×2000; `aer_lights` 712×7252; `aer_road1` 120×7600; `aer_road2` 240×7600; `aer_road4` 520×7600; `aer_sp1` 760×500 up; `aer_sp2` 760×500 up; `aer_w` 760×500 up; `aer_w2` 760×500 up
 - **air**: `air_puffs` — up
 - **alarm**: `alarm` — up
 - **army**: `army_tank` 634×266 up
@@ -63,7 +63,7 @@
 - **curbs**: `curbs` 7200×282
 - **dark**: `dark` 1700×2600
 - **dirt**: `dirt_big` 350×160; `dirt_pile` 270×150; `dirt_strip` 3600×112
-- **door**: `door_closed` 228×575; `door_cut` 228×485; `door_open` 228×575
+- **door**: `door_closed` 228×575; `door_cut` 228×485; `door_open` 228×575; `door_step` 184×46 up
 - **dozer**: `dozer` 876×528; `dozer_seat` 160×160
 - **drill**: `drill` 380×200 рука
 - **drop**: `drop` 14×22 up
@@ -74,6 +74,7 @@
 - **fill**: `fill_L` 264×232 up; `fill_R` 264×226 up
 - **flake**: `flake` 18×15
 - **flood**: `flood` 1480×901
+- **fn**: `fn_base` 270×150 up; `fn_btn` 92×330 up; `fn_btn_on` 92×330 up; `fn_cab_b` 254×956 up; `fn_cab_f` 230×620 up; `fn_low` 549×411 up; `fn_motor` 236×296 up; `fn_track` 559×600 up; `fn_up` 350×586 up
 - **fnd**: `fnd_a` 420×40; `fnd_b` 640×40; `fnd_c` 880×40; `fnd_cx` 880×40
 - **folder**: `folder` 96×128 up
 - **fountain**: `fountain` 524×1040
@@ -87,11 +88,14 @@
 - **gr**: `gr_b` 910×166; `gr_bs` 910×132; `gr_c` 910×166
 - **grass**: `grass_clump` —; `grass_mid` —; `grass_stub` —
 - **gravel**: `gravel_pile` 340×160; `gravel_seg` 244×112
+- **ground**: `ground_path` 420×34 up
 - **gwa**: `gwa1` 820×85; `gwa2` 820×170; `gwa3` 820×255; `gwa4` 820×340
 - **gwb**: `gwb1` 820×85; `gwb2` 820×170; `gwb3` 820×255; `gwb4` 820×340
 - **hammer**: `hammer` 84×180
 - **heat**: `heat_waves` — up
+- **hill**: `hill` 1688×520 up
 - **house**: `house_f` 500×34; `house_r` 500×162; `house_w` 420×236
+- **hs**: `hs_house` 432×660 up
 - **hum**: `hum_waves` — up; `hum_waves_r` — up
 - **instruction**: `instruction_manual` 230×250 up рука
 - **k**: `k_chair` 110×280 up; `k_table` 220×130 up
@@ -106,9 +110,10 @@
 - **marking**: `marking` 7200×176
 - **moon**: `moon` 300×300 up
 - **mower**: `mower` 270×204 up рука
-- **mud**: `mud_front` 760×124; `mud_strip` 7200×112
+- **mud**: `mud_ball` 124×124 up; `mud_front` 760×124; `mud_heap` 230×130 up; `mud_heap_b` 300×170 up; `mud_strip` 7200×112
 - **nails**: `nails` 46×276
 - **night**: `night_dim` 1180×1710 up; `night_dim2` 1180×1710 up; `night_out` 6000×2956 up
+- **no**: `no_steps` 480×480 up
 - **patch**: `patch` 250×40
 - **paver**: `paver` 760×530; `paver_seat` 150×160
 - **phone**: `phone` 40×72 up
@@ -125,7 +130,7 @@
 - **pump**: `pump` 96×78 up; `pump_dead` 68×78 up; `pump_off` 96×78 up; `pump_ov` — up
 - **px**: `px_idle` 228×316 up; `px_run` 228×316 up; `px_sit` 228×294 up
 - **rad**: `rad` 124×118 up; `rad_bubbles` — up; `rad_shake` — up
-- **rail**: `rail` 412×84 up
+- **rail**: `rail` 412×84 up; `rail_A` 460×500 up
 - **rain**: `rain` —
 - **rake**: `rake` 144×196 up рука
 - **ramp**: `ramp_1` 300×456 up; `ramp_2` 300×370 up; `ramp_3` 300×284 up; `ramp_4` 300×198 up; `ramp_5` 300×116 up
@@ -133,12 +138,15 @@
 - **receipt**: `receipt` 60×532 up рука
 - **red**: `red_pen` 8×104
 - **reeds**: `reeds` 64×130 up
+- **ret**: `ret_wall` 410×642 up
 - **road**: `road_seg` 244×112; `road_wide` 4000×146 up
 - **roll**: `roll` 36×131 up
 - **roller**: `roller` 720×408; `roller_seat` 150×160
 - **roof**: `roof_sheet` 12×12 up; `roof_sheet2` 12×12 up; `roof_sheet3` 12×12 up
 - **rubble**: `rubble` 101×37
+- **sa**: `sa1` 125×130 up; `sa2` 125×260 up; `sa3` 125×390 up; `sa4` 125×520 up
 - **saw**: `saw` 200×40 up рука
+- **sb**: `sb1` 84×65 up; `sb2` 84×130 up; `sb3` 84×195 up; `sb4` 84×260 up; `sb5` 84×325 up; `sb6` 84×390 up; `sb7` 84×455 up; `sb8` 84×520 up
 - **shelf**: `shelf_board` 490×88 рука; `shelf_books` 194×150; `shelf_bracket` 110×110; `shelf_level` 290×46 up рука; `shelf_wall_holes` 286×26
 - **shovel**: `shovel` 56×232 up
 - **shutter**: `shutter` 216×214 up
@@ -153,10 +161,12 @@
 - **socket**: `socket` 56×44
 - **spoon**: `spoon` 26×91 up
 - **sprinkler**: `sprinkler` 24×44 up
+- **st**: `st_A` 500×520 up; `st_B` 672×520 up; `st_C1` 792×520 up; `st_C2` 912×520 up; `st_C3` 1032×520 up; `st_D` 1180×536 up; `st_R` 500×646 up
 - **stone**: `stone` 100×48 up
 - **storm**: `storm_cloud` 1940×370
 - **stove**: `stove` 240×144 up; `stove_fire` — up; `stove_logs` 68×22 up
 - **sun**: `sun_ray` 220×220 up
+- **sw**: `sw_long` 480×480 up
 - **sweater**: `sweater_pr` 120×30 up
 - **tank**: `tank` 200×275 up
 - **tap**: `tap` 40×60 up; `tap_handle` 68×62 рука; `tap_part` 20×28
