@@ -1,0 +1,152 @@
+{
+ "id": "story_17_s08",
+ "start": {
+  "location": "room",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": 700,
+    "face": "left"
+   },
+   "bld": {
+    "x": 400,
+    "face": "right"
+   },
+   "cl": {
+    "type": "extra",
+    "shirt": "#b05fd0",
+    "sleeve": "#b05fd0",
+    "pants": "#2f3b52",
+    "hair": "#3a2a4a",
+    "glasses": true,
+    "x": 950,
+    "face": "left"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 540,
+   "y": 1000,
+   "zoom": 0.9,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "so",
+   "prop": "socket",
+   "x": 600,
+   "y": 1190,
+   "layer": "back",
+   "scale": 1.3
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "cat",
+   "prop": "cat17",
+   "x": 330,
+   "y": 1090,
+   "layer": "back"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n17",
+   "t": 0.3
+  },
+  {
+   "do": "inset",
+   "with": "n17",
+   "gap": 0.2,
+   "id": "bl",
+   "prop": "bill17",
+   "x": 540,
+   "y": 420,
+   "scale": 1.1,
+   "dur": 5.6
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n18",
+   "after": "n17",
+   "gap": 0.25
+  },
+  {
+   "do": "emote",
+   "with": "n18",
+   "gap": 0.5,
+   "who": "eng",
+   "emotion": "shocked",
+   "dur": 2.5
+  },
+  {
+   "do": "pose",
+   "with": "n18",
+   "gap": 0.6,
+   "who": "bld",
+   "pose": "arms_cross"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n19",
+   "after": "n18",
+   "gap": 0.25
+  },
+  {
+   "do": "pose",
+   "with": "n19",
+   "gap": 0.2,
+   "who": "cl",
+   "pose": "hips",
+   "dur": 2.5
+  },
+  {
+   "do": "spawn",
+   "with": "n19",
+   "gap": 0.4,
+   "id": "b9",
+   "prop": "bb_disc",
+   "x": 950,
+   "y": 640,
+   "layer": "front",
+   "scale": 1.4
+  },
+  {
+   "do": "remove",
+   "with": "n19",
+   "gap": 2.6,
+   "id": "b9"
+  },
+  {
+   "do": "pose",
+   "with": "n19",
+   "gap": 0.5,
+   "who": "eng",
+   "pose": "facepalm",
+   "dur": 2.0
+  },
+  {
+   "do": "emote",
+   "after": "n19",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

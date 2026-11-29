@@ -28,8 +28,9 @@
 - **asphalt**: `asphalt_seg` 244×266
 - **ball**: `ball` 56×56
 - **base**: `base_seg` 244×266
+- **bb**: `bb_disc` 238×110 up; `bb_l` 301×110 up; `bb_l2` 385×110 up; `bb_last` 448×110 up; `bb_nice` 259×110 up; `bb_ok` 406×110 up; `bb_out` 385×110 up; `bb_sofa` 406×110 up; `bb_tree` 364×110 up; `bb_u` 280×110 up
 - **bike**: `bike_rider` 126×198 up
-- **bill**: `bill_flat` 96×5 up; `bill_v1` 580×760 up; `bill_v2` 580×760 up; `bill_v3` 580×760 up; `bill_v4` 580×760 up; `bill_w1` 580×860 up; `bill_w2` 580×860 up; `bill_w3` 580×860 up; `bill_w4` 580×860 up
+- **bill**: `bill17` 720×460 up; `bill_flat` 96×5 up; `bill_v1` 580×760 up; `bill_v2` 580×760 up; `bill_v3` 580×760 up; `bill_v4` 580×760 up; `bill_w1` 580×860 up; `bill_w2` 580×860 up; `bill_w3` 580×860 up; `bill_w4` 580×860 up
 - **bk**: `bk_cmp` 720×460 up
 - **black**: `black_f` 6400×4800 up; `black_s` 6400×4800 up
 - **blanket**: `blanket` 320×118 up
@@ -48,6 +49,7 @@
 - **car**: `car` 905×526; `car_blue` 905×526; `car_blue_l` 905×526; `car_green` 905×526; `car_green_l` 905×526; `car_seat` 240×250; `car_white` 905×526; `car_white_l` 905×526; `car_yellow` 905×526; `car_yellow_l` 905×526
 - **cart**: `cart` 210×120 up рука
 - **cartridge**: `cartridge` 36×60 up рука
+- **cat**: `cat17` 68×112 up
 - **ceiling**: `ceiling` 1400×1700
 - **chat**: `chat_lock` 720×460 up; `chat_ok` 720×460 up
 - **chimney**: `chimney` 68×1500 up
@@ -123,7 +125,7 @@
 - **pipe**: `pipe_h` 54×18 up; `pipe_joint` 26×26 up; `pipe_v` 18×54 up
 - **pk**: `pk_g1` 64×366 up; `pk_g1p` 64×366 up; `pk_g2` 64×366 up; `pk_raw` 64×366 up
 - **plaid**: `plaid` 160×140 up
-- **plan**: `plan` 236×172 up рука
+- **plan**: `plan` 236×172 up рука; `plan_cmp` 720×460 up
 - **plank**: `plank` 72×16 up; `plank_crack` 72×22 up; `plank_sag` 72×16 up
 - **pot**: `pot` 120×100 up; `pot_big` 120×100 up; `pot_steam` 120×100 up
 - **pothole**: `pothole` 240×36
@@ -161,6 +163,7 @@
 - **snow**: `snow_out` 6000×2966 up
 - **snowfall**: `snowfall` — up
 - **socket**: `socket` 56×44
+- **sofa**: `sofa17` 330×190 up
 - **soil**: `soil_cards` 720×460 up
 - **spoon**: `spoon` 26×91 up
 - **sprinkler**: `sprinkler` 24×44 up
@@ -172,6 +175,7 @@
 - **sun**: `sun_ray` 220×220 up
 - **sw**: `sw_long` 480×480 up
 - **sweater**: `sweater_pr` 120×30 up
+- **t**: `t3d` 600×160 up
 - **tank**: `tank` 200×275 up
 - **tap**: `tap` 40×60 up; `tap_handle` 68×62 рука; `tap_part` 20×28
 - **tape**: `tape` 78×56 up рука
@@ -180,7 +184,7 @@
 - **timer**: `timer_box` 56×70 up; `timer_box_off` 56×70 up
 - **tm**: `tm_0` 720×460 up; `tm_1` 720×460 up; `tm_3` 720×460 up; `tm_5` 720×460 up; `tm_ring` 720×460 up
 - **tower**: `tower` 160×500; `tower_f` 140×40
-- **tree**: `tree_log` 485×170 up
+- **tree**: `tree17` 510×710 up; `tree_log` 485×170 up
 - **trench**: `trench_cable` 640×84; `trench_empty` 640×84; `trench_gravel` 640×86; `trench_new` 640×84; `trench_pipe` 640×84
 - **truck**: `truck_seat` 170×160
 - **valve**: `valve` 112×112

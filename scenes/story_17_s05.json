@@ -1,0 +1,195 @@
+{
+ "id": "story_17_s05",
+ "start": {
+  "location": "yard",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": 150,
+    "face": "right"
+   },
+   "bld": {
+    "x": 380,
+    "face": "right"
+   },
+   "cl": {
+    "type": "extra",
+    "shirt": "#b05fd0",
+    "sleeve": "#b05fd0",
+    "pants": "#2f3b52",
+    "hair": "#3a2a4a",
+    "glasses": true,
+    "x": 600,
+    "face": "left"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 540,
+   "y": 1000,
+   "zoom": 0.9,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "tr",
+   "prop": "tree17",
+   "x": 880,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "cat",
+   "prop": "cat17",
+   "x": 940,
+   "y": 820,
+   "layer": "back"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n10",
+   "t": 0.3
+  },
+  {
+   "do": "give",
+   "with": "n10",
+   "gap": 0.0,
+   "who": "bld",
+   "id": "so",
+   "prop": "socket"
+  },
+  {
+   "do": "pose",
+   "with": "n10",
+   "gap": 0.2,
+   "who": "cl",
+   "pose": "point",
+   "dur": 2.2
+  },
+  {
+   "do": "spawn",
+   "with": "n10",
+   "gap": 0.5,
+   "id": "b6",
+   "prop": "bb_tree",
+   "x": 600,
+   "y": 640,
+   "layer": "front",
+   "scale": 1.4
+  },
+  {
+   "do": "remove",
+   "with": "n10",
+   "gap": 2.4,
+   "id": "b6"
+  },
+  {
+   "do": "walk",
+   "with": "n10",
+   "gap": 1.0,
+   "who": "bld",
+   "x": 740,
+   "y": 0,
+   "dur": 1.0,
+   "face": "right"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n11",
+   "after": "n10",
+   "gap": 0.25
+  },
+  {
+   "do": "pose",
+   "with": "n11",
+   "gap": 0.1,
+   "who": "bld",
+   "pose": "drill",
+   "dur": 1.3
+  },
+  {
+   "do": "fx",
+   "with": "n11",
+   "gap": 0.3,
+   "kind": "dust",
+   "x": 880,
+   "y": 980,
+   "dur": 1.2
+  },
+  {
+   "do": "spawn",
+   "with": "n11",
+   "gap": 0.2,
+   "id": "sd",
+   "prop": "snd_trr",
+   "x": 880,
+   "y": 820,
+   "layer": "front",
+   "scale": 1.2
+  },
+  {
+   "do": "remove",
+   "with": "n11",
+   "gap": 1.4,
+   "id": "sd"
+  },
+  {
+   "do": "stow",
+   "with": "n11",
+   "gap": 0.9,
+   "id": "so"
+  },
+  {
+   "do": "spawn",
+   "with": "n11",
+   "gap": 1.0,
+   "id": "so2",
+   "prop": "socket",
+   "x": 880,
+   "y": 980,
+   "layer": "back",
+   "scale": 1.4
+  },
+  {
+   "do": "pose",
+   "with": "n11",
+   "gap": 1.2,
+   "who": "cl",
+   "pose": "cheer",
+   "dur": 2.0
+  },
+  {
+   "do": "emote",
+   "with": "n11",
+   "gap": 1.2,
+   "who": "cl",
+   "emotion": "happy",
+   "dur": 3
+  },
+  {
+   "do": "emote",
+   "after": "n11",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

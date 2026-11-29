@@ -1071,6 +1071,78 @@
    "langs": {
     "ru": "lang/story_16.ru.json"
    }
+  },
+  {
+   "id": "story_17_s01",
+   "title": "Сюжет №17 · Чуть левее · s01 · Заказ",
+   "file": "scenes/story_17_s01.json",
+   "langs": {
+    "ru": "lang/story_17.ru.json"
+   }
+  },
+  {
+   "id": "story_17_s02",
+   "title": "Сюжет №17 · Чуть левее · s02 · Чуть левее",
+   "file": "scenes/story_17_s02.json",
+   "langs": {
+    "ru": "lang/story_17.ru.json"
+   }
+  },
+  {
+   "id": "story_17_s03",
+   "title": "Сюжет №17 · Чуть левее · s03 · Диван",
+   "file": "scenes/story_17_s03.json",
+   "langs": {
+    "ru": "lang/story_17.ru.json"
+   }
+  },
+  {
+   "id": "story_17_s04",
+   "title": "Сюжет №17 · Чуть левее · s04 · Сыр",
+   "file": "scenes/story_17_s04.json",
+   "langs": {
+    "ru": "lang/story_17.ru.json"
+   }
+  },
+  {
+   "id": "story_17_s05",
+   "title": "Сюжет №17 · Чуть левее · s05 · Улица",
+   "file": "scenes/story_17_s05.json",
+   "langs": {
+    "ru": "lang/story_17.ru.json"
+   }
+  },
+  {
+   "id": "story_17_s06",
+   "title": "Сюжет №17 · Чуть левее · s06 · Проект",
+   "file": "scenes/story_17_s06.json",
+   "langs": {
+    "ru": "lang/story_17.ru.json"
+   }
+  },
+  {
+   "id": "story_17_s07",
+   "title": "Сюжет №17 · Чуть левее · s07 · Назад",
+   "file": "scenes/story_17_s07.json",
+   "langs": {
+    "ru": "lang/story_17.ru.json"
+   }
+  },
+  {
+   "id": "story_17_s08",
+   "title": "Сюжет №17 · Чуть левее · s08 · Смета",
+   "file": "scenes/story_17_s08.json",
+   "langs": {
+    "ru": "lang/story_17.ru.json"
+   }
+  },
+  {
+   "id": "story_17_s09",
+   "title": "Сюжет №17 · Чуть левее · s09 · Возвращение",
+   "file": "scenes/story_17_s09.json",
+   "langs": {
+    "ru": "lang/story_17.ru.json"
+   }
   }
  ]
 }

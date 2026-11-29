@@ -1,0 +1,176 @@
+{
+ "id": "story_17_s06",
+ "start": {
+  "location": "yard",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": 150,
+    "face": "right"
+   },
+   "bld": {
+    "x": 380,
+    "face": "right"
+   },
+   "cl": {
+    "type": "extra",
+    "shirt": "#b05fd0",
+    "sleeve": "#b05fd0",
+    "pants": "#2f3b52",
+    "hair": "#3a2a4a",
+    "glasses": true,
+    "x": 600,
+    "face": "left"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 540,
+   "y": 1000,
+   "zoom": 0.9,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "tr",
+   "prop": "tree17",
+   "x": 880,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "so",
+   "prop": "socket",
+   "x": 880,
+   "y": 980,
+   "layer": "back",
+   "scale": 1.4
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "cat",
+   "prop": "cat17",
+   "x": 900,
+   "y": 690,
+   "layer": "back"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n12",
+   "t": 0.3
+  },
+  {
+   "do": "give",
+   "with": "n12",
+   "gap": 0.0,
+   "who": "eng",
+   "id": "cb",
+   "prop": "clipboard"
+  },
+  {
+   "do": "pose",
+   "with": "n12",
+   "gap": 0.2,
+   "who": "eng",
+   "pose": "think",
+   "dur": 2.0
+  },
+  {
+   "do": "inset",
+   "with": "n12",
+   "gap": 0.8,
+   "id": "pc",
+   "prop": "plan_cmp",
+   "x": 540,
+   "y": 420,
+   "scale": 1.05,
+   "dur": 5.0
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n13",
+   "after": "n12",
+   "gap": 0.25
+  },
+  {
+   "do": "pose",
+   "with": "n13",
+   "gap": 0.4,
+   "who": "eng",
+   "pose": "point",
+   "dur": 2.0
+  },
+  {
+   "do": "emote",
+   "with": "n13",
+   "gap": 0.4,
+   "who": "cl",
+   "emotion": "surprised",
+   "dur": 1.5
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n14",
+   "after": "n13",
+   "gap": 0.25
+  },
+  {
+   "do": "spawn",
+   "with": "n14",
+   "gap": 0.1,
+   "id": "b7",
+   "prop": "bb_ok",
+   "x": 600,
+   "y": 640,
+   "layer": "front",
+   "scale": 1.4
+  },
+  {
+   "do": "remove",
+   "with": "n14",
+   "gap": 2.0,
+   "id": "b7"
+  },
+  {
+   "do": "pose",
+   "with": "n14",
+   "gap": 0.2,
+   "who": "bld",
+   "pose": "facepalm",
+   "dur": 2.2
+  },
+  {
+   "do": "stow",
+   "with": "n14",
+   "gap": 0.2,
+   "id": "cb"
+  },
+  {
+   "do": "emote",
+   "after": "n14",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}
