@@ -66,7 +66,7 @@ def scene_lines(story):
     """[(scene_id, [(key, gap)])] — реплики диктора в порядке следования"""
     out = []
     for f in sorted(glob.glob(f'{ROOT}/scenes/story_{story:02d}_s*.json')):
-        sc = json.load(open(f)); lines = []
+        sc = json.load(open(f, encoding='utf-8')); lines = []
         for b in sc['beats']:
             if b.get('do') == 'say' and b.get('who') == 'narr':
                 lines.append((b['line'], b.get('gap', 0.25) if 'after' in b else None))
@@ -92,7 +92,7 @@ def main():
         return
     if not a.story: ap.error('нужен --story N или --sample')
     e = {'silero': Silero, 'edge': Edge, 'dummy': Dummy}[a.engine](a.voice)
-    lang = json.load(open(f'{ROOT}/lang/story_{a.story:02d}.ru.json'))['lines']
+    lang = json.load(open(f'{ROOT}/lang/story_{a.story:02d}.ru.json', encoding='utf-8'))['lines']
     base = f'{ROOT}/audio/story_{a.story:02d}'; os.makedirs(base + '/scenes', exist_ok=True)
     rows = []; cache = {}
     for sid, lines in scene_lines(a.story):
