@@ -3,7 +3,15 @@ exec(open('s5scenes.py').read().split("CX=440")[0])
 LANG={"snd_trr":"Тр-р-р…","snd_bam":"Бам!","t3d":"3 дня назад","bb_l":"Чуть левее!","bb_l2":"Ещё чуть левее!","bb_u":"Чуть выше!","bb_sofa":"Тут будет диван!",
  "bb_out":"Лучше на улице!","bb_tree":"Вот тут красиво!","bb_ok":"Это я и просила!","bb_nice":"Идеально!","bb_disc":"А скидку?","bb_last":"Теперь чуть левее!",
  "bl_t":"Смета","bl_1":"Розетка","bl_1p":"300 ₽","bl_2":"«Чуть левее» ×47","bl_2p":"479 700 ₽","bl_3":"Итого","bl_3p":"480 000 ₽","pc_t1":"По проекту","pc_t2":"Сейчас"}
-CL={"type":"extra","shirt":"#b05fd0","sleeve":"#b05fd0","pants":"#2f3b52","hair":"#3a2a4a","glasses":True}
+CL={"type":"client","shirt":"#b05fd0","sleeve":"#b05fd0","pants":"#2f3b52","hair":"#3a2a4a","glasses":True}
+HC="#3a2a4a"
+CLIENT={"shirt":"#b05fd0","sleeve":"#b05fd0","pants":"#2f3b52","hair":HC,"glasses":True,"skin":"#f6d2b4","shoe":"#2d2a30","sy":0.98,"tw":106,
+ "torso":[{"t":"poly","pts":[[-50,6],[50,6],[70,112],[-70,112]],"fill":"#2f3b52","stroke":"#1e1b26","sw":6},
+  {"t":"rect","x":-54,"y":0,"w":108,"h":12,"r":5,"fill":"#e9c46a","stroke":"#1e1b26","sw":6},
+  {"t":"poly","pts":[[-34,-204],[0,-160],[34,-204]],"fill":"#f3e3fb","stroke":"#1e1b26","sw":6}],
+ "head_front":[{"t":"circle","x":-12,"y":-110,"r":30,"fill":HC,"stroke":"#1e1b26","sw":6},
+  {"t":"poly","pts":[[-6,-122],[30,-160]],"stroke":"#e9c46a","sw":8,"closed":False},
+  {"t":"path","d":"M -76 -10 Q -60 -78 8 -76 Q 52 -70 72 -30 Q 38 -52 4 -44 Q -34 -38 -76 -10 Z","fill":HC,"stroke":"#1e1b26","sw":6}]}
 class S:
     def __init__(s,id,loc,eng,bld,cl):
         s.id=id; s.loc=loc; s.b=[]; s.prev=None; s.chars={"narr":NARR,"eng":{"x":eng[0],"face":eng[1]},"bld":{"x":bld[0],"face":bld[1]},"cl":{**CL,"x":cl[0],"face":cl[1]}}
@@ -16,7 +24,7 @@ class S:
     def w(s,key,do,g=0,**k): s.b.append({"do":do,"with":key,"gap":g,**k})
     def done(s,tail=0.9):
         s.b.append({"do":"emote","after":s.prev,"gap":0,"who":"eng","emotion":"neutral","dur":tail})
-        json.dump({"id":s.id,"start":{"location":s.loc,"view":"main","chars":s.chars},"defs":{},"beats":s.b},open(D+f'scenes/{s.id}.json','w'),ensure_ascii=False,indent=1)
+        json.dump({"id":s.id,"start":{"location":s.loc,"view":"main","chars":s.chars},"defs":{"characters":{"client":CLIENT}},"beats":s.b},open(D+f'scenes/{s.id}.json','w'),ensure_ascii=False,indent=1)
 def SP(s,i,prop,x,y,layer="back",t=0,**k): s.t0(t,"spawn",id=i,prop=prop,x=x,y=y,layer=layer,**k)
 def BUB(s,key,g,id,prop,x,y=640,dur=1.9): s.w(key,"spawn",g,id=id,prop=prop,x=x,y=y,layer="front",scale=1.4); s.w(key,"remove",g+dur,id=id)
 def DUST(s,key,g,x,y=1000,dur=0.8): s.w(key,"fx",g,kind="dust",x=x,y=y,dur=dur)
