@@ -17,6 +17,7 @@
 - `river_big`
 - `cottage`
 - `cottage2`
+- `night_yard`
 
 ## Предметы (имя · размер примерно W×H · отметки)
 
@@ -32,7 +33,7 @@
 - **bike**: `bike_rider` 126×198 up
 - **bill**: `bill17` 720×460 up; `bill_flat` 96×5 up; `bill_v1` 580×760 up; `bill_v2` 580×760 up; `bill_v3` 580×760 up; `bill_v4` 580×760 up; `bill_w1` 580×860 up; `bill_w2` 580×860 up; `bill_w3` 580×860 up; `bill_w4` 580×860 up
 - **bk**: `bk_cmp` 720×460 up
-- **black**: `black_f` 6400×4800 up; `black_s` 6400×4800 up
+- **black**: `black18` 7000×4800 up; `black_f` 6400×4800 up; `black_s` 6400×4800 up
 - **blanket**: `blanket` 320×118 up
 - **bog**: `bog_chunk` 240×152 up; `bog_pool` 600×96
 - **boiler**: `boiler` 160×260 up
@@ -74,6 +75,7 @@
 - **exc**: `exc_seat` 150×150
 - **excavator**: `excavator` 660×528
 - **fill**: `fill_L` 264×232 up; `fill_R` 264×226 up
+- **fir**: `fir` 400×380 up
 - **flake**: `flake` 18×15
 - **flood**: `flood` 1480×901
 - **fn**: `fn_base` 270×150 up; `fn_btn` 92×330 up; `fn_btn_on` 92×330 up; `fn_cab_b` 254×956 up; `fn_cab_f` 230×620 up; `fn_low` 549×411 up; `fn_motor` 236×296 up; `fn_track` 559×600 up; `fn_up` 350×586 up
@@ -85,7 +87,9 @@
 - **garland**: `garland` — up; `garland_g` 140×38 up
 - **gate**: `gate_fail` 720×460 up; `gate_frame` 500×274
 - **gf**: `gf_a` 880×80; `gf_b` 800×47; `gf_c` 980×50; `gf_d` 1020×80
+- **gg**: `gg1` 520×400 up; `gg2` 520×400 up; `gg3` 520×400 up
 - **girder**: `girder` 430×36 up
+- **gl**: `gl_far` 690×188 up; `gl_fir` 270×350 up; `gl_h2` 272×90 up; `gl_my` 412×143 up; `gl_nb` 312×331 up; `gl_nb0` 312×105 up; `gl_yard` 960×184 up
 - **glow**: `glow_ball` 680×680 up
 - **gr**: `gr_b` 910×166; `gr_bs` 910×132; `gr_c` 910×166
 - **grass**: `grass_clump` —; `grass_mid` —; `grass_stub` —
@@ -97,6 +101,7 @@
 - **heat**: `heat_waves` — up
 - **hill**: `hill` 1688×520 up
 - **house**: `house_f` 500×34; `house_r` 500×162; `house_w` 420×236
+- **hrow**: `hrow_off` 562×321 up; `hrow_on` 562×321 up
 - **hs**: `hs_house` 432×660 up
 - **hum**: `hum_waves` — up; `hum_waves_r` — up
 - **instruction**: `instruction_manual` 230×250 up рука
@@ -114,6 +119,7 @@
 - **moon**: `moon` 300×300 up
 - **mower**: `mower` 270×204 up рука
 - **mud**: `mud_ball` 124×124 up; `mud_front` 760×124; `mud_heap` 230×130 up; `mud_heap_b` 300×170 up; `mud_strip` 7200×112
+- **my**: `my_off` 392×409 up; `my_on` 392×409 up
 - **nails**: `nails` 46×276
 - **night**: `night_dim` 1180×1710 up; `night_dim2` 1180×1710 up; `night_out` 6000×2956 up
 - **no**: `no_steps` 480×480 up
@@ -127,6 +133,7 @@
 - **plaid**: `plaid` 160×140 up
 - **plan**: `plan` 236×172 up рука; `plan_cmp` 720×460 up
 - **plank**: `plank` 72×16 up; `plank_crack` 72×22 up; `plank_sag` 72×16 up
+- **pnl**: `pnl_off` 140×210 up; `pnl_on` 140×210 up
 - **pot**: `pot` 120×100 up; `pot_big` 120×100 up; `pot_steam` 120×100 up
 - **pothole**: `pothole` 240×36
 - **puddle**: `puddle` 320×44; `puddle_b` 300×40
@@ -159,7 +166,7 @@
 - **slab**: `slab` 200×38
 - **sm**: `sm_bad` 720×460 up; `sm_line` 720×460 up; `sm_save` 720×460 up; `sm_warn` 720×460 up
 - **smoke**: `smoke` — up
-- **snd**: `snd_UU` — up; `snd_bam` — up; `snd_bul` — up; `snd_bum` — up; `snd_chmok` — up; `snd_dzin` — up; `snd_hlop` — up; `snd_kap` — up; `snd_krak` — up; `snd_ring` — up; `snd_shk` — up; `snd_shlep` — up; `snd_shsh` — up; `snd_ss` — up; `snd_trr` — up; `snd_tuk` — up; `snd_uu` — up; `snd_zh` — up; `snd_zzz` — up
+- **snd**: `snd_UU` — up; `snd_bam` — up; `snd_bul` — up; `snd_bum` — up; `snd_chmok` — up; `snd_dzin` — up; `snd_hlop` — up; `snd_kap` — up; `snd_krak` — up; `snd_ring` — up; `snd_shchelk` — up; `snd_shk` — up; `snd_shlep` — up; `snd_shsh` — up; `snd_ss` — up; `snd_trr` — up; `snd_tuk` — up; `snd_uu` — up; `snd_zh` — up; `snd_zzz` — up
 - **snow**: `snow_out` 6000×2966 up
 - **snowfall**: `snowfall` — up
 - **socket**: `socket` 56×44
@@ -171,11 +178,12 @@
 - **stone**: `stone` 100×48 up
 - **storm**: `storm_cloud` 1940×370
 - **stove**: `stove` 240×144 up; `stove_fire` — up; `stove_logs` 68×22 up
+- **strip**: `strip1` 250×28 up; `strip_pile` 290×164 up
 - **sub**: `sub_card` 720×460 up
 - **sun**: `sun_ray` 220×220 up
 - **sw**: `sw_long` 480×480 up
 - **sweater**: `sweater_pr` 120×30 up
-- **t**: `t3d` 600×160 up
+- **t**: `t1h` 600×160 up; `t3d` 600×160 up
 - **tank**: `tank` 200×275 up
 - **tap**: `tap` 40×60 up; `tap_handle` 68×62 рука; `tap_part` 20×28
 - **tape**: `tape` 78×56 up рука

@@ -1,0 +1,170 @@
+{
+ "id": "story_18_s09",
+ "start": {
+  "location": "night_yard",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": 300,
+    "face": "right"
+   },
+   "bld": {
+    "x": 480,
+    "face": "right"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 540,
+   "y": 1000,
+   "zoom": 0.9,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "hr",
+   "prop": "hrow_on",
+   "x": 0,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "my",
+   "prop": "my_on",
+   "x": 0,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "g1",
+   "prop": "gl_far",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "g2",
+   "prop": "gl_my",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "g3",
+   "prop": "gl_nb",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "g4",
+   "prop": "gl_yard",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "fr",
+   "prop": "fir",
+   "x": 650,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "gf",
+   "prop": "gl_fir",
+   "x": 650,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "cat",
+   "prop": "cat17",
+   "x": 400,
+   "y": 950,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "ke",
+   "prop": "kettle",
+   "x": 560,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n18",
+   "t": 0.3
+  },
+  {
+   "do": "pose",
+   "with": "n18",
+   "gap": 0.2,
+   "who": "eng",
+   "pose": "tired"
+  },
+  {
+   "do": "emote",
+   "with": "n18",
+   "gap": 0.2,
+   "who": "eng",
+   "emotion": "tired",
+   "dur": 6
+  },
+  {
+   "do": "pose",
+   "with": "n18",
+   "gap": 0.2,
+   "who": "bld",
+   "pose": "hips"
+  },
+  {
+   "do": "emote",
+   "with": "n18",
+   "gap": 0.2,
+   "who": "bld",
+   "emotion": "smug",
+   "dur": 6
+  },
+  {
+   "do": "emote",
+   "after": "n18",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 1.2
+  }
+ ]
+}

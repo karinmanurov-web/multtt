@@ -1,0 +1,212 @@
+{
+ "id": "story_18_s08",
+ "start": {
+  "location": "night_yard",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": 300,
+    "face": "right"
+   },
+   "bld": {
+    "x": 600,
+    "face": "left"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 540,
+   "y": 1000,
+   "zoom": 0.9,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "hr",
+   "prop": "hrow_on",
+   "x": 0,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "my",
+   "prop": "my_on",
+   "x": 0,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "g1",
+   "prop": "gl_far",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "g2",
+   "prop": "gl_my",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "g3",
+   "prop": "gl_nb",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "g4",
+   "prop": "gl_yard",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "fr",
+   "prop": "fir",
+   "x": 650,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "gf",
+   "prop": "gl_fir",
+   "x": 650,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "ke",
+   "prop": "kettle",
+   "x": 450,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "sp",
+   "prop": "strip_pile",
+   "x": 350,
+   "y": 1250,
+   "layer": "back",
+   "scale": 0.6
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "cat",
+   "prop": "cat17",
+   "x": 500,
+   "y": 1242,
+   "layer": "back"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n15",
+   "t": 0.3
+  },
+  {
+   "do": "pose",
+   "with": "n15",
+   "gap": 0.3,
+   "who": "eng",
+   "pose": "point",
+   "dur": 2.0
+  },
+  {
+   "do": "emote",
+   "with": "n15",
+   "gap": 0.3,
+   "who": "eng",
+   "emotion": "angry",
+   "dur": 2.0
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n16",
+   "after": "n15",
+   "gap": 0.25
+  },
+  {
+   "do": "pose",
+   "with": "n16",
+   "gap": 0.2,
+   "who": "bld",
+   "pose": "shrug",
+   "dur": 2.0
+  },
+  {
+   "do": "emote",
+   "with": "n16",
+   "gap": 0.2,
+   "who": "bld",
+   "emotion": "smug",
+   "dur": 2.0
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n17",
+   "after": "n16",
+   "gap": 0.25
+  },
+  {
+   "do": "give",
+   "with": "n17",
+   "gap": 0.1,
+   "who": "bld",
+   "id": "cu",
+   "prop": "cup"
+  },
+  {
+   "do": "emote",
+   "with": "n17",
+   "gap": 0.2,
+   "who": "bld",
+   "emotion": "happy",
+   "dur": 2.0
+  },
+  {
+   "do": "emote",
+   "after": "n17",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

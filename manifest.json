@@ -1143,6 +1143,78 @@
    "langs": {
     "ru": "lang/story_17.ru.json"
    }
+  },
+  {
+   "id": "story_18_s01",
+   "title": "Сюжет №18 · Гирлянда · s01 · Хук",
+   "file": "scenes/story_18_s01.json",
+   "langs": {
+    "ru": "lang/story_18.ru.json"
+   }
+  },
+  {
+   "id": "story_18_s02",
+   "title": "Сюжет №18 · Гирлянда · s02 · Ёлка",
+   "file": "scenes/story_18_s02.json",
+   "langs": {
+    "ru": "lang/story_18.ru.json"
+   }
+  },
+  {
+   "id": "story_18_s03",
+   "title": "Сюжет №18 · Гирлянда · s03 · Дом",
+   "file": "scenes/story_18_s03.json",
+   "langs": {
+    "ru": "lang/story_18.ru.json"
+   }
+  },
+  {
+   "id": "story_18_s04",
+   "title": "Сюжет №18 · Гирлянда · s04 · Сосед",
+   "file": "scenes/story_18_s04.json",
+   "langs": {
+    "ru": "lang/story_18.ru.json"
+   }
+  },
+  {
+   "id": "story_18_s05",
+   "title": "Сюжет №18 · Гирлянда · s05 · Нагрузка",
+   "file": "scenes/story_18_s05.json",
+   "langs": {
+    "ru": "lang/story_18.ru.json"
+   }
+  },
+  {
+   "id": "story_18_s06",
+   "title": "Сюжет №18 · Гирлянда · s06 · Блэкаут",
+   "file": "scenes/story_18_s06.json",
+   "langs": {
+    "ru": "lang/story_18.ru.json"
+   }
+  },
+  {
+   "id": "story_18_s07",
+   "title": "Сюжет №18 · Гирлянда · s07 · Щиток",
+   "file": "scenes/story_18_s07.json",
+   "langs": {
+    "ru": "lang/story_18.ru.json"
+   }
+  },
+  {
+   "id": "story_18_s08",
+   "title": "Сюжет №18 · Гирлянда · s08 · Виновник",
+   "file": "scenes/story_18_s08.json",
+   "langs": {
+    "ru": "lang/story_18.ru.json"
+   }
+  },
+  {
+   "id": "story_18_s09",
+   "title": "Сюжет №18 · Гирлянда · s09 · Финал",
+   "file": "scenes/story_18_s09.json",
+   "langs": {
+    "ru": "lang/story_18.ru.json"
+   }
   }
  ]
 }
