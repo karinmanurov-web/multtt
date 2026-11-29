@@ -102,6 +102,7 @@
 - **kettle**: `kettle` 126×92 up рука
 - **ladder**: `ladder` 52×1120 up
 - **lamp**: `lamp` 124×552; `lamp_glow` 500×380 up; `lamp_off` 68×96 up; `lamp_on` 68×96 up
+- **lb**: `lb1` — up; `lb2` — up; `lb3` — up; `lb4` — up; `lb5` — up
 - **leaves**: `leaves` — up
 - **level**: `level_ok` 340×44 up; `level_tilt` 340×44 up
 - **log**: `log_carry` 457×170 up рука; `log_flat` 446×60 up
@@ -147,6 +148,7 @@
 - **sa**: `sa1` 125×130 up; `sa2` 125×260 up; `sa3` 125×390 up; `sa4` 125×520 up
 - **saw**: `saw` 200×40 up рука
 - **sb**: `sb1` 84×65 up; `sb2` 84×130 up; `sb3` 84×195 up; `sb4` 84×260 up; `sb5` 84×325 up; `sb6` 84×390 up; `sb7` 84×455 up; `sb8` 84×520 up
+- **sec**: `sec_base` 1680×530 up; `sec_crack` 1680×530 up; `sec_cut` 1680×530 up; `sec_drain` 1680×530 up; `sec_f1` 1680×530 up; `sec_f2` 1680×590 up; `sec_flat` 1680×100 up; `sec_full` 1680×530 up; `sec_new` 1680×530 up; `sec_patch` 1680×530 up; `sec_pit` 1680×530 up; `sec_pit0` 1680×530 up; `sec_rut` 1680×530 up; `sec_thaw` 1680×530 up; `sec_wet` 1680×530 up
 - **shelf**: `shelf_board` 490×88 рука; `shelf_books` 194×150; `shelf_bracket` 110×110; `shelf_level` 290×46 up рука; `shelf_wall_holes` 286×26
 - **shovel**: `shovel` 56×232 up
 - **shutter**: `shutter` 216×214 up
@@ -159,12 +161,14 @@
 - **snow**: `snow_out` 6000×2966 up
 - **snowfall**: `snowfall` — up
 - **socket**: `socket` 56×44
+- **soil**: `soil_cards` 720×460 up
 - **spoon**: `spoon` 26×91 up
 - **sprinkler**: `sprinkler` 24×44 up
 - **st**: `st_A` 500×520 up; `st_B` 672×520 up; `st_C1` 792×520 up; `st_C2` 912×520 up; `st_C3` 1032×520 up; `st_D` 1180×536 up; `st_R` 500×646 up
 - **stone**: `stone` 100×48 up
 - **storm**: `storm_cloud` 1940×370
 - **stove**: `stove` 240×144 up; `stove_fire` — up; `stove_logs` 68×22 up
+- **sub**: `sub_card` 720×460 up
 - **sun**: `sun_ray` 220×220 up
 - **sw**: `sw_long` 480×480 up
 - **sweater**: `sweater_pr` 120×30 up
@@ -187,6 +191,7 @@
 - **walkie**: `walkie` 44×122 up рука
 - **wall**: `wall_cracks` 650×150; `wall_hole` 226×212; `wall_splash` — up
 - **water**: `water_thin` 18×113
+- **wd**: `wd_cmp` 720×460 up
 - **win**: `win_new` —
 - **wind**: `wind_a` — up; `wind_b` — up
 - **xs**: `xs_cable` 720×460 up; `xs_fix` 720×460 up; `xs_ok` 720×460 up; `xs_pipe` 720×460 up; `xs_sag` 720×460 up; `xs_tilt` 720×460 up

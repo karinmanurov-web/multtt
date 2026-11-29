@@ -1,0 +1,149 @@
+{
+ "id": "story_16_s05",
+ "start": {
+  "location": "field",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": 300,
+    "face": "right"
+   },
+   "bld": {
+    "x": 790,
+    "face": "left"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 540,
+   "y": 1300,
+   "zoom": 0.8,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "rd",
+   "prop": "sec_f2",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "sn",
+   "prop": "snowfall",
+   "x": 0,
+   "y": 0,
+   "layer": "front"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n13",
+   "t": 0.3
+  },
+  {
+   "do": "remove",
+   "with": "n13",
+   "gap": 0.2,
+   "id": "sn"
+  },
+  {
+   "do": "spawn",
+   "with": "n13",
+   "gap": 0.3,
+   "id": "su",
+   "prop": "sun_ray",
+   "x": 0,
+   "y": 0,
+   "layer": "front"
+  },
+  {
+   "do": "remove",
+   "with": "n13",
+   "gap": 1.5,
+   "id": "rd"
+  },
+  {
+   "do": "spawn",
+   "with": "n13",
+   "gap": 1.5,
+   "id": "rd2",
+   "prop": "sec_thaw",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "do": "fx",
+   "with": "n13",
+   "gap": 1.5,
+   "kind": "dust",
+   "x": 540,
+   "y": 1260,
+   "dur": 0.8
+  },
+  {
+   "do": "fx",
+   "with": "n13",
+   "gap": 1.6,
+   "kind": "dust",
+   "x": 420,
+   "y": 1260,
+   "dur": 0.8
+  },
+  {
+   "do": "pose",
+   "with": "n13",
+   "gap": 0.6,
+   "who": "eng",
+   "pose": "wipe",
+   "dur": 2.0
+  },
+  {
+   "do": "pose",
+   "with": "n13",
+   "gap": 0.6,
+   "who": "bld",
+   "pose": "tired",
+   "dur": 2.0
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n14",
+   "after": "n13",
+   "gap": 0.25
+  },
+  {
+   "do": "pose",
+   "with": "n14",
+   "gap": 0.3,
+   "who": "eng",
+   "pose": "point",
+   "dur": 2.0
+  },
+  {
+   "do": "emote",
+   "after": "n14",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

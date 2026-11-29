@@ -999,6 +999,78 @@
    "langs": {
     "ru": "lang/story_15.ru.json"
    }
+  },
+  {
+   "id": "story_16_s01",
+   "title": "Сюжет №16 · Откуда берутся ямы · s01 · Яма",
+   "file": "scenes/story_16_s01.json",
+   "langs": {
+    "ru": "lang/story_16.ru.json"
+   }
+  },
+  {
+   "id": "story_16_s02",
+   "title": "Сюжет №16 · Откуда берутся ямы · s02 · Дорожный пирог",
+   "file": "scenes/story_16_s02.json",
+   "langs": {
+    "ru": "lang/story_16.ru.json"
+   }
+  },
+  {
+   "id": "story_16_s03",
+   "title": "Сюжет №16 · Откуда берутся ямы · s03 · Грунт",
+   "file": "scenes/story_16_s03.json",
+   "langs": {
+    "ru": "lang/story_16.ru.json"
+   }
+  },
+  {
+   "id": "story_16_s04",
+   "title": "Сюжет №16 · Откуда берутся ямы · s04 · Мороз",
+   "file": "scenes/story_16_s04.json",
+   "langs": {
+    "ru": "lang/story_16.ru.json"
+   }
+  },
+  {
+   "id": "story_16_s05",
+   "title": "Сюжет №16 · Откуда берутся ямы · s05 · Весна",
+   "file": "scenes/story_16_s05.json",
+   "langs": {
+    "ru": "lang/story_16.ru.json"
+   }
+  },
+  {
+   "id": "story_16_s06",
+   "title": "Сюжет №16 · Откуда берутся ямы · s06 · Вода",
+   "file": "scenes/story_16_s06.json",
+   "langs": {
+    "ru": "lang/story_16.ru.json"
+   }
+  },
+  {
+   "id": "story_16_s07",
+   "title": "Сюжет №16 · Откуда берутся ямы · s07 · Грузовики",
+   "file": "scenes/story_16_s07.json",
+   "langs": {
+    "ru": "lang/story_16.ru.json"
+   }
+  },
+  {
+   "id": "story_16_s08",
+   "title": "Сюжет №16 · Откуда берутся ямы · s08 · Заплатка",
+   "file": "scenes/story_16_s08.json",
+   "langs": {
+    "ru": "lang/story_16.ru.json"
+   }
+  },
+  {
+   "id": "story_16_s09",
+   "title": "Сюжет №16 · Откуда берутся ямы · s09 · Настоящий ремонт",
+   "file": "scenes/story_16_s09.json",
+   "langs": {
+    "ru": "lang/story_16.ru.json"
+   }
   }
  ]
 }
