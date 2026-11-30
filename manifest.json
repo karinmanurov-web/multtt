@@ -1215,6 +1215,118 @@
    "langs": {
     "ru": "lang/story_18.ru.json"
    }
+  },
+  {
+   "id": "story_19_s01",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 1 · s01 · Хук",
+   "file": "scenes/story_19_s01.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
+  },
+  {
+   "id": "story_19_s02",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 1 · s02 · Забор",
+   "file": "scenes/story_19_s02.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
+  },
+  {
+   "id": "story_19_s03",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 1 · s03 · Кот в кадре",
+   "file": "scenes/story_19_s03.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
+  },
+  {
+   "id": "story_19_s04",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 1 · s04 · Папки",
+   "file": "scenes/story_19_s04.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
+  },
+  {
+   "id": "story_19_s05",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 1 · s05 · Задержание",
+   "file": "scenes/story_19_s05.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
+  },
+  {
+   "id": "story_19_s06",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 1 · s06 · В офисе",
+   "file": "scenes/story_19_s06.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
+  },
+  {
+   "id": "story_19_s07",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 1 · s07 · Допрос",
+   "file": "scenes/story_19_s07.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
+  },
+  {
+   "id": "story_19_s08",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 2 · s08 · Работа",
+   "file": "scenes/story_19_s08.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
+  },
+  {
+   "id": "story_19_s09",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 2 · s09 · Чертёж",
+   "file": "scenes/story_19_s09.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
+  },
+  {
+   "id": "story_19_s10",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 2 · s10 · Эксперимент",
+   "file": "scenes/story_19_s10.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
+  },
+  {
+   "id": "story_19_s11",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 2 · s11 · Строитель",
+   "file": "scenes/story_19_s11.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
+  },
+  {
+   "id": "story_19_s12",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 2 · s12 · Инспектор",
+   "file": "scenes/story_19_s12.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
+  },
+  {
+   "id": "story_19_s13",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 2 · s13 · Выезд",
+   "file": "scenes/story_19_s13.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
+  },
+  {
+   "id": "story_19_s14",
+   "title": "Сюжет №19 · Откуда этот кот? · Часть 2 · s14 · Следующий объект",
+   "file": "scenes/story_19_s14.json",
+   "langs": {
+    "ru": "lang/story_19.ru.json"
+   }
   }
  ]
 }
