@@ -1,0 +1,143 @@
+{
+ "id": "story_21_s05",
+ "start": {
+  "location": "office",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": -300,
+    "face": "right"
+   },
+   "bld": {
+    "x": -300,
+    "face": "right"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 540,
+   "y": 1000,
+   "zoom": 0.9,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "dk",
+   "prop": "desk19",
+   "x": 700,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "sh",
+   "prop": "shelf21",
+   "x": 880,
+   "y": 760,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "cm",
+   "prop": "cam21",
+   "x": 1010,
+   "y": 760,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "ct",
+   "prop": "cat17",
+   "x": 730,
+   "y": 980,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "nt",
+   "prop": "dark21",
+   "x": 0,
+   "y": 0,
+   "layer": "front"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "gw",
+   "prop": "glow21",
+   "x": 610,
+   "y": 850,
+   "layer": "front"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n08",
+   "t": 0.3
+  },
+  {
+   "do": "move",
+   "with": "n08",
+   "gap": 0.2,
+   "id": "ct",
+   "x": 780,
+   "y": 958,
+   "dur": 0.8,
+   "ease": "inOut"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n09",
+   "after": "n08",
+   "gap": 0.25
+  },
+  {
+   "do": "inset",
+   "with": "n09",
+   "gap": 0.2,
+   "id": "s1",
+   "prop": "bpscr_bad",
+   "x": 700,
+   "y": 470,
+   "scale": 0.62,
+   "dur": 2.4
+  },
+  {
+   "do": "inset",
+   "with": "n09",
+   "gap": 2.7,
+   "id": "s2",
+   "prop": "bpscr_ok",
+   "x": 700,
+   "y": 470,
+   "scale": 0.62,
+   "dur": 2.2
+  },
+  {
+   "do": "emote",
+   "after": "n09",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

@@ -34,13 +34,17 @@
 - **bike**: `bike_rider` 126×198 up
 - **bill**: `bill17` 720×460 up; `bill_flat` 96×5 up; `bill_v1` 580×760 up; `bill_v2` 580×760 up; `bill_v3` 580×760 up; `bill_v4` 580×760 up; `bill_w1` 580×860 up; `bill_w2` 580×860 up; `bill_w3` 580×860 up; `bill_w4` 580×860 up
 - **bk**: `bk_cmp` 720×460 up
+- **bko**: `bko1` 168×62 up; `bko2` 168×92 up
 - **black**: `black18` 7000×4800 up; `black_f` 6400×4800 up; `black_s` 6400×4800 up
 - **blanket**: `blanket` 320×118 up
 - **bog**: `bog_chunk` 240×152 up; `bog_pool` 600×96
 - **boiler**: `boiler` 160×260 up
+- **book**: `book21` 100×72 up
+- **books**: `books2` 100×76 up
 - **bowl**: `bowl` 104×60 up
 - **box**: `box` 120×100 up рука
 - **bp**: `bp_bad` 140×14 up; `bp_ok` 140×14 up; `bp_ok2` 140×14 up
+- **bpscr**: `bpscr_bad` 600×380 up; `bpscr_ok` 600×380 up
 - **brick**: `brick` 72×34 up рука; `brick20` 60×18 up; `brick_pile` 100×84 up; `brick_pile_s` 208×108; `brick_stove` 160×182 up; `brick_wall` 430×471
 - **brush**: `brush_dry` 36×160 up; `brush_g1` 36×160 up; `brush_g2` 36×160 up; `brush_h` 20×120
 - **btn**: `btn_reset` 180×112 up
@@ -48,6 +52,7 @@
 - **bump**: `bump` 340×60
 - **cal**: `cal_page` 780×790; `cal_w` 160×240 up
 - **calc**: `calc` 68×100 рука; `calc19` 660×380 up
+- **cam**: `cam21` 82×26 up
 - **can**: `can_e` 110×150 up рука; `can_g1` 110×150 up рука; `can_g2` 110×150 up рука
 - **cap**: `cap_part` 28×18
 - **car**: `car` 905×526; `car_blue` 905×526; `car_blue_l` 905×526; `car_green` 905×526; `car_green_l` 905×526; `car_seat` 240×250; `car_white` 905×526; `car_white_l` 905×526; `car_yellow` 905×526; `car_yellow_l` 905×526
@@ -67,7 +72,7 @@
 - **crane**: `crane20` 620×700 up; `crane_cab` 28×524 up; `crane_car` 120×170 up; `crane_jib` 1060×140 up; `crane_tw` 140×1550 up
 - **cup**: `cup` 57×56 up рука
 - **curbs**: `curbs` 7200×282
-- **dark**: `dark` 1700×2600; `dark20` 7000×4800 up
+- **dark**: `dark` 1700×2600; `dark20` 7000×4800 up; `dark21` 7000×4800 up
 - **desk**: `desk19` 480×460 up
 - **dirt**: `dirt_big` 350×160; `dirt_pile` 270×150; `dirt_strip` 3600×112
 - **door**: `door_closed` 228×575; `door_cut` 228×485; `door_open` 228×575; `door_step` 184×46 up
@@ -88,6 +93,7 @@
 - **fn**: `fn_base` 270×150 up; `fn_btn` 92×330 up; `fn_btn_on` 92×330 up; `fn_cab_b` 254×956 up; `fn_cab_f` 230×620 up; `fn_low` 549×411 up; `fn_motor` 236×296 up; `fn_track` 559×600 up; `fn_up` 350×586 up
 - **fnd**: `fnd_a` 420×40; `fnd_b` 640×40; `fnd_c` 880×40; `fnd_cx` 880×40
 - **folder**: `folder` 96×128 up
+- **food**: `food21` 84×124 up
 - **fountain**: `fountain` 524×1040
 - **frame**: `frame19` 400×480 up
 - **fridge**: `fridge_ov` — up; `fridge_ov2` — up
@@ -99,7 +105,7 @@
 - **gg**: `gg1` 520×400 up; `gg2` 520×400 up; `gg3` 520×400 up
 - **girder**: `girder` 430×36 up
 - **gl**: `gl_far` 690×188 up; `gl_fir` 270×350 up; `gl_h2` 272×90 up; `gl_my` 412×143 up; `gl_nb` 312×331 up; `gl_nb0` 312×105 up; `gl_yard` 960×184 up
-- **glow**: `glow_ball` 680×680 up
+- **glow**: `glow21` 340×340 up; `glow_ball` 680×680 up
 - **gr**: `gr_b` 910×166; `gr_bs` 910×132; `gr_c` 910×166
 - **grass**: `grass_clump` —; `grass_mid` —; `grass_stub` —
 - **gravel**: `gravel_pile` 340×160; `gravel_seg` 244×112
@@ -173,7 +179,7 @@
 - **sb**: `sb1` 84×65 up; `sb2` 84×130 up; `sb3` 84×195 up; `sb4` 84×260 up; `sb5` 84×325 up; `sb6` 84×390 up; `sb7` 84×455 up; `sb8` 84×520 up
 - **scr**: `scr_ask` 680×420 up; `scr_err` 680×420 up; `scr_res` 680×420 up
 - **sec**: `sec_base` 1680×530 up; `sec_crack` 1680×530 up; `sec_cut` 1680×530 up; `sec_drain` 1680×530 up; `sec_f1` 1680×530 up; `sec_f2` 1680×590 up; `sec_flat` 1680×100 up; `sec_full` 1680×530 up; `sec_new` 1680×530 up; `sec_patch` 1680×530 up; `sec_pit` 1680×530 up; `sec_pit0` 1680×530 up; `sec_rut` 1680×530 up; `sec_thaw` 1680×530 up; `sec_wet` 1680×530 up
-- **shelf**: `shelf_board` 490×88 рука; `shelf_books` 194×150; `shelf_bracket` 110×110; `shelf_level` 290×46 up рука; `shelf_wall_holes` 286×26
+- **shelf**: `shelf21` 360×164 up; `shelf_board` 490×88 рука; `shelf_books` 194×150; `shelf_bracket` 110×110; `shelf_level` 290×46 up рука; `shelf_wall_holes` 286×26
 - **shovel**: `shovel` 56×232 up
 - **shutter**: `shutter` 216×214 up
 - **sign**: `sign` 128×484
@@ -224,3 +230,4 @@
 - **win**: `win_new` —
 - **wind**: `wind_a` — up; `wind_b` — up
 - **xs**: `xs_cable` 720×460 up; `xs_fix` 720×460 up; `xs_ok` 720×460 up; `xs_pipe` 720×460 up; `xs_sag` 720×460 up; `xs_tilt` 720×460 up
+- **zz**: `zz21` — up

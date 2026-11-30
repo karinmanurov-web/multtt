@@ -1,0 +1,168 @@
+{
+ "id": "story_21_s04",
+ "start": {
+  "location": "office",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": -300,
+    "face": "right"
+   },
+   "bld": {
+    "x": -300,
+    "face": "right"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 540,
+   "y": 1000,
+   "zoom": 0.9,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "dk",
+   "prop": "desk19",
+   "x": 700,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "sh",
+   "prop": "shelf21",
+   "x": 880,
+   "y": 760,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "cm",
+   "prop": "cam21",
+   "x": 1010,
+   "y": 760,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "ct",
+   "prop": "cat17",
+   "x": 790,
+   "y": 980,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "nt",
+   "prop": "dark21",
+   "x": 0,
+   "y": 0,
+   "layer": "front"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "bp",
+   "prop": "bp_bad",
+   "x": 640,
+   "y": 980,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "bo",
+   "prop": "bko1",
+   "x": 730,
+   "y": 980,
+   "layer": "front"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n06",
+   "t": 0.3
+  },
+  {
+   "do": "remove",
+   "with": "n06",
+   "gap": 1.4,
+   "id": "bo"
+  },
+  {
+   "do": "spawn",
+   "with": "n06",
+   "gap": 1.4,
+   "id": "bo2",
+   "prop": "bko2",
+   "x": 730,
+   "y": 980,
+   "layer": "front"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n07",
+   "after": "n06",
+   "gap": 0.25
+  },
+  {
+   "do": "remove",
+   "with": "n07",
+   "gap": 0.6,
+   "id": "bo2"
+  },
+  {
+   "do": "spawn",
+   "with": "n07",
+   "gap": 0.6,
+   "id": "bo3",
+   "prop": "bko1",
+   "x": 730,
+   "y": 980,
+   "layer": "front"
+  },
+  {
+   "do": "remove",
+   "with": "n07",
+   "gap": 1.9,
+   "id": "bo3"
+  },
+  {
+   "do": "spawn",
+   "with": "n07",
+   "gap": 1.9,
+   "id": "bo4",
+   "prop": "bko2",
+   "x": 730,
+   "y": 980,
+   "layer": "front"
+  },
+  {
+   "do": "emote",
+   "after": "n07",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

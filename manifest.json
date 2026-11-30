@@ -1439,6 +1439,70 @@
    "langs": {
     "ru": "lang/story_20.ru.json"
    }
+  },
+  {
+   "id": "story_21_s01",
+   "title": "Сюжет №21 · Ночная смена · s01 · Вопрос",
+   "file": "scenes/story_21_s01.json",
+   "langs": {
+    "ru": "lang/story_21.ru.json"
+   }
+  },
+  {
+   "id": "story_21_s02",
+   "title": "Сюжет №21 · Ночная смена · s02 · Камера",
+   "file": "scenes/story_21_s02.json",
+   "langs": {
+    "ru": "lang/story_21.ru.json"
+   }
+  },
+  {
+   "id": "story_21_s03",
+   "title": "Сюжет №21 · Ночная смена · s03 · Книга [CCTV]",
+   "file": "scenes/story_21_s03.json",
+   "langs": {
+    "ru": "lang/story_21.ru.json"
+   }
+  },
+  {
+   "id": "story_21_s04",
+   "title": "Сюжет №21 · Ночная смена · s04 · Чтение [CCTV]",
+   "file": "scenes/story_21_s04.json",
+   "langs": {
+    "ru": "lang/story_21.ru.json"
+   }
+  },
+  {
+   "id": "story_21_s05",
+   "title": "Сюжет №21 · Ночная смена · s05 · Чертёж [CCTV]",
+   "file": "scenes/story_21_s05.json",
+   "langs": {
+    "ru": "lang/story_21.ru.json"
+   }
+  },
+  {
+   "id": "story_21_s06",
+   "title": "Сюжет №21 · Ночная смена · s06 · Сон [CCTV]",
+   "file": "scenes/story_21_s06.json",
+   "langs": {
+    "ru": "lang/story_21.ru.json"
+   }
+  },
+  {
+   "id": "story_21_s07",
+   "title": "Сюжет №21 · Ночная смена · s07 · Утро",
+   "file": "scenes/story_21_s07.json",
+   "langs": {
+    "ru": "lang/story_21.ru.json"
+   }
+  },
+  {
+   "id": "story_21_s08",
+   "title": "Сюжет №21 · Ночная смена · s08 · Инспектор",
+   "file": "scenes/story_21_s08.json",
+   "langs": {
+    "ru": "lang/story_21.ru.json"
+   }
   }
  ]
 }
