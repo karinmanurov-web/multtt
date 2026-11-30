@@ -47,7 +47,7 @@
    "do": "spawn",
    "id": "ct",
    "prop": "cat_lie",
-   "x": 780,
+   "x": 960,
    "y": 1085,
    "layer": "back"
   },

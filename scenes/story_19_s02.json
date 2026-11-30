@@ -13,11 +13,11 @@
     "sy": 0.8
    },
    "eng": {
-    "x": 200,
+    "x": 90,
     "face": "right"
    },
    "bld": {
-    "x": 440,
+    "x": 330,
     "face": "right"
    }
   }
@@ -47,7 +47,7 @@
    "do": "spawn",
    "id": "ct",
    "prop": "cat_lie",
-   "x": 780,
+   "x": 960,
    "y": 1085,
    "layer": "back"
   },
