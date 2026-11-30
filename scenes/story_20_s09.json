@@ -1,0 +1,124 @@
+{
+ "id": "story_20_s09",
+ "start": {
+  "location": "field",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": 190,
+    "face": "right"
+   },
+   "bld": {
+    "x": 500,
+    "face": "right"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 540,
+   "y": 1000,
+   "zoom": 0.9,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "vd",
+   "prop": "void20",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "bt",
+   "prop": "btn_reset",
+   "x": 860,
+   "y": 1250,
+   "layer": "back",
+   "scale": 1.2
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n16",
+   "t": 0.3
+  },
+  {
+   "do": "inset",
+   "with": "n16",
+   "gap": 0.2,
+   "id": "l0",
+   "prop": "lb20_0",
+   "x": 540,
+   "y": 520,
+   "scale": 1.0,
+   "dur": 2.4
+  },
+  {
+   "do": "pose",
+   "with": "n16",
+   "gap": 0.3,
+   "who": "bld",
+   "pose": "hips"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n17",
+   "after": "n16",
+   "gap": 0.25
+  },
+  {
+   "do": "inset",
+   "with": "n17",
+   "gap": 0.2,
+   "id": "l1",
+   "prop": "lb20_1",
+   "x": 540,
+   "y": 520,
+   "scale": 1.0,
+   "dur": 3.0
+  },
+  {
+   "do": "spawn",
+   "with": "n17",
+   "gap": 0.0,
+   "id": "ct",
+   "prop": "cat17",
+   "x": -100,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "do": "move",
+   "with": "n17",
+   "gap": 0.0,
+   "id": "ct",
+   "x": 1250,
+   "dur": 6.0,
+   "ease": "linear"
+  },
+  {
+   "do": "emote",
+   "after": "n17",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

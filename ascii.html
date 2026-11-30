@@ -22,6 +22,8 @@
  <label>с <input id="t0" type="number" value="0" min="0" step="0.5"></label>
  <label>по <input id="t1" type="number" value="8" min="1" step="0.5"></label>
  <label><input id="loop" type="checkbox" checked> по кругу</label>
+ <span class="hint">цепочка сцен: добавьте в адрес &amp;to=ID_последней_сцены</span>
+ <label><input id="subs" type="checkbox" checked> субтитры</label>
  <button id="play" class="p">▶ Играть</button>
  <button id="hide">Скрыть панель (H)</button>
  <span class="hint" id="st"></span>
@@ -33,8 +35,8 @@
 const $=id=>document.getElementById(id), W=540, H=960;
 const src=$('src'), out=$('out'), octx=out.getContext('2d');
 const eng=new Mult.Engine(src); eng.setQuality(0.5); eng.flags.subs=false;
-const small=document.createElement('canvas'), sctx=small.getContext('2d',{willReadFrequently:true});
-let manifest=null, lib=null, dur=8, playing=false, t0=0, startWall=0, cur=null;
+const sub2=document.createElement('canvas'), small=document.createElement('canvas'), sctx=small.getContext('2d',{willReadFrequently:true});
+let chainTo=null, manifest=null, lib=null, dur=8, playing=false, t0=0, startWall=0, cur=null;
 const params=new URLSearchParams(location.search);
 async function j(u){const r=await fetch(u,{cache:'no-store'}); if(!r.ok) throw new Error(u+' '+r.status); return r.json();}
 async function loadScene(id){
@@ -42,12 +44,14 @@ async function loadScene(id){
   const tx=e.langs&&e.langs.ru?await j(e.langs.ru):{lines:{}};
   eng.setLibrary(lib); eng.setTexts(tx);
   const rep=eng.load(await j(e.file)); dur=(rep.info&&rep.info.duration)||8;
-  $('t1').value=Math.min(+(+$('t1').value||8),Math.ceil(dur)); cur=id;
+  $('t1').value=Math.ceil(dur*10)/10; cur=id;
   $('st').textContent='длительность '+dur.toFixed(1)+' с';
 }
 const RAMP=' .,:;i1tfLCG08@';   // от пустого к плотному
+const sub=document.createElement('canvas'), subx=sub.getContext('2d',{willReadFrequently:true}); sub.width=W; sub.height=H;
 function frame(t){
-  eng.render(Math.min(t,dur));
+  const tt=Math.min(t,dur); const wantSubs=$('subs').checked;
+  eng.flags.subs=false; eng.render(tt);
   const cols=Math.max(40,Math.min(200,+$('cols').value||80)), cw=out.width/cols, ch=cw*2.0, rows=Math.floor(out.height/ch);
   const K=3; small.width=cols*K; small.height=rows*K; sctx.drawImage(src,0,0,small.width,small.height);
   const d=sctx.getImageData(0,0,small.width,small.height).data, style=$('selStyle').value;
@@ -75,12 +79,14 @@ function frame(t){
     else { const k=inkf>0.2?1.25:1; col=`rgb(${Math.min(255,ar*k+35)|0},${Math.min(255,ag*k+35)|0},${Math.min(255,ab*k+35)|0})`; }
     octx.fillStyle=col; octx.fillText(RAMP[idx],c*cw+cw/2,r*ch);
   }}
+  if(wantSubs && eng.C){ for(const sy of eng.C.says){ if(tt>=sy.t0&&tt<sy.t1){ octx.save(); octx.setTransform(out.width/1080,0,0,out.height/1920,0,0); eng._drawSub(octx,eng.T(sy.line)); octx.restore(); break; } } }
 }
 function tick(){
   if(!playing) return;
   let a=+$('t0').value||0, b=Math.min(+$('t1').value||dur,dur);
   let t=a+(performance.now()-startWall)/1000;
-  if(t>=b){ if($('loop').checked){startWall=performance.now();t=a;} else {playing=false;$('play').textContent='▶ Играть';t=b;} }
+  if(t>=b && chainTo && cur!==chainTo){ const i=manifest.scenes.findIndex(x=>x.id===cur); playing=false; loadScene(manifest.scenes[i+1].id).then(()=>{$('selScene').value=cur; $('t0').value=0; playing=true; startWall=performance.now(); tick();}); return; }
+  if(t>=b){ if($('loop').checked&&!chainTo){startWall=performance.now();t=a;} else {playing=false;$('play').textContent='▶ Играть';t=b;} }
   frame(t); if(playing) requestAnimationFrame(tick);
 }
 $('play').onclick=()=>{ playing=!playing; $('play').textContent=playing?'⏸ Пауза':'▶ Играть'; if(playing){startWall=performance.now();tick();} };
@@ -91,7 +97,7 @@ for(const id of ['selStyle','cols','t0','t1']) $(id).onchange=()=>{ if(!playing)
 (async()=>{
   manifest=await j('manifest.json'); lib=await j('library.json');
   for(const s of manifest.scenes){const o=document.createElement('option'); o.value=s.id; o.textContent=s.title||s.id; $('selScene').appendChild(o);}
-  const q=params.get('scene')||manifest.scenes[manifest.scenes.length-1].id; $('selScene').value=q;
+  chainTo=params.get('to'); const q=params.get('scene')||manifest.scenes[manifest.scenes.length-1].id; $('selScene').value=q;
   if(params.get('style')) $('selStyle').value=params.get('style'); if(params.get('cols')) $('cols').value=params.get('cols');
   if(params.get('t0')) $('t0').value=params.get('t0'); await loadScene(q); if(params.get('t1')) $('t1').value=params.get('t1');
   frame(+$('t0').value||0);

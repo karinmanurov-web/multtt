@@ -1,0 +1,150 @@
+{
+ "id": "story_20_s02",
+ "start": {
+  "location": "office",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": 190,
+    "face": "right"
+   },
+   "bld": {
+    "x": 600,
+    "face": "right"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 540,
+   "y": 1000,
+   "zoom": 0.9,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "dk",
+   "prop": "desk19",
+   "x": 760,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "give",
+   "who": "bld",
+   "id": "cu",
+   "prop": "cup"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n02",
+   "t": 0.3
+  },
+  {
+   "do": "emote",
+   "with": "n02",
+   "gap": 0.2,
+   "who": "bld",
+   "emotion": "surprised",
+   "dur": 1.5
+  },
+  {
+   "do": "stow",
+   "with": "n02",
+   "gap": 0.5,
+   "id": "cu"
+  },
+  {
+   "do": "spawn",
+   "with": "n02",
+   "gap": 0.5,
+   "id": "cu2",
+   "prop": "cup",
+   "x": 840,
+   "y": 960,
+   "layer": "front"
+  },
+  {
+   "do": "fx",
+   "with": "n02",
+   "gap": 0.8,
+   "kind": "sparks",
+   "x": 840,
+   "y": 950,
+   "dur": 1.0
+  },
+  {
+   "do": "emote",
+   "with": "n02",
+   "gap": 0.8,
+   "who": "eng",
+   "emotion": "shocked",
+   "dur": 2.0
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n03",
+   "after": "n02",
+   "gap": 0.25
+  },
+  {
+   "do": "inset",
+   "with": "n03",
+   "gap": 0.2,
+   "id": "er",
+   "prop": "scr_err",
+   "x": 540,
+   "y": 480,
+   "scale": 0.95,
+   "dur": 1.2
+  },
+  {
+   "do": "fx",
+   "with": "n03",
+   "gap": 0.3,
+   "kind": "flash",
+   "dur": 0.3
+  },
+  {
+   "do": "inset",
+   "with": "n03",
+   "gap": 1.7,
+   "id": "er2",
+   "prop": "scr_err",
+   "x": 540,
+   "y": 480,
+   "scale": 0.95,
+   "dur": 1.2
+  },
+  {
+   "do": "fx",
+   "with": "n03",
+   "gap": 1.8,
+   "kind": "flash",
+   "dur": 0.3
+  },
+  {
+   "do": "emote",
+   "after": "n03",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

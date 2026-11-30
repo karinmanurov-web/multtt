@@ -1,0 +1,174 @@
+{
+ "id": "story_20_s13",
+ "start": {
+  "location": "field",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": 190,
+    "face": "right"
+   },
+   "bld": {
+    "x": 480,
+    "face": "right"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 540,
+   "y": 1000,
+   "zoom": 0.9,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "hs",
+   "prop": "frame19",
+   "x": 780,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "cr",
+   "prop": "crane20",
+   "x": 980,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n24",
+   "t": 0.3
+  },
+  {
+   "do": "pose",
+   "with": "n24",
+   "gap": 0.3,
+   "who": "bld",
+   "pose": "cheer",
+   "dur": 2.5
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n25",
+   "after": "n24",
+   "gap": 0.25
+  },
+  {
+   "do": "spawn",
+   "with": "n25",
+   "gap": 0.3,
+   "id": "e0",
+   "prop": "err_tag",
+   "x": 500,
+   "y": 660,
+   "layer": "front"
+  },
+  {
+   "do": "remove",
+   "with": "n25",
+   "gap": 0.6,
+   "id": "e0"
+  },
+  {
+   "do": "spawn",
+   "with": "n25",
+   "gap": 0.8,
+   "id": "e1",
+   "prop": "err_tag",
+   "x": 500,
+   "y": 660,
+   "layer": "front"
+  },
+  {
+   "do": "remove",
+   "with": "n25",
+   "gap": 1.1,
+   "id": "e1"
+  },
+  {
+   "do": "spawn",
+   "with": "n25",
+   "gap": 1.3,
+   "id": "e2",
+   "prop": "err_tag",
+   "x": 500,
+   "y": 660,
+   "layer": "front"
+  },
+  {
+   "do": "remove",
+   "with": "n25",
+   "gap": 1.6,
+   "id": "e2"
+  },
+  {
+   "do": "spawn",
+   "with": "n25",
+   "gap": 2.0,
+   "id": "e9",
+   "prop": "err_tag",
+   "x": 500,
+   "y": 660,
+   "layer": "front"
+  },
+  {
+   "do": "emote",
+   "with": "n25",
+   "gap": 0.4,
+   "who": "eng",
+   "emotion": "shocked",
+   "dur": 2.0
+  },
+  {
+   "do": "pose",
+   "with": "n25",
+   "gap": 0.6,
+   "who": "eng",
+   "pose": "point",
+   "dur": 2.0
+  },
+  {
+   "do": "spawn",
+   "with": "n25",
+   "gap": 1.0,
+   "id": "b2",
+   "prop": "bb20b",
+   "x": 190,
+   "y": 520,
+   "layer": "front",
+   "scale": 1.2
+  },
+  {
+   "do": "remove",
+   "with": "n25",
+   "gap": 4.0,
+   "id": "b2"
+  },
+  {
+   "do": "emote",
+   "after": "n25",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

@@ -30,7 +30,7 @@
 - **badge**: `badge19` 440×520 up
 - **ball**: `ball` 56×56
 - **base**: `base_seg` 244×266
-- **bb**: `bb19b` 385×120 up; `bb19e` 616×166 up; `bb_disc` 238×110 up; `bb_l` 301×110 up; `bb_l2` 385×110 up; `bb_last` 448×110 up; `bb_nice` 259×110 up; `bb_ok` 406×110 up; `bb_out` 385×110 up; `bb_sofa` 406×110 up; `bb_tree` 364×110 up; `bb_u` 280×110 up
+- **bb**: `bb19b` 385×120 up; `bb19e` 616×166 up; `bb20a` 346×120 up; `bb20b` 484×166 up; `bb_disc` 238×110 up; `bb_l` 301×110 up; `bb_l2` 385×110 up; `bb_last` 448×110 up; `bb_nice` 259×110 up; `bb_ok` 406×110 up; `bb_out` 385×110 up; `bb_sofa` 406×110 up; `bb_tree` 364×110 up; `bb_u` 280×110 up
 - **bike**: `bike_rider` 126×198 up
 - **bill**: `bill17` 720×460 up; `bill_flat` 96×5 up; `bill_v1` 580×760 up; `bill_v2` 580×760 up; `bill_v3` 580×760 up; `bill_v4` 580×760 up; `bill_w1` 580×860 up; `bill_w2` 580×860 up; `bill_w3` 580×860 up; `bill_w4` 580×860 up
 - **bk**: `bk_cmp` 720×460 up
@@ -41,8 +41,9 @@
 - **bowl**: `bowl` 104×60 up
 - **box**: `box` 120×100 up рука
 - **bp**: `bp_bad` 140×14 up; `bp_ok` 140×14 up; `bp_ok2` 140×14 up
-- **brick**: `brick` 72×34 up рука; `brick_pile` 100×84 up; `brick_pile_s` 208×108; `brick_stove` 160×182 up; `brick_wall` 430×471
+- **brick**: `brick` 72×34 up рука; `brick20` 60×18 up; `brick_pile` 100×84 up; `brick_pile_s` 208×108; `brick_stove` 160×182 up; `brick_wall` 430×471
 - **brush**: `brush_dry` 36×160 up; `brush_g1` 36×160 up; `brush_g2` 36×160 up; `brush_h` 20×120
+- **btn**: `btn_reset` 180×112 up
 - **bucket**: `bucket` 100×130
 - **bump**: `bump` 340×60
 - **cal**: `cal_page` 780×790; `cal_w` 160×240 up
@@ -63,10 +64,10 @@
 - **coffee**: `coffee` 60×110 up рука
 - **cold**: `cold_living` 536×536 up; `cold_tint` 6400×4000 up; `cold_waves` — up
 - **cone**: `cone` 88×100 up рука
-- **crane**: `crane_cab` 28×524 up; `crane_car` 120×170 up; `crane_jib` 1060×140 up; `crane_tw` 140×1550 up
+- **crane**: `crane20` 620×700 up; `crane_cab` 28×524 up; `crane_car` 120×170 up; `crane_jib` 1060×140 up; `crane_tw` 140×1550 up
 - **cup**: `cup` 57×56 up рука
 - **curbs**: `curbs` 7200×282
-- **dark**: `dark` 1700×2600
+- **dark**: `dark` 1700×2600; `dark20` 7000×4800 up
 - **desk**: `desk19` 480×460 up
 - **dirt**: `dirt_big` 350×160; `dirt_pile` 270×150; `dirt_strip` 3600×112
 - **door**: `door_closed` 228×575; `door_cut` 228×485; `door_open` 228×575; `door_step` 184×46 up
@@ -75,6 +76,7 @@
 - **drop**: `drop` 14×22 up
 - **dump**: `dump_bed` 652×268; `dump_bed_full` 652×308; `dump_truck` 1032×438
 - **emb**: `emb_a` 1000×176 up; `emb_b` 1500×316 up; `emb_c` 2200×456 up
+- **err**: `err_tag` 240×70 up
 - **exc**: `exc_seat` 150×150
 - **excavator**: `excavator` 660×528
 - **fence**: `fence19` 520×170 up
@@ -92,6 +94,7 @@
 - **garage**: `garage` 248×176; `garage_f` 220×40
 - **garland**: `garland` — up; `garland_g` 140×38 up
 - **gate**: `gate_fail` 720×460 up; `gate_frame` 500×274
+- **gcov**: `gcov20` 7000×2000 up
 - **gf**: `gf_a` 880×80; `gf_b` 800×47; `gf_c` 980×50; `gf_d` 1020×80
 - **gg**: `gg1` 520×400 up; `gg2` 520×400 up; `gg3` 520×400 up
 - **girder**: `girder` 430×36 up
@@ -101,11 +104,14 @@
 - **grass**: `grass_clump` —; `grass_mid` —; `grass_stub` —
 - **gravel**: `gravel_pile` 340×160; `gravel_seg` 244×112
 - **ground**: `ground_path` 420×34 up
+- **gt**: `gt1` — up; `gt2` — up; `gt3` — up
 - **gwa**: `gwa1` 820×85; `gwa2` 820×170; `gwa3` 820×255; `gwa4` 820×340
 - **gwb**: `gwb1` 820×85; `gwb2` 820×170; `gwb3` 820×255; `gwb4` 820×340
 - **hammer**: `hammer` 84×180
 - **heat**: `heat_waves` — up
 - **hill**: `hill` 1688×520 up
+- **hm**: `hm1` — up; `hm2` — up; `hm3` — up; `hm4` — up; `hm5` — up; `hm6` — up; `hm7` — up
+- **ho**: `ho1` 380×0 up; `ho2` 340×280 up; `ho3` 400×160 up
 - **house**: `house_f` 500×34; `house_r` 500×162; `house_w` 420×236
 - **hrow**: `hrow_off` 562×321 up; `hrow_on` 562×321 up
 - **hs**: `hs_house` 432×660 up
@@ -115,7 +121,7 @@
 - **kettle**: `kettle` 126×92 up рука
 - **ladder**: `ladder` 52×1120 up
 - **lamp**: `lamp` 124×552; `lamp_glow` 500×380 up; `lamp_off` 68×96 up; `lamp_on` 68×96 up
-- **lb**: `lb1` — up; `lb2` — up; `lb3` — up; `lb4` — up; `lb5` — up
+- **lb**: `lb1` — up; `lb2` — up; `lb20_0` 640×240 up; `lb20_1` 640×240 up; `lb20_2` 640×240 up; `lb20_3` 640×240 up; `lb3` — up; `lb4` — up; `lb5` — up
 - **leak**: `leak19` 320×190 up
 - **leaves**: `leaves` — up
 - **level**: `level_ok` 340×44 up; `level_tilt` 340×44 up
@@ -165,6 +171,7 @@
 - **sa**: `sa1` 125×130 up; `sa2` 125×260 up; `sa3` 125×390 up; `sa4` 125×520 up
 - **saw**: `saw` 200×40 up рука
 - **sb**: `sb1` 84×65 up; `sb2` 84×130 up; `sb3` 84×195 up; `sb4` 84×260 up; `sb5` 84×325 up; `sb6` 84×390 up; `sb7` 84×455 up; `sb8` 84×520 up
+- **scr**: `scr_ask` 680×420 up; `scr_err` 680×420 up; `scr_res` 680×420 up
 - **sec**: `sec_base` 1680×530 up; `sec_crack` 1680×530 up; `sec_cut` 1680×530 up; `sec_drain` 1680×530 up; `sec_f1` 1680×530 up; `sec_f2` 1680×590 up; `sec_flat` 1680×100 up; `sec_full` 1680×530 up; `sec_new` 1680×530 up; `sec_patch` 1680×530 up; `sec_pit` 1680×530 up; `sec_pit0` 1680×530 up; `sec_rut` 1680×530 up; `sec_thaw` 1680×530 up; `sec_wet` 1680×530 up
 - **shelf**: `shelf_board` 490×88 рука; `shelf_books` 194×150; `shelf_bracket` 110×110; `shelf_level` 290×46 up рука; `shelf_wall_holes` 286×26
 - **shovel**: `shovel` 56×232 up
@@ -203,12 +210,13 @@
 - **tree**: `tree17` 510×710 up; `tree_log` 485×170 up
 - **trench**: `trench_cable` 640×84; `trench_empty` 640×84; `trench_gravel` 640×86; `trench_new` 640×84; `trench_pipe` 640×84
 - **truck**: `truck_seat` 170×160
-- **ttl**: `ttl19a` 800×240 up; `ttl19b` 800×240 up
+- **ttl**: `ttl19a` 800×240 up; `ttl19b` 800×240 up; `ttl20a` 800×240 up; `ttl20b` 800×240 up
 - **valve**: `valve` 112×112
 - **van**: `van` 905×560; `van_l` 905×560
 - **vest**: `vest_stain` 132×217
 - **vh**: `vh_a` 262×234 up; `vh_b` 282×244 up; `vh_c` 242×224 up
 - **visor**: `visor` 100×30 up
+- **void**: `void20` 7000×4800 up
 - **walkie**: `walkie` 44×122 up рука
 - **wall**: `wall_cracks` 650×150; `wall_hole` 226×212; `wall_splash` — up
 - **water**: `water_thin` 18×113

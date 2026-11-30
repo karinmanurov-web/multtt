@@ -1327,6 +1327,118 @@
    "langs": {
     "ru": "lang/story_19.ru.json"
    }
+  },
+  {
+   "id": "story_20_s01",
+   "title": "Сюжет №20 · Сбой реальности · Часть 1 · s01 · Загрузка",
+   "file": "scenes/story_20_s01.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
+  },
+  {
+   "id": "story_20_s02",
+   "title": "Сюжет №20 · Сбой реальности · Часть 1 · s02 · Кофе",
+   "file": "scenes/story_20_s02.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
+  },
+  {
+   "id": "story_20_s03",
+   "title": "Сюжет №20 · Сбой реальности · Часть 1 · s03 · Рассыпается",
+   "file": "scenes/story_20_s03.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
+  },
+  {
+   "id": "story_20_s04",
+   "title": "Сюжет №20 · Сбой реальности · Часть 1 · s04 · Внутри [ASCII]",
+   "file": "scenes/story_20_s04.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
+  },
+  {
+   "id": "story_20_s05",
+   "title": "Сюжет №20 · Сбой реальности · Часть 1 · s05 · Дом тонет [ASCII]",
+   "file": "scenes/story_20_s05.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
+  },
+  {
+   "id": "story_20_s06",
+   "title": "Сюжет №20 · Сбой реальности · Часть 1 · s06 · Исчезает всё [ASCII]",
+   "file": "scenes/story_20_s06.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
+  },
+  {
+   "id": "story_20_s07",
+   "title": "Сюжет №20 · Сбой реальности · Часть 1 · s07 · Кнопка [ASCII]",
+   "file": "scenes/story_20_s07.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
+  },
+  {
+   "id": "story_20_s08",
+   "title": "Сюжет №20 · Сбой реальности · Часть 2 · s08 · Нажать [ASCII]",
+   "file": "scenes/story_20_s08.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
+  },
+  {
+   "id": "story_20_s09",
+   "title": "Сюжет №20 · Сбой реальности · Часть 2 · s09 · Загрузка мира [ASCII]",
+   "file": "scenes/story_20_s09.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
+  },
+  {
+   "id": "story_20_s10",
+   "title": "Сюжет №20 · Сбой реальности · Часть 2 · s10 · Подсказка [ASCII]",
+   "file": "scenes/story_20_s10.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
+  },
+  {
+   "id": "story_20_s11",
+   "title": "Сюжет №20 · Сбой реальности · Часть 2 · s11 · Не по порядку [ASCII]",
+   "file": "scenes/story_20_s11.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
+  },
+  {
+   "id": "story_20_s12",
+   "title": "Сюжет №20 · Сбой реальности · Часть 2 · s12 · Вспышка",
+   "file": "scenes/story_20_s12.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
+  },
+  {
+   "id": "story_20_s13",
+   "title": "Сюжет №20 · Сбой реальности · Часть 2 · s13 · Ошибка",
+   "file": "scenes/story_20_s13.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
+  },
+  {
+   "id": "story_20_s14",
+   "title": "Сюжет №20 · Сбой реальности · Часть 2 · s14 · Вопрос",
+   "file": "scenes/story_20_s14.json",
+   "langs": {
+    "ru": "lang/story_20.ru.json"
+   }
   }
  ]
 }
