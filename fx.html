@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>multtt — спецрежимы изображения</title>
+<style>
+ html,body{margin:0;height:100%;background:#07090c;color:#cfd6df;font:14px system-ui,Segoe UI,Arial,sans-serif;overflow:hidden}
+ #bar{position:fixed;left:0;right:0;top:0;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 10px;background:#12161c;z-index:2;border-bottom:1px solid #263041}
+ #bar.hide{display:none}
+ select,input,button{background:#1b222c;color:#e6ebf2;border:1px solid #2f3a4b;border-radius:7px;padding:5px 8px;font:inherit}
+ button{cursor:pointer} button.p{background:#ffc61a;color:#1b1500;border-color:#ffc61a;font-weight:700}
+ input[type=number]{width:62px} input[type=range]{width:110px;padding:0}
+ #wrap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+ canvas#out{height:100%;aspect-ratio:9/16;max-width:100%;background:#000}
+ .hint{color:#7d8aa0;font-size:12px}
+</style></head><body>
+<div id="bar">
+ <select id="selScene" title="Сцена"></select>
+ <select id="mode" title="Режим">
+  <option value="pixel">Пиксель-арт</option><option value="thermal">Тепловизор</option><option value="blueprint">Чертёж</option><option value="cctv">Камера наблюдения</option>
+ </select>
+ <label><span id="amtL">сила</span> <input id="amt" type="range" min="1" max="10" value="5"></label>
+ <label>с <input id="t0" type="number" value="0" min="0" step="0.5"></label>
+ <label>по <input id="t1" type="number" value="8" min="1" step="0.5"></label>
+ <label><input id="loop" type="checkbox" checked> по кругу</label>
+ <label><input id="subs" type="checkbox" checked> субтитры</label>
+ <button id="play" class="p">▶ Играть</button>
+ <button id="hide">Скрыть панель (H)</button>
+ <span class="hint" id="st"></span>
+ <span class="hint">цепочка сцен: &amp;to=ID_последней_сцены · режим: &amp;mode=pixel|thermal|blueprint|cctv</span>
+</div>
+<div id="wrap"><canvas id="out" width="810" height="1440"></canvas></div>
+<canvas id="src" width="540" height="960" style="display:none"></canvas>
+<script src="engine.js?v=20261127-3"></script>
+<script>
+const $=id=>document.getElementById(id), W=540, H=960, OW=810, OH=1440;
+const src=$('src'), out=$('out'), octx=out.getContext('2d');
+const sctx=src.getContext('2d',{willReadFrequently:true});
+const eng=new Mult.Engine(src); eng.setQuality(0.5); eng.flags.subs=false;
+function mk(w,h){const c=document.createElement('canvas'); c.width=w; c.height=h; return c;}
+const proc=mk(W,H), pctx=proc.getContext('2d',{willReadFrequently:true});
+let manifest=null, lib=null, dur=8, playing=false, startWall=0, cur=null, chainTo=null;
+const params=new URLSearchParams(location.search);
+async function j(u){const r=await fetch(u,{cache:'no-store'}); if(!r.ok) throw new Error(u+' '+r.status); return r.json();}
+async function loadScene(id){
+  const e=manifest.scenes.find(s=>s.id===id); if(!e) return;
+  const tx=e.langs&&e.langs.ru?await j(e.langs.ru):{lines:{}};
+  eng.setLibrary(lib); eng.setTexts(tx); const rep=eng.load(await j(e.file));
+  dur=(rep.info&&rep.info.duration)||8; $('t1').value=Math.ceil(dur*10)/10; cur=id; $('st').textContent='длительность '+dur.toFixed(1)+' с';
+}
+// ─── палитры ───
+const PICO=[[0,0,0],[29,43,83],[126,37,83],[0,135,81],[171,82,54],[95,87,79],[194,195,199],[255,241,232],[255,0,77],[255,163,0],[255,236,39],[0,228,54],[41,173,255],[131,118,156],[255,119,168],[255,204,170]];
+const BAYER=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
+function lut(stops){const a=[]; for(let i=0;i<256;i++){const p=i/255; let k=0; while(k<stops.length-2&&p>stops[k+1][0])k++; const [p0,c0]=stops[k],[p1,c1]=stops[k+1]; const f=Math.max(0,Math.min(1,(p-p0)/(p1-p0))); a.push([0,1,2].map(q=>c0[q]+(c1[q]-c0[q])*f));} return a;}
+const HEAT=lut([[0,[8,0,28]],[.2,[60,10,110]],[.4,[180,18,92]],[.6,[240,81,27]],[.8,[255,198,26]],[1,[255,255,240]]]);
+// ─── режимы ───
+function pixel(t,amt){
+  const ps=2+amt*1.6, pw=Math.round(W/ps), ph=Math.round(H/ps), sm=mk(pw,ph), c=sm.getContext('2d');
+  c.imageSmoothingEnabled=true; c.drawImage(src,0,0,pw,ph);
+  const im=c.getImageData(0,0,pw,ph), d=im.data;
+  const lv=6, st=255/(lv-1);
+  for(let y=0;y<ph;y++) for(let x=0;x<pw;x++){
+    const i=(y*pw+x)*4, b=(BAYER[(y&3)*4+(x&3)]-7.5)*0.9;
+    for(let k=0;k<3;k++) d[i+k]=Math.max(0,Math.min(255,Math.round((d[i+k]+b)/st)*st));
+    d[i+3]=255;
+  }
+  c.putImageData(im,0,0); octx.imageSmoothingEnabled=false; octx.drawImage(sm,0,0,OW,OH); octx.imageSmoothingEnabled=true;
+}
+function thermal(t,amt){
+  const im=sctx.getImageData(0,0,W,H), d=im.data, o=pctx.createImageData(W,H), q=o.data;
+  for(let i=0;i<d.length;i+=4){
+    const r=d[i],g=d[i+1],b=d[i+2], lum=0.3*r+0.59*g+0.11*b; let h;
+    if(lum<62) h=0; else { h=0.12+1.15*((r-b)/255)+0.1*(Math.max(r,g,b)-Math.min(r,g,b))/255; }
+    h=Math.max(0,Math.min(1,h)); const c=HEAT[(h*255)|0]; q[i]=c[0];q[i+1]=c[1];q[i+2]=c[2];q[i+3]=255;
+  }
+  pctx.putImageData(o,0,0); octx.filter=`blur(${1+amt*0.5}px) saturate(1.1)`; octx.drawImage(proc,0,0,OW,OH); octx.filter='none';
+  // HUD
+  octx.strokeStyle='rgba(255,255,255,.85)'; octx.lineWidth=3; const cx=OW/2, cy=OH*0.52, L=60;
+  octx.beginPath(); octx.arc(cx,cy,34,0,7); octx.moveTo(cx-L,cy);octx.lineTo(cx-18,cy);octx.moveTo(cx+18,cy);octx.lineTo(cx+L,cy);octx.moveTo(cx,cy-L);octx.lineTo(cx,cy-18);octx.moveTo(cx,cy+18);octx.lineTo(cx,cy+L); octx.stroke();
+  const m=40,s=50; octx.beginPath(); for(const [x,y,dx,dy] of [[m,m,1,1],[OW-m,m,-1,1],[m,OH-m,1,-1],[OW-m,OH-m,-1,-1]]){octx.moveTo(x+dx*s,y);octx.lineTo(x,y);octx.lineTo(x,y+dy*s);} octx.stroke();
+  octx.fillStyle='#fff'; octx.font='bold 34px "Consolas","DejaVu Sans Mono",monospace'; octx.textAlign='left'; octx.textBaseline='top';
+  octx.fillText('FLIR  '+(36.4+Math.sin(t*2.1)*0.6).toFixed(1)+' °C',m+10,m+60); octx.textAlign='right'; octx.fillText('MAX '+(41.8+Math.sin(t*1.3)*0.9).toFixed(1),OW-m-10,m+60);
+  const gr=octx.createLinearGradient(0,OH*0.3,0,OH*0.7); octx.fillStyle=gr; for(let i=0;i<40;i++){octx.fillStyle=`rgb(${HEAT[255-i*6][0]},${HEAT[255-i*6][1]},${HEAT[255-i*6][2]})`; octx.fillRect(OW-m-18,OH*0.3+i*(OH*0.4/40),18,OH*0.4/40+1);}
+}
+function blueprint(t,amt){
+  const im=sctx.getImageData(0,0,W,H), d=im.data, o=pctx.createImageData(W,H), q=o.data, thr=70-amt*5;
+  const L=new Float32Array(W*H); for(let i=0,p=0;i<d.length;i+=4,p++) L[p]=0.3*d[i]+0.59*d[i+1]+0.11*d[i+2]+0.25*(d[i]-d[i+2]);
+  const dk=(x,y)=>{const i=(y*W+x)*4; return d[i]+d[i+1]+d[i+2]<150;};
+  const rowD=y=>{let k=0; for(let x=0;x<W;x+=6) if(dk(x,y)) k++; return k>W/6*0.9;}, colD=x=>{let k=0; for(let y=0;y<H;y+=6) if(dk(x,y)) k++; return k>H/6*0.9;};
+  let tb=0,bb=0,lb=0,rb=0; while(tb<H/4&&rowD(tb)) tb++; while(bb<H/4&&rowD(H-1-bb)) bb++; while(lb<W/4&&colD(lb)) lb++; while(rb<W/4&&colD(W-1-rb)) rb++;
+  for(let y=0;y<H;y++) for(let x=0;x<W;x++){
+    const p=y*W+x, i=p*4; let v=0;
+    if(x>0&&y>0&&x<W-1&&y<H-1){
+      const gx=-L[p-W-1]-2*L[p-1]-L[p+W-1]+L[p-W+1]+2*L[p+1]+L[p+W+1], gy=-L[p-W-1]-2*L[p-W]-L[p-W+1]+L[p+W-1]+2*L[p+W]+L[p+W+1];
+      v=Math.abs(gx)+Math.abs(gy);
+    }
+    const grid=(x%30===0||y%30===0), big=(x%150===0||y%150===0);
+    let R=11,G=58,B=138; if(grid){R=22;G=78;B=168;} if(big){R=36;G=100;B=196;}
+    if(y<tb+2||y>H-1-bb-2||x<lb+2||x>W-1-rb-2){}
+    else if(v>thr*4||(d[i]+d[i+1]+d[i+2]<150&&d[i+2]<70)){R=232;G=246;B=255;}
+    else if(v>thr*2){R=140;G=190;B=240;}
+    q[i]=R;q[i+1]=G;q[i+2]=B;q[i+3]=255;
+  }
+  pctx.putImageData(o,0,0); octx.drawImage(proc,0,0,OW,OH);
+  octx.strokeStyle='#e8f6ff'; octx.lineWidth=4; octx.strokeRect(24,24,OW-48,OH-48);
+  octx.lineWidth=2; octx.strokeRect(40,OH-170,OW-80,130); octx.beginPath(); octx.moveTo(OW*0.55,OH-170); octx.lineTo(OW*0.55,OH-40); octx.stroke();
+  octx.fillStyle='#e8f6ff'; octx.font='bold 30px "Consolas","DejaVu Sans Mono",monospace'; octx.textAlign='left'; octx.textBaseline='top';
+  octx.fillText('ЧЕРТЁЖ № 01',56,OH-158); octx.fillText('М 1:50',56,OH-118); octx.fillText('ЛИСТ 1/1',56,OH-78); octx.fillText('ПРОВЕРИЛ:',OW*0.55+16,OH-158); octx.fillText('ИНЖЕНЕР',OW*0.55+16,OH-118);
+}
+function cctv(t,amt){
+  const sm=mk(270,480), c=sm.getContext('2d'); c.drawImage(src,0,0,270,480); pctx.imageSmoothingEnabled=true; pctx.drawImage(sm,0,0,W,H);
+  const im=pctx.getImageData(0,0,W,H), d=im.data, n=8+amt*5, jit=(Math.floor(t*1.7)%5===0)?(Math.sin(t*40)*8)|0:0;
+  const gl=(Math.sin(t*3.1)>0.93)?(40+((t*97)%200))|0:-1;
+  for(let y=0;y<H;y++){ const sh=(gl>=0&&y>gl&&y<gl+26)?18:0; const sl=(y%3===0)?0.78:1;
+    for(let x=0;x<W;x++){ const i=(y*W+x)*4; let v=0.3*d[i]+0.59*d[i+1]+0.11*d[i+2]; v=(v-110)*1.15+110+(Math.random()-0.5)*n*2; v*=sl;
+      d[i]=v*0.72; d[i+1]=v*1.0; d[i+2]=v*0.78; } }
+  pctx.putImageData(im,0,0); octx.drawImage(proc,0,0,OW,OH);
+  const vg=octx.createRadialGradient(OW/2,OH/2,OH*0.25,OW/2,OH/2,OH*0.72); vg.addColorStop(0,'rgba(0,0,0,0)'); vg.addColorStop(1,'rgba(0,0,0,.6)'); octx.fillStyle=vg; octx.fillRect(0,0,OW,OH);
+  octx.fillStyle='#d8ffd8'; octx.font='bold 34px "Consolas","DejaVu Sans Mono",monospace'; octx.textBaseline='top'; octx.textAlign='left';
+  const s=Math.floor(t)+7, ts=`2026-11-30 03:12:${String(s%60).padStart(2,'0')}`; octx.fillText('CAM 03  СТРОЙПЛОЩАДКА',36,36); octx.fillText(ts,36,OH-78);
+  if(Math.floor(t*2)%2===0){octx.fillStyle='#ff3b3b'; octx.beginPath(); octx.arc(OW-150,56,13,0,7); octx.fill();} octx.fillStyle='#d8ffd8'; octx.textAlign='right'; octx.fillText('REC',OW-36,36);
+}
+const MODES={pixel,thermal,blueprint,cctv};
+const AMT={pixel:['размер пикселя',5],thermal:['размытие',4],blueprint:['чувствительность',5],cctv:['шум',4]};
+function frame(t){
+  const tt=Math.min(t,dur); eng.flags.subs=false; eng.render(tt);
+  MODES[$('mode').value](tt,+$('amt').value||5);
+  if($('subs').checked&&eng.C){ for(const sy of eng.C.says){ if(tt>=sy.t0&&tt<sy.t1){ octx.save(); octx.setTransform(OW/1080,0,0,OH/1920,0,0); eng._drawSub(octx,eng.T(sy.line)); octx.restore(); break; } } }
+}
+function tick(){
+  if(!playing) return;
+  const a=+$('t0').value||0, b=Math.min(+$('t1').value||dur,dur); let t=a+(performance.now()-startWall)/1000;
+  if(t>=b&&chainTo&&cur!==chainTo){ const i=manifest.scenes.findIndex(x=>x.id===cur); playing=false; loadScene(manifest.scenes[i+1].id).then(()=>{$('selScene').value=cur;$('t0').value=0;playing=true;startWall=performance.now();tick();}); return; }
+  if(t>=b){ if($('loop').checked&&!chainTo){startWall=performance.now();t=a;} else {playing=false;$('play').textContent='▶ Играть';t=b;} }
+  frame(t); if(playing) requestAnimationFrame(tick);
+}
+$('play').onclick=()=>{ playing=!playing; $('play').textContent=playing?'⏸ Пауза':'▶ Играть'; if(playing){startWall=performance.now();tick();} };
+$('hide').onclick=()=>$('bar').classList.add('hide');
+addEventListener('keydown',e=>{ if('hHрР'.includes(e.key)) $('bar').classList.toggle('hide'); });
+$('selScene').onchange=async()=>{ playing=false; $('play').textContent='▶ Играть'; await loadScene($('selScene').value); frame(+$('t0').value||0); };
+$('mode').onchange=()=>{ $('amtL').textContent=AMT[$('mode').value][0]; $('amt').value=AMT[$('mode').value][1]; if(!playing) frame(+$('t0').value||0); };
+for(const id of ['amt','t0','subs']) $(id).onchange=()=>{ if(!playing) frame(+$('t0').value||0); };
+(async()=>{
+  manifest=await j('manifest.json'); lib=await j('library.json');
+  for(const s of manifest.scenes){const o=document.createElement('option'); o.value=s.id; o.textContent=s.title||s.id; $('selScene').appendChild(o);}
+  chainTo=params.get('to'); const q=params.get('scene')||manifest.scenes[manifest.scenes.length-1].id; $('selScene').value=q;
+  if(params.get('mode')) $('mode').value=params.get('mode'); $('amtL').textContent=AMT[$('mode').value][0]; $('amt').value=params.get('amt')||AMT[$('mode').value][1];
+  if(params.get('t0')) $('t0').value=params.get('t0'); await loadScene(q); if(params.get('t1')) $('t1').value=params.get('t1');
+  frame(+$('t0').value||0); if(params.get('play')==='1') $('play').click();
+})();
+</script></body></html>
