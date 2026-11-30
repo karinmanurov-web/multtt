@@ -275894,6 +275894,82 @@
         }
       ],
       "upright": true
+    },
+    "ttl19c": {
+      "grip": [
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "t": "rect",
+          "x": -400,
+          "y": -120,
+          "w": 800,
+          "h": 240,
+          "fill": "#1e1b26",
+          "r": 38,
+          "stroke": "#fff",
+          "sw": 6
+        },
+        {
+          "t": "text",
+          "x": 0,
+          "y": -18,
+          "key": "ttl_n",
+          "size": 70,
+          "fill": "#fff",
+          "align": "center"
+        },
+        {
+          "t": "text",
+          "x": 0,
+          "y": 70,
+          "key": "ttl_p3",
+          "size": 56,
+          "fill": "#ffe27a",
+          "align": "center"
+        }
+      ],
+      "upright": true
+    },
+    "ttl20c": {
+      "grip": [
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "t": "rect",
+          "x": -400,
+          "y": -120,
+          "w": 800,
+          "h": 240,
+          "fill": "#1e1b26",
+          "r": 38,
+          "stroke": "#fff",
+          "sw": 6
+        },
+        {
+          "t": "text",
+          "x": 0,
+          "y": -18,
+          "key": "ttl_n",
+          "size": 70,
+          "fill": "#fff",
+          "align": "center"
+        },
+        {
+          "t": "text",
+          "x": 0,
+          "y": 70,
+          "key": "ttl_p3",
+          "size": 56,
+          "fill": "#ffe27a",
+          "align": "center"
+        }
+      ],
+      "upright": true
     }
   }
 }

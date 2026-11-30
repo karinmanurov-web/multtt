@@ -13,12 +13,12 @@
     "sy": 0.8
    },
    "eng": {
-    "x": 120,
+    "x": 150,
     "face": "right"
    },
    "bld": {
-    "x": 980,
-    "face": "left"
+    "x": 400,
+    "face": "right"
    }
   }
  },
@@ -26,93 +26,47 @@
  "beats": [
   {
    "t": 0,
+   "do": "camera",
+   "x": 540,
+   "y": 1000,
+   "zoom": 0.9,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
    "do": "spawn",
-   "id": "vd",
-   "prop": "void20",
-   "x": 0,
-   "y": 0,
+   "id": "dk",
+   "prop": "desk19",
+   "x": 700,
+   "y": 1250,
    "layer": "back"
   },
   {
    "t": 0,
    "do": "spawn",
-   "id": "pp",
-   "prop": "paper22",
-   "x": 540,
-   "y": 640,
+   "id": "sh",
+   "prop": "shelf21",
+   "x": 880,
+   "y": 760,
    "layer": "back"
   },
   {
    "t": 0,
    "do": "spawn",
-   "id": "a",
-   "prop": "rm_k",
-   "x": 540,
-   "y": 640,
+   "id": "bp",
+   "prop": "bp_ok",
+   "x": 640,
+   "y": 980,
    "layer": "back"
-  },
-  {
-   "t": 0,
-   "do": "spawn",
-   "id": "b",
-   "prop": "rm_l",
-   "x": 540,
-   "y": 640,
-   "layer": "back"
-  },
-  {
-   "t": 0,
-   "do": "spawn",
-   "id": "c",
-   "prop": "rm_b",
-   "x": 540,
-   "y": 640,
-   "layer": "back"
-  },
-  {
-   "t": 0,
-   "do": "spawn",
-   "id": "d",
-   "prop": "rm_c",
-   "x": 540,
-   "y": 640,
-   "layer": "back"
-  },
-  {
-   "t": 0,
-   "do": "spawn",
-   "id": "w",
-   "prop": "rm_w",
-   "x": 540,
-   "y": 640,
-   "layer": "back"
-  },
-  {
-   "t": 0,
-   "do": "spawn",
-   "id": "dr",
-   "prop": "door22",
-   "x": 540,
-   "y": 640,
-   "layer": "front"
-  },
-  {
-   "t": 0,
-   "do": "spawn",
-   "id": "rg",
-   "prop": "ring22",
-   "x": 762,
-   "y": 850,
-   "layer": "front"
   },
   {
    "t": 0,
    "do": "spawn",
    "id": "ct",
-   "prop": "cat17",
-   "x": 760,
-   "y": 890,
-   "layer": "front"
+   "prop": "cat_hat",
+   "x": 800,
+   "y": 980,
+   "layer": "back"
   },
   {
    "do": "say",
@@ -121,50 +75,20 @@
    "t": 0.3
   },
   {
-   "do": "remove",
+   "do": "pose",
    "with": "n10",
-   "gap": 0.4,
-   "id": "w"
-  },
-  {
-   "do": "remove",
-   "with": "n10",
-   "gap": 0.4,
-   "id": "rg"
-  },
-  {
-   "do": "spawn",
-   "with": "n10",
-   "gap": 0.8,
-   "id": "w2",
-   "prop": "rm_w2",
-   "x": 540,
-   "y": 640,
-   "layer": "back"
-  },
-  {
-   "do": "remove",
-   "with": "n10",
-   "gap": 0.4,
-   "id": "dr"
-  },
-  {
-   "do": "spawn",
-   "with": "n10",
-   "gap": 0.4,
-   "id": "dr2",
-   "prop": "door22",
-   "x": 540,
-   "y": 640,
-   "layer": "front"
+   "gap": 0.3,
+   "who": "eng",
+   "pose": "cheer",
+   "dur": 2.5
   },
   {
    "do": "pose",
    "with": "n10",
    "gap": 0.3,
-   "who": "eng",
-   "pose": "point",
-   "dur": 2.0
+   "who": "bld",
+   "pose": "cheer",
+   "dur": 2.5
   },
   {
    "do": "say",
@@ -178,8 +102,8 @@
    "with": "n11",
    "gap": 0.2,
    "who": "eng",
-   "emotion": "smug",
-   "dur": 3.0
+   "emotion": "happy",
+   "dur": 3.5
   },
   {
    "do": "emote",
@@ -187,7 +111,7 @@
    "gap": 0.2,
    "who": "bld",
    "emotion": "happy",
-   "dur": 3.0
+   "dur": 3.5
   },
   {
    "do": "emote",
@@ -195,7 +119,7 @@
    "gap": 0,
    "who": "eng",
    "emotion": "neutral",
-   "dur": 0.9
+   "dur": 1.2
   }
  ]
 }

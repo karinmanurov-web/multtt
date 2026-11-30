@@ -1,7 +1,7 @@
 import os,json
 exec(open('s5scenes.py').read().split("CX=440")[0])
 GY=1250
-LANG={"ttl_n":"Откуда этот кот?","ttl_p1":"Часть 1","ttl_p2":"Часть 2","bb_e1":"Погодите, что за кот","bb_e2":"тут постоянно появляется?","bb_b":"Он сам пришёл!",
+LANG={"ttl_n":"Откуда этот кот?","ttl_p1":"Часть 1","ttl_p2":"Часть 2","ttl_p3":"Часть 3","bb_e1":"Погодите, что за кот","bb_e2":"тут постоянно появляется?","bb_b":"Он сам пришёл!",
  "c19_t":"Ошибка в расчёте!","c19_1":"Нагрузка: 5 т","c19_2":"Нужно: 50 т","c19_3":"Спасибо, кот","bd_1":"ИНСПЕКТОР","bd_2":"Рыжий","bd_3":"Пропуск на объекты",
  "mt_1":"Яма","mt_2":"Гирлянда","mt_3":"Диван","mt_4":"Лестница"}
 class S:
@@ -63,7 +63,7 @@ s.w(n,"pose",0.3,who="bld",pose="shrug",dur=2.0)
 s.done()
 s=S("story_19_s06","office",(300,"right"),(120,"right")); CAMR(s); SP(s,"dk","desk19",800,GY); SP(s,"cu","cup",900,GY-270)
 s.t0(0,"give",who="eng",id="cg",prop="cat17")
-n=s.vo("n10","Кот переезжает в офис.")
+n=s.vo("n10","Кот переезжает в офис."); TTL(s,n,"ttl19b")
 s.w(n,"walk",0.2,who="eng",x=560,y=0,dur=1.6,face="right")
 n=s.vo("n11","Первым делом он сбрасывает со стола чашку.")
 s.w(n,"stow",0.0,id="cg"); s.w(n,"spawn",0.1,id="ct",prop="cat17",x=850,y=GY-270,layer="back"); s.w(n,"move",1.0,id="cu",x=960,y=GY,dur=0.5,ease="in"); s.w(n,"fx",1.5,kind="dust",x=960,y=1200,dur=0.7)
@@ -71,7 +71,7 @@ s.w(n,"emote",1.2,who="eng",emotion="shocked",dur=2.0)
 s.done()
 # ═════ ЧАСТЬ 2 ═════
 s=S("story_19_s08","office",(190,"right"),(500,"right")); CAMR(s); SP(s,"dk","desk19",760,GY); SP(s,"ct","cat17",600,GY-270)
-n=s.vo("n12","В офисе кот сразу взялся за дело."); TTL(s,n,"ttl19b")
+n=s.vo("n12","В офисе кот сразу взялся за дело.")
 s.w(n,"move",0.5,id="ct",x=800,y=GY-270,dur=2.2,ease="inOut")
 n=s.vo("n13","Ходит по клавиатуре и подписывает чертежи.")
 s.w(n,"emote",0.4,who="eng",emotion="worried",dur=2.5); s.w(n,"pose",0.4,who="eng",pose="facepalm",dur=2.0)
@@ -83,7 +83,7 @@ n=s.vo("n15","Инженер проверяет. И находит ошибку 
 s.w(n,"inset",0.3,id="cc",prop="calc19",x=540,y=520,scale=1.0,dur=4.4); s.w(n,"emote",0.5,who="eng",emotion="shocked",dur=2.5)
 s.done()
 s=S("story_19_s10","office",(190,"right"),(500,"right")); CAMR(s); SP(s,"dk","desk19",760,GY); SP(s,"b1","bp_ok",640,GY-270); SP(s,"b2","bp_bad",770,GY-270); SP(s,"b3","bp_ok2",900,GY-270); SP(s,"ct","cat17",560,GY-270)
-n=s.vo("n16","Эксперимент. Три чертежа. Один с браком.")
+n=s.vo("n16","Эксперимент. Три чертежа. Один с браком."); TTL(s,n,"ttl19c")
 s.w(n,"pose",0.3,who="eng",pose="arms_cross"); s.w(n,"pose",0.3,who="bld",pose="hips")
 n=s.vo("n17","Кот идёт мимо двух хороших и садится только на бракованный.")
 s.w(n,"move",0.3,id="ct",x=790,y=GY-284,dur=2.6,ease="inOut"); s.w(n,"emote",2.4,who="bld",emotion="surprised",dur=2.0)

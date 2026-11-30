@@ -91,31 +91,8 @@
    "dur": 2.5
   },
   {
-   "do": "say",
-   "who": "narr",
-   "line": "n01",
+   "do": "emote",
    "after": "n00",
-   "gap": 0.25
-  },
-  {
-   "do": "emote",
-   "with": "n01",
-   "gap": 0.2,
-   "who": "eng",
-   "emotion": "smug",
-   "dur": 3.0
-  },
-  {
-   "do": "pose",
-   "with": "n01",
-   "gap": 0.4,
-   "who": "eng",
-   "pose": "point",
-   "dur": 2.0
-  },
-  {
-   "do": "emote",
-   "after": "n01",
    "gap": 0,
    "who": "eng",
    "emotion": "neutral",

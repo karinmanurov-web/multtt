@@ -1,7 +1,7 @@
 import os,json
 exec(open('s5scenes.py').read().split("CX=440")[0])
 GY=1250
-LANG={"ttl_n":"Сбой реальности","ttl_p1":"Часть 1","ttl_p2":"Часть 2","sc_t":"СИМУЛЯЦИЯ","sc_1":"Дом без фундамента","sc_yes":"ДА","sc_no":"НЕТ","er_t":"ОШИБКА","er_1":"Сбой реальности",
+LANG={"ttl_n":"Сбой реальности","ttl_p1":"Часть 1","ttl_p2":"Часть 2","ttl_p3":"Часть 3","sc_t":"СИМУЛЯЦИЯ","sc_1":"Дом без фундамента","sc_yes":"ДА","sc_no":"НЕТ","er_t":"ОШИБКА","er_1":"Сбой реальности",
  "rs_t":"РЕЗУЛЬТАТ","rs_1":"Дом без фундамента стоит","rs_2":"Построить так?","gl_a":"01#@10%&01","gl_b":"@%10&#01@","gl_c":"1&0#%@01&#","rst":"RESET","ld_t":"ЗАГРУЗКА МИРА",
  "ld_1":"1%","ld_2":"35%","ld_3":"70%","ld_4":"99%…","err_t":"ERROR","bb_a":"Не нажимай!","bb_b1":"Это точно была","bb_b2":"симуляция?","snd_bzz":"Бззз…"}
 for i,ch in enumerate('МОЛОТОК'): LANG[f"hm{i+1}"]=ch
@@ -58,7 +58,7 @@ for i in range(7):
 s.w(n,"emote",1.5,who="bld",emotion="surprised",dur=2.0)
 s.done()
 s=S("story_20_s05","field",(190,"right"),(480,"right")); CAMR(s); VOID(s); SP(s,"hs","frame19",800,GY); SP(s,"gc","gcov20",0,0)
-n=s.vo("n08","Инженер запускает тот самый дом без фундамента.")
+n=s.vo("n08","Инженер запускает тот самый дом без фундамента."); TTL(s,n,"ttl20b")
 s.w(n,"pose",0.3,who="eng",pose="point",dur=2.5)
 n=s.vo("n09","Дом медленно уходит в землю.")
 s.w(n,"move",0.0,id="hs",y=GY+520,dur=4.2,ease="in"); s.w(n,"pose",0.3,who="bld",pose="shrug",dur=2.0)
@@ -77,7 +77,7 @@ BUB(s,n,0.2,"b1","bb20a",190,y=650,dur=2.2); s.w(n,"pose",0.2,who="eng",pose="po
 s.done(1.3)
 # ═══ ЧАСТЬ 2 «Перезагрузка» ═══
 s=S("story_20_s08","field",(190,"right"),(620,"right")); CAMR(s); VOID(s); SP(s,"bt","btn_reset",760,GY,scale=1.6)
-n=s.vo("n14","Строитель нажимает."); TTL(s,n,"ttl20b")
+n=s.vo("n14","Строитель нажимает.")
 s.w(n,"pose",0.3,who="bld",pose="poke",dur=1.5); s.w(n,"emote",0.6,who="eng",emotion="shocked",dur=2.0)
 n=s.vo("n15","Ничего не происходит. Тогда он нажимает ещё раз.")
 s.w(n,"pose",0.3,who="bld",pose="poke",dur=1.0); s.w(n,"pose",1.7,who="bld",pose="poke",dur=1.0); s.w(n,"emote",2.0,who="bld",emotion="angry",dur=1.5)
@@ -90,7 +90,7 @@ s.w(n,"inset",0.2,id="l1",prop="lb20_1",x=540,y=520,scale=1.0,dur=3.0)
 s.w(n,"spawn",0.0,id="ct",prop="cat17",x=-100,y=GY,layer="back"); s.w(n,"move",0.0,id="ct",x=1250,dur=6.0,ease="linear")
 s.done()
 s=S("story_20_s10","field",(300,"right"),(560,"right")); CAMR(s); VOID(s)
-n=s.vo("n18","Инженер решает подсказать миру, каким он был.")
+n=s.vo("n18","Инженер решает подсказать миру, каким он был."); TTL(s,n,"ttl20c")
 s.w(n,"give",0.3,who="eng",id="ch",prop="chalk") if False else None
 s.w(n,"pose",0.3,who="eng",pose="write",dur=3.0)
 n=s.vo("n19","Рисует дом. Строитель подаёт кирпичи.")

@@ -121,12 +121,50 @@
    "t": 0.3
   },
   {
+   "do": "remove",
+   "with": "n08",
+   "gap": 0.4,
+   "id": "w"
+  },
+  {
+   "do": "remove",
+   "with": "n08",
+   "gap": 0.4,
+   "id": "rg"
+  },
+  {
+   "do": "spawn",
+   "with": "n08",
+   "gap": 0.8,
+   "id": "w2",
+   "prop": "rm_w2",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "do": "remove",
+   "with": "n08",
+   "gap": 0.4,
+   "id": "dr"
+  },
+  {
+   "do": "spawn",
+   "with": "n08",
+   "gap": 0.4,
+   "id": "dr2",
+   "prop": "door22",
+   "x": 540,
+   "y": 640,
+   "layer": "front"
+  },
+  {
    "do": "pose",
    "with": "n08",
    "gap": 0.3,
-   "who": "bld",
+   "who": "eng",
    "pose": "point",
-   "dur": 2.2
+   "dur": 1.5
   },
   {
    "do": "say",
@@ -139,17 +177,17 @@
    "do": "emote",
    "with": "n09",
    "gap": 0.2,
-   "who": "bld",
-   "emotion": "happy",
-   "dur": 3.0
+   "who": "eng",
+   "emotion": "smug",
+   "dur": 2.0
   },
   {
    "do": "emote",
    "with": "n09",
    "gap": 0.2,
-   "who": "eng",
-   "emotion": "surprised",
-   "dur": 3.0
+   "who": "bld",
+   "emotion": "happy",
+   "dur": 2.0
   },
   {
    "do": "emote",

@@ -51,7 +51,7 @@ mt=[]
 for i,(sc,k) in enumerate([(0,'mt_1'),(1,'mt_2'),(2,'mt_3'),(3,'mt_4')]): mt+=panel(-165 if i%2==0 else 165,-200 if i<2 else 120,sc,k)
 pr('mont19',[R(-360,-380,720,760,'#fffdf5',30,OUT,6)]+mt)
 # заголовки частей
-for n,k in (('ttl19a','ttl_p1'),('ttl19b','ttl_p2')):
+for n,k in (('ttl19a','ttl_p1'),('ttl19b','ttl_p2'),('ttl19c','ttl_p3')):
     pr(n,[R(-400,-120,800,240,'#1e1b26',38,'#fff',6),T(0,-18,'ttl_n',70,'#fff'),T(0,70,k,56,'#ffe27a')])
 # реплики (хвост слева/справа): anchor: хвост у края
 def bub(name,keys,chars,side='left'):

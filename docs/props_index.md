@@ -220,7 +220,7 @@
 - **tree**: `tree17` 510×710 up; `tree_log` 485×170 up
 - **trench**: `trench_cable` 640×84; `trench_empty` 640×84; `trench_gravel` 640×86; `trench_new` 640×84; `trench_pipe` 640×84
 - **truck**: `truck_seat` 170×160
-- **ttl**: `ttl19a` 800×240 up; `ttl19b` 800×240 up; `ttl20a` 800×240 up; `ttl20b` 800×240 up
+- **ttl**: `ttl19a` 800×240 up; `ttl19b` 800×240 up; `ttl19c` 800×240 up; `ttl20a` 800×240 up; `ttl20b` 800×240 up; `ttl20c` 800×240 up
 - **valve**: `valve` 112×112
 - **van**: `van` 905×560; `van_l` 905×560
 - **vest**: `vest_stain` 132×217

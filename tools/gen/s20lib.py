@@ -37,7 +37,7 @@ pr('brick20',[R(-30,-18,60,18,'#c9663f',3,OUT,4)])
 for i,ch in enumerate('МОЛОТОК'): LANGCH=ch
 for i in range(7): pr(f'hm{i+1}',[T(0,0,f'hm{i+1}',84,'#1e1b26')])
 # заголовки частей и реплики
-for n,k in (('ttl20a','ttl_p1'),('ttl20b','ttl_p2')): pr(n,[R(-400,-120,800,240,'#1e1b26',38,'#fff',6),T(0,-18,'ttl_n',70,'#fff'),T(0,70,k,56,'#ffe27a')])
+for n,k in (('ttl20a','ttl_p1'),('ttl20b','ttl_p2'),('ttl20c','ttl_p3')): pr(n,[R(-400,-120,800,240,'#1e1b26',38,'#fff',6),T(0,-18,'ttl_n',70,'#fff'),T(0,70,k,56,'#ffe27a')])
 def bub(name,keys,chars,side='left'):
     w=chars*23+70; hh=44+len(keys)*46; o=(w/2-60) if side=='left' else -(w/2-60)
     sh=[R(o-w/2,-hh-30,w,hh,'#fff',30,OUT,6),P([(-18,-30),(18,-30),(0,0)],'#fff',OUT,6),R(-14,-33,28,8,'#fff',None,None,0)]

@@ -123,16 +123,9 @@
    "ease": "in"
   },
   {
-   "do": "say",
-   "who": "narr",
-   "line": "n07",
-   "after": "n06",
-   "gap": 0.25
-  },
-  {
    "do": "spawn",
-   "with": "n07",
-   "gap": 0.5,
+   "with": "n06",
+   "gap": 1.8,
    "id": "rg",
    "prop": "ring22",
    "x": 762,
@@ -142,11 +135,18 @@
   },
   {
    "do": "move",
-   "with": "n07",
-   "gap": 0.5,
+   "with": "n06",
+   "gap": 1.8,
    "id": "rg",
    "scale": 1.0,
    "dur": 0.5
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n07",
+   "after": "n06",
+   "gap": 0.25
   },
   {
    "do": "emote",
@@ -154,7 +154,7 @@
    "gap": 0.3,
    "who": "bld",
    "emotion": "surprised",
-   "dur": 2.5
+   "dur": 2.0
   },
   {
    "do": "emote",
@@ -162,7 +162,7 @@
    "gap": 0.3,
    "who": "eng",
    "emotion": "surprised",
-   "dur": 2.5
+   "dur": 2.0
   },
   {
    "do": "emote",

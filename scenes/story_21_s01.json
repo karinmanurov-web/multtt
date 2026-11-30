@@ -53,6 +53,15 @@
   {
    "t": 0,
    "do": "spawn",
+   "id": "cm",
+   "prop": "cam21",
+   "x": 1010,
+   "y": 760,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
    "id": "ct",
    "prop": "cat17",
    "x": 800,
@@ -80,7 +89,7 @@
    "gap": 0.3,
    "who": "eng",
    "pose": "think",
-   "dur": 3.0
+   "dur": 2.2
   },
   {
    "do": "pose",
@@ -88,7 +97,7 @@
    "gap": 0.3,
    "who": "bld",
    "pose": "shrug",
-   "dur": 3.0
+   "dur": 2.2
   },
   {
    "do": "say",
@@ -103,15 +112,37 @@
    "gap": 0.2,
    "who": "eng",
    "emotion": "smug",
-   "dur": 2.5
+   "dur": 1.5
   },
   {
-   "do": "pose",
+   "do": "walk",
    "with": "n01",
-   "gap": 0.4,
+   "gap": 1.3,
    "who": "eng",
-   "pose": "point",
-   "dur": 2.0
+   "x": -260,
+   "y": 0,
+   "dur": 2.0,
+   "face": "left"
+  },
+  {
+   "do": "walk",
+   "with": "n01",
+   "gap": 1.3,
+   "who": "bld",
+   "x": -260,
+   "y": 0,
+   "dur": 2.4,
+   "face": "left"
+  },
+  {
+   "do": "spawn",
+   "with": "n01",
+   "gap": 2.6,
+   "id": "nt",
+   "prop": "dark21",
+   "x": 0,
+   "y": 0,
+   "layer": "front"
   },
   {
    "do": "emote",

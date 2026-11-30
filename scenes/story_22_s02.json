@@ -61,7 +61,7 @@
   {
    "do": "spawn",
    "with": "n02",
-   "gap": 1.0,
+   "gap": 0.9,
    "id": "r1",
    "prop": "rm_l",
    "x": 540,
@@ -71,7 +71,7 @@
   {
    "do": "spawn",
    "with": "n02",
-   "gap": 1.7,
+   "gap": 1.5,
    "id": "r2",
    "prop": "rm_b",
    "x": 540,
@@ -81,22 +81,12 @@
   {
    "do": "spawn",
    "with": "n02",
-   "gap": 2.4,
+   "gap": 2.1,
    "id": "r3",
    "prop": "rm_c",
    "x": 540,
    "y": 640,
    "layer": "back"
-  },
-  {
-   "do": "spawn",
-   "with": "n02",
-   "gap": 3.0,
-   "id": "dr",
-   "prop": "door22",
-   "x": 540,
-   "y": 640,
-   "layer": "front"
   },
   {
    "do": "emote",
@@ -114,12 +104,22 @@
    "gap": 0.25
   },
   {
+   "do": "spawn",
+   "with": "n03",
+   "gap": 0.3,
+   "id": "dr",
+   "prop": "door22",
+   "x": 540,
+   "y": 640,
+   "layer": "front"
+  },
+  {
    "do": "pose",
    "with": "n03",
    "gap": 0.3,
    "who": "bld",
    "pose": "think",
-   "dur": 2.5
+   "dur": 2.0
   },
   {
    "do": "emote",

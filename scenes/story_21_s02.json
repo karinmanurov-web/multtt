@@ -13,11 +13,11 @@
     "sy": 0.8
    },
    "eng": {
-    "x": 150,
+    "x": -300,
     "face": "right"
    },
    "bld": {
-    "x": 400,
+    "x": -300,
     "face": "right"
    }
   }
@@ -53,11 +53,29 @@
   {
    "t": 0,
    "do": "spawn",
+   "id": "cm",
+   "prop": "cam21",
+   "x": 1010,
+   "y": 760,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
    "id": "ct",
    "prop": "cat17",
    "x": 800,
    "y": 980,
    "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "nt",
+   "prop": "dark21",
+   "x": 0,
+   "y": 0,
+   "layer": "front"
   },
   {
    "t": 0,
@@ -75,28 +93,44 @@
    "t": 0.3
   },
   {
-   "do": "give",
+   "do": "move",
    "with": "n02",
-   "gap": 0.1,
-   "who": "eng",
-   "id": "cmh",
-   "prop": "cam21"
-  },
-  {
-   "do": "stow",
-   "with": "n02",
-   "gap": 1.8,
-   "id": "cmh"
+   "gap": 0.3,
+   "id": "ct",
+   "x": 880,
+   "y": 760,
+   "dur": 0.8,
+   "ease": "inOut"
   },
   {
    "do": "spawn",
    "with": "n02",
-   "gap": 1.8,
-   "id": "cm",
-   "prop": "cam21",
-   "x": 1010,
+   "gap": 1.4,
+   "id": "bk",
+   "prop": "book21",
+   "x": 870,
    "y": 760,
-   "layer": "back"
+   "layer": "front"
+  },
+  {
+   "do": "move",
+   "with": "n02",
+   "gap": 1.6,
+   "id": "bk",
+   "x": 740,
+   "y": 980,
+   "dur": 1.0,
+   "ease": "in"
+  },
+  {
+   "do": "move",
+   "with": "n02",
+   "gap": 2.5,
+   "id": "ct",
+   "x": 790,
+   "y": 980,
+   "dur": 0.8,
+   "ease": "inOut"
   },
   {
    "do": "say",
@@ -106,33 +140,51 @@
    "gap": 0.25
   },
   {
-   "do": "walk",
+   "do": "remove",
    "with": "n03",
-   "gap": 0.2,
-   "who": "eng",
-   "x": -260,
-   "y": 0,
-   "dur": 1.8,
-   "face": "left"
-  },
-  {
-   "do": "walk",
-   "with": "n03",
-   "gap": 0.2,
-   "who": "bld",
-   "x": -260,
-   "y": 0,
-   "dur": 2.1,
-   "face": "left"
+   "gap": 0.0,
+   "id": "bk"
   },
   {
    "do": "spawn",
    "with": "n03",
-   "gap": 1.2,
-   "id": "nt",
-   "prop": "dark21",
-   "x": 0,
-   "y": 0,
+   "gap": 0.0,
+   "id": "bo",
+   "prop": "bko1",
+   "x": 730,
+   "y": 980,
+   "layer": "front"
+  },
+  {
+   "do": "remove",
+   "with": "n03",
+   "gap": 1.0,
+   "id": "bo"
+  },
+  {
+   "do": "spawn",
+   "with": "n03",
+   "gap": 1.0,
+   "id": "bo2",
+   "prop": "bko2",
+   "x": 730,
+   "y": 980,
+   "layer": "front"
+  },
+  {
+   "do": "remove",
+   "with": "n03",
+   "gap": 2.0,
+   "id": "bo2"
+  },
+  {
+   "do": "spawn",
+   "with": "n03",
+   "gap": 2.0,
+   "id": "bo3",
+   "prop": "bko1",
+   "x": 730,
+   "y": 980,
    "layer": "front"
   },
   {

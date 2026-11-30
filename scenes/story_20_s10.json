@@ -48,6 +48,17 @@
    "t": 0.3
   },
   {
+   "do": "inset",
+   "with": "n18",
+   "gap": 0.1,
+   "id": "ttl",
+   "prop": "ttl20c",
+   "x": 540,
+   "y": 430,
+   "scale": 1.3,
+   "dur": 2.6
+  },
+  {
    "do": "pose",
    "with": "n18",
    "gap": 0.3,

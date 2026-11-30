@@ -99,12 +99,12 @@
    "gap": 0.3,
    "who": "bld",
    "pose": "point",
-   "dur": 2.5
+   "dur": 2.0
   },
   {
    "do": "spawn",
    "with": "n04",
-   "gap": 2.0,
+   "gap": 1.5,
    "id": "q",
    "prop": "qm22",
    "x": 762,
@@ -114,7 +114,7 @@
   {
    "do": "remove",
    "with": "n04",
-   "gap": 3.6,
+   "gap": 3.0,
    "id": "q"
   },
   {
@@ -156,7 +156,7 @@
    "gap": 0.2,
    "who": "eng",
    "emotion": "neutral",
-   "dur": 2.5
+   "dur": 2.0
   },
   {
    "do": "emote",
