@@ -1,0 +1,176 @@
+{
+ "id": "story_22_s04",
+ "start": {
+  "location": "office",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": 120,
+    "face": "right"
+   },
+   "bld": {
+    "x": 980,
+    "face": "left"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "vd",
+   "prop": "void20",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "pp",
+   "prop": "paper22",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "a",
+   "prop": "rm_k",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "b",
+   "prop": "rm_l",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "c",
+   "prop": "rm_b",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "d",
+   "prop": "rm_c",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "w",
+   "prop": "rm_w",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "dr",
+   "prop": "door22",
+   "x": 540,
+   "y": 640,
+   "layer": "front"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n06",
+   "t": 0.3
+  },
+  {
+   "do": "spawn",
+   "with": "n06",
+   "gap": 0.2,
+   "id": "ct",
+   "prop": "cat17",
+   "x": 760,
+   "y": 250,
+   "layer": "front"
+  },
+  {
+   "do": "move",
+   "with": "n06",
+   "gap": 0.4,
+   "id": "ct",
+   "x": 760,
+   "y": 890,
+   "dur": 0.7,
+   "ease": "in"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n07",
+   "after": "n06",
+   "gap": 0.25
+  },
+  {
+   "do": "spawn",
+   "with": "n07",
+   "gap": 0.5,
+   "id": "rg",
+   "prop": "ring22",
+   "x": 762,
+   "y": 850,
+   "layer": "front",
+   "scale": 0.6
+  },
+  {
+   "do": "move",
+   "with": "n07",
+   "gap": 0.5,
+   "id": "rg",
+   "scale": 1.0,
+   "dur": 0.5
+  },
+  {
+   "do": "emote",
+   "with": "n07",
+   "gap": 0.3,
+   "who": "bld",
+   "emotion": "surprised",
+   "dur": 2.5
+  },
+  {
+   "do": "emote",
+   "with": "n07",
+   "gap": 0.3,
+   "who": "eng",
+   "emotion": "surprised",
+   "dur": 2.5
+  },
+  {
+   "do": "emote",
+   "after": "n07",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

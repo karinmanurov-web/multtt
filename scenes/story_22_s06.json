@@ -1,0 +1,201 @@
+{
+ "id": "story_22_s06",
+ "start": {
+  "location": "office",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": 120,
+    "face": "right"
+   },
+   "bld": {
+    "x": 980,
+    "face": "left"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "vd",
+   "prop": "void20",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "pp",
+   "prop": "paper22",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "a",
+   "prop": "rm_k",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "b",
+   "prop": "rm_l",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "c",
+   "prop": "rm_b",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "d",
+   "prop": "rm_c",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "w",
+   "prop": "rm_w",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "dr",
+   "prop": "door22",
+   "x": 540,
+   "y": 640,
+   "layer": "front"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "rg",
+   "prop": "ring22",
+   "x": 762,
+   "y": 850,
+   "layer": "front"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "ct",
+   "prop": "cat17",
+   "x": 760,
+   "y": 890,
+   "layer": "front"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n10",
+   "t": 0.3
+  },
+  {
+   "do": "remove",
+   "with": "n10",
+   "gap": 0.4,
+   "id": "w"
+  },
+  {
+   "do": "remove",
+   "with": "n10",
+   "gap": 0.4,
+   "id": "rg"
+  },
+  {
+   "do": "spawn",
+   "with": "n10",
+   "gap": 0.8,
+   "id": "w2",
+   "prop": "rm_w2",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "do": "remove",
+   "with": "n10",
+   "gap": 0.4,
+   "id": "dr"
+  },
+  {
+   "do": "spawn",
+   "with": "n10",
+   "gap": 0.4,
+   "id": "dr2",
+   "prop": "door22",
+   "x": 540,
+   "y": 640,
+   "layer": "front"
+  },
+  {
+   "do": "pose",
+   "with": "n10",
+   "gap": 0.3,
+   "who": "eng",
+   "pose": "point",
+   "dur": 2.0
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n11",
+   "after": "n10",
+   "gap": 0.25
+  },
+  {
+   "do": "emote",
+   "with": "n11",
+   "gap": 0.2,
+   "who": "eng",
+   "emotion": "smug",
+   "dur": 3.0
+  },
+  {
+   "do": "emote",
+   "with": "n11",
+   "gap": 0.2,
+   "who": "bld",
+   "emotion": "happy",
+   "dur": 3.0
+  },
+  {
+   "do": "emote",
+   "after": "n11",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

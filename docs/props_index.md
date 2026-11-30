@@ -75,7 +75,7 @@
 - **dark**: `dark` 1700×2600; `dark20` 7000×4800 up; `dark21` 7000×4800 up
 - **desk**: `desk19` 480×460 up
 - **dirt**: `dirt_big` 350×160; `dirt_pile` 270×150; `dirt_strip` 3600×112
-- **door**: `door_closed` 228×575; `door_cut` 228×485; `door_open` 228×575; `door_step` 184×46 up
+- **door**: `door22` 100×85 up; `door_closed` 228×575; `door_cut` 228×485; `door_open` 228×575; `door_step` 184×46 up
 - **dozer**: `dozer` 876×528; `dozer_seat` 160×160
 - **drill**: `drill` 380×200 рука
 - **drop**: `drop` 14×22 up
@@ -143,6 +143,7 @@
 - **nails**: `nails` 46×276
 - **night**: `night_dim` 1180×1710 up; `night_dim2` 1180×1710 up; `night_out` 6000×2956 up
 - **no**: `no_steps` 480×480 up
+- **paper**: `paper22` 660×500 up
 - **patch**: `patch` 250×40
 - **paver**: `paver` 760×530; `paver_seat` 150×160
 - **phone**: `phone` 40×72 up
@@ -159,6 +160,7 @@
 - **puddle**: `puddle` 320×44; `puddle_b` 300×40
 - **pump**: `pump` 96×78 up; `pump_dead` 68×78 up; `pump_off` 96×78 up; `pump_ov` — up
 - **px**: `px_idle` 228×316 up; `px_run` 228×316 up; `px_sit` 228×294 up
+- **qm**: `qm22` — up
 - **rad**: `rad` 124×118 up; `rad_bubbles` — up; `rad_shake` — up
 - **rail**: `rail` 412×84 up; `rail_A` 460×500 up
 - **rain**: `rain` —
@@ -169,6 +171,8 @@
 - **red**: `red_pen` 8×104
 - **reeds**: `reeds` 64×130 up
 - **ret**: `ret_wall` 410×642 up
+- **ring**: `ring22` 220×140 up
+- **rm**: `rm_b` 240×220 up; `rm_c` 360×220 up; `rm_k` 240×220 up; `rm_l` 360×220 up; `rm_w` 160×220 up; `rm_w2` 140×110 up
 - **road**: `road_seg` 244×112; `road_wide` 4000×146 up
 - **roll**: `roll` 36×131 up
 - **roller**: `roller` 720×408; `roller_seat` 150×160

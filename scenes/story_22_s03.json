@@ -1,0 +1,170 @@
+{
+ "id": "story_22_s03",
+ "start": {
+  "location": "office",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": 120,
+    "face": "right"
+   },
+   "bld": {
+    "x": 980,
+    "face": "left"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "vd",
+   "prop": "void20",
+   "x": 0,
+   "y": 0,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "pp",
+   "prop": "paper22",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "a",
+   "prop": "rm_k",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "b",
+   "prop": "rm_l",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "c",
+   "prop": "rm_b",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "d",
+   "prop": "rm_c",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "dr",
+   "prop": "door22",
+   "x": 540,
+   "y": 640,
+   "layer": "front"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n04",
+   "t": 0.3
+  },
+  {
+   "do": "pose",
+   "with": "n04",
+   "gap": 0.3,
+   "who": "bld",
+   "pose": "point",
+   "dur": 2.5
+  },
+  {
+   "do": "spawn",
+   "with": "n04",
+   "gap": 2.0,
+   "id": "q",
+   "prop": "qm22",
+   "x": 762,
+   "y": 600,
+   "layer": "front"
+  },
+  {
+   "do": "remove",
+   "with": "n04",
+   "gap": 3.6,
+   "id": "q"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n05",
+   "after": "n04",
+   "gap": 0.25
+  },
+  {
+   "do": "spawn",
+   "with": "n05",
+   "gap": 0.8,
+   "id": "w",
+   "prop": "rm_w",
+   "x": 540,
+   "y": 640,
+   "layer": "back"
+  },
+  {
+   "do": "remove",
+   "with": "n05",
+   "gap": 0.8,
+   "id": "dr"
+  },
+  {
+   "do": "spawn",
+   "with": "n05",
+   "gap": 0.8,
+   "id": "dr2",
+   "prop": "door22",
+   "x": 540,
+   "y": 640,
+   "layer": "front"
+  },
+  {
+   "do": "emote",
+   "with": "n05",
+   "gap": 0.2,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 2.5
+  },
+  {
+   "do": "emote",
+   "after": "n05",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 0.9
+  }
+ ]
+}

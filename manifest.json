@@ -1503,6 +1503,62 @@
    "langs": {
     "ru": "lang/story_21.ru.json"
    }
+  },
+  {
+   "id": "story_22_s01",
+   "title": "Сюжет №22 · Вход через санузел · s01 · Хук",
+   "file": "scenes/story_22_s01.json",
+   "langs": {
+    "ru": "lang/story_22.ru.json"
+   }
+  },
+  {
+   "id": "story_22_s02",
+   "title": "Сюжет №22 · Вход через санузел · s02 · План [BLUEPRINT]",
+   "file": "scenes/story_22_s02.json",
+   "langs": {
+    "ru": "lang/story_22.ru.json"
+   }
+  },
+  {
+   "id": "story_22_s03",
+   "title": "Сюжет №22 · Вход через санузел · s03 · Санузел [BLUEPRINT]",
+   "file": "scenes/story_22_s03.json",
+   "langs": {
+    "ru": "lang/story_22.ru.json"
+   }
+  },
+  {
+   "id": "story_22_s04",
+   "title": "Сюжет №22 · Вход через санузел · s04 · Кот [BLUEPRINT]",
+   "file": "scenes/story_22_s04.json",
+   "langs": {
+    "ru": "lang/story_22.ru.json"
+   }
+  },
+  {
+   "id": "story_22_s05",
+   "title": "Сюжет №22 · Вход через санузел · s05 · Осознание [BLUEPRINT]",
+   "file": "scenes/story_22_s05.json",
+   "langs": {
+    "ru": "lang/story_22.ru.json"
+   }
+  },
+  {
+   "id": "story_22_s06",
+   "title": "Сюжет №22 · Вход через санузел · s06 · Переделка [BLUEPRINT]",
+   "file": "scenes/story_22_s06.json",
+   "langs": {
+    "ru": "lang/story_22.ru.json"
+   }
+  },
+  {
+   "id": "story_22_s07",
+   "title": "Сюжет №22 · Вход через санузел · s07 · Финал",
+   "file": "scenes/story_22_s07.json",
+   "langs": {
+    "ru": "lang/story_22.ru.json"
+   }
   }
  ]
 }

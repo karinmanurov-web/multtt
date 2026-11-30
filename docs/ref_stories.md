@@ -113,3 +113,6 @@ Props: фундаменты `gf_a` (норма), `gf_b` (мельче/уже), `
 
 ## №21 · Ночная смена (8 сцен, ~63 с)
 Props (s21lib): shelf21, book21, bko1/bko2, cam21, dark21, glow21, zz21, food21, books2, bpscr_bad/ok. Генераторы: tools/gen/s21lib.py, s21scenes.py. Сцены s03–s06 — под фильтр CCTV.
+
+## №22 · Вход через санузел (7 сцен, ~55 с)
+Props (s22lib): paper22, rm_k/rm_l/rm_b/rm_c/rm_w/rm_w2 (комнаты с подписями), door22, ring22, qm22; фон void20. Сцены s02–s06 — под фильтр blueprint.

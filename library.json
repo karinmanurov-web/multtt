@@ -275616,6 +275616,284 @@
         }
       ],
       "upright": true
+    },
+    "paper22": {
+      "grip": [
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "t": "rect",
+          "x": -330,
+          "y": -250,
+          "w": 660,
+          "h": 500,
+          "fill": "#ffffff",
+          "r": 6,
+          "stroke": "#1e1b26",
+          "sw": 6
+        }
+      ],
+      "upright": true
+    },
+    "rm_k": {
+      "grip": [
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "t": "rect",
+          "x": -300,
+          "y": -220,
+          "w": 240,
+          "h": 220,
+          "fill": "#ffffff",
+          "stroke": "#1e1b26",
+          "sw": 8
+        },
+        {
+          "t": "text",
+          "x": -180.0,
+          "y": -100.0,
+          "key": "kit_t",
+          "size": 34,
+          "fill": "#1e1b26",
+          "align": "center"
+        }
+      ],
+      "upright": true
+    },
+    "rm_l": {
+      "grip": [
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "t": "rect",
+          "x": -60,
+          "y": -220,
+          "w": 360,
+          "h": 220,
+          "fill": "#ffffff",
+          "stroke": "#1e1b26",
+          "sw": 8
+        },
+        {
+          "t": "text",
+          "x": 120.0,
+          "y": -100.0,
+          "key": "liv_t",
+          "size": 34,
+          "fill": "#1e1b26",
+          "align": "center"
+        }
+      ],
+      "upright": true
+    },
+    "rm_b": {
+      "grip": [
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "t": "rect",
+          "x": -300,
+          "y": 0,
+          "w": 240,
+          "h": 220,
+          "fill": "#ffffff",
+          "stroke": "#1e1b26",
+          "sw": 8
+        },
+        {
+          "t": "text",
+          "x": -180.0,
+          "y": 120.0,
+          "key": "bed_t",
+          "size": 34,
+          "fill": "#1e1b26",
+          "align": "center"
+        }
+      ],
+      "upright": true
+    },
+    "rm_c": {
+      "grip": [
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "t": "rect",
+          "x": -60,
+          "y": 0,
+          "w": 360,
+          "h": 220,
+          "fill": "#ffffff",
+          "stroke": "#1e1b26",
+          "sw": 8
+        },
+        {
+          "t": "text",
+          "x": 120.0,
+          "y": 120.0,
+          "key": "cor_t",
+          "size": 34,
+          "fill": "#1e1b26",
+          "align": "center"
+        }
+      ],
+      "upright": true
+    },
+    "rm_w": {
+      "grip": [
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 140,
+          "y": 0,
+          "w": 160,
+          "h": 220,
+          "fill": "#ffffff",
+          "stroke": "#1e1b26",
+          "sw": 8
+        },
+        {
+          "t": "text",
+          "x": 220.0,
+          "y": 120.0,
+          "key": "wc_t",
+          "size": 34,
+          "fill": "#1e1b26",
+          "align": "center"
+        }
+      ],
+      "upright": true
+    },
+    "rm_w2": {
+      "grip": [
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "t": "rect",
+          "x": -60,
+          "y": 0,
+          "w": 140,
+          "h": 110,
+          "fill": "#ffffff",
+          "stroke": "#1e1b26",
+          "sw": 8
+        },
+        {
+          "t": "text",
+          "x": 10.0,
+          "y": 65.0,
+          "key": "wc_t",
+          "size": 34,
+          "fill": "#1e1b26",
+          "align": "center"
+        }
+      ],
+      "upright": true
+    },
+    "door22": {
+      "grip": [
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "t": "rect",
+          "x": 170,
+          "y": 205,
+          "w": 100,
+          "h": 30,
+          "fill": "#ffffff"
+        },
+        {
+          "t": "line",
+          "x1": 170,
+          "y1": 220,
+          "x2": 270,
+          "y2": 220,
+          "stroke": "#ffffff",
+          "sw": 16
+        },
+        {
+          "t": "line",
+          "x1": 170,
+          "y1": 220,
+          "x2": 170,
+          "y2": 150,
+          "stroke": "#1e1b26",
+          "sw": 6
+        },
+        {
+          "t": "line",
+          "x1": 170,
+          "y1": 150,
+          "x2": 225,
+          "y2": 172,
+          "stroke": "#1e1b26",
+          "sw": 3
+        },
+        {
+          "t": "text",
+          "x": 220,
+          "y": 262,
+          "key": "in_t",
+          "size": 28,
+          "fill": "#1e1b26",
+          "align": "center"
+        }
+      ],
+      "upright": true
+    },
+    "ring22": {
+      "grip": [
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "t": "ellipse",
+          "x": 0,
+          "y": 0,
+          "rx": 110,
+          "ry": 70,
+          "fill": null,
+          "stroke": "#ff2d2d",
+          "sw": 10
+        }
+      ],
+      "upright": true
+    },
+    "qm22": {
+      "grip": [
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "t": "text",
+          "x": 0,
+          "y": 0,
+          "key": "q_t",
+          "size": 90,
+          "fill": "#ff2d2d",
+          "align": "center"
+        }
+      ],
+      "upright": true
     }
   }
 }
