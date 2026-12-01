@@ -78,15 +78,49 @@
    "who": "narr",
    "line": "n01",
    "after": "n00",
-   "gap": 0.6
+   "gap": 0.5
+  },
+  {
+   "do": "spawn",
+   "with": "n01",
+   "gap": 0.6,
+   "id": "b1",
+   "prop": "bb23bI",
+   "x": 250,
+   "y": 650,
+   "layer": "front",
+   "scale": 1.1
+  },
+  {
+   "do": "remove",
+   "with": "n01",
+   "gap": 2.6,
+   "id": "b1"
+  },
+  {
+   "do": "spawn",
+   "with": "n01",
+   "gap": 2.8,
+   "id": "b2",
+   "prop": "bb23bJ",
+   "x": 740,
+   "y": 920,
+   "layer": "front",
+   "scale": 1.1
+  },
+  {
+   "do": "remove",
+   "with": "n01",
+   "gap": 4.8,
+   "id": "b2"
   },
   {
    "do": "emote",
    "with": "n01",
-   "gap": 0.3,
+   "gap": 3.0,
    "who": "eng",
    "emotion": "surprised",
-   "dur": 2.5
+   "dur": 2.0
   },
   {
    "do": "emote",
@@ -94,7 +128,7 @@
    "gap": 0,
    "who": "eng",
    "emotion": "neutral",
-   "dur": 1.6
+   "dur": 1.0
   }
  ]
 }

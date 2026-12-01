@@ -42,15 +42,8 @@
    "layer": "front"
   },
   {
-   "do": "say",
-   "who": "narr",
-   "line": "n02",
-   "t": 0.3
-  },
-  {
+   "t": 0.2,
    "do": "spawn",
-   "with": "n02",
-   "gap": 0.2,
    "id": "rn",
    "prop": "rain",
    "x": 0,
@@ -60,9 +53,23 @@
   {
    "do": "say",
    "who": "narr",
+   "line": "n02",
+   "t": 0.3
+  },
+  {
+   "do": "pose",
+   "with": "n02",
+   "gap": 0.3,
+   "who": "eng",
+   "pose": "hands_up",
+   "dur": 1.5
+  },
+  {
+   "do": "say",
+   "who": "narr",
    "line": "n03",
    "after": "n02",
-   "gap": 0.6
+   "gap": 0.5
   },
   {
    "do": "spawn",
@@ -78,18 +85,41 @@
   {
    "do": "emote",
    "with": "n03",
-   "gap": 0.3,
+   "gap": 0.5,
    "who": "bld",
    "emotion": "surprised",
    "dur": 2.0
   },
   {
-   "do": "emote",
+   "do": "say",
+   "who": "narr",
+   "line": "n04",
    "after": "n03",
+   "gap": 0.5
+  },
+  {
+   "do": "give",
+   "with": "n04",
+   "gap": 0.2,
+   "who": "bld",
+   "id": "sv",
+   "prop": "shovel"
+  },
+  {
+   "do": "pose",
+   "with": "n04",
+   "gap": 0.5,
+   "who": "bld",
+   "pose": "rake",
+   "dur": 2.5
+  },
+  {
+   "do": "emote",
+   "after": "n04",
    "gap": 0,
    "who": "eng",
    "emotion": "neutral",
-   "dur": 1.6
+   "dur": 0.6
   }
  ]
 }

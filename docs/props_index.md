@@ -30,7 +30,7 @@
 - **badge**: `badge19` 440×520 up
 - **ball**: `ball` 56×56
 - **base**: `base_seg` 244×266
-- **bb**: `bb19b` 385×120 up; `bb19e` 616×166 up; `bb20a` 346×120 up; `bb20b` 484×166 up; `bb_disc` 238×110 up; `bb_l` 301×110 up; `bb_l2` 385×110 up; `bb_last` 448×110 up; `bb_nice` 259×110 up; `bb_ok` 406×110 up; `bb_out` 385×110 up; `bb_sofa` 406×110 up; `bb_tree` 364×110 up; `bb_u` 280×110 up
+- **bb**: `bb19b` 385×120 up; `bb19e` 616×166 up; `bb20a` 346×120 up; `bb20b` 484×166 up; `bb23bA` 385×120 up; `bb23bB` 301×120 up; `bb23bC` 427×120 up; `bb23bD` 469×120 up; `bb23bE` 259×120 up; `bb23bF` 217×120 up; `bb23bG` 343×120 up; `bb23bI` 385×120 up; `bb23bJ` 175×120 up; `bb23bK` 301×120 up; `bb23bL` 175×120 up; `bb_disc` 238×110 up; `bb_l` 301×110 up; `bb_l2` 385×110 up; `bb_last` 448×110 up; `bb_nice` 259×110 up; `bb_ok` 406×110 up; `bb_out` 385×110 up; `bb_sofa` 406×110 up; `bb_tree` 364×110 up; `bb_u` 280×110 up
 - **bike**: `bike_rider` 126×198 up
 - **bill**: `bill17` 720×460 up; `bill_flat` 96×5 up; `bill_v1` 580×760 up; `bill_v2` 580×760 up; `bill_v3` 580×760 up; `bill_v4` 580×760 up; `bill_w1` 580×860 up; `bill_w2` 580×860 up; `bill_w3` 580×860 up; `bill_w4` 580×860 up
 - **bk**: `bk_cmp` 720×460 up

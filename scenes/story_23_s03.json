@@ -13,12 +13,12 @@
     "sy": 0.8
    },
    "eng": {
-    "x": 250,
+    "x": 150,
     "face": "right"
    },
    "bld": {
-    "x": -300,
-    "face": "right"
+    "x": 470,
+    "face": "left"
    }
   }
  },
@@ -44,15 +44,6 @@
   {
    "t": 0,
    "do": "spawn",
-   "id": "kt",
-   "prop": "kettle",
-   "x": 860,
-   "y": 980,
-   "layer": "back"
-  },
-  {
-   "t": 0,
-   "do": "spawn",
    "id": "ct",
    "prop": "cat17",
    "x": 640,
@@ -61,65 +52,107 @@
   },
   {
    "t": 0,
-   "do": "give",
+   "do": "spawn",
+   "id": "cu",
+   "prop": "cup",
+   "x": 780,
+   "y": 980,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "nt",
+   "prop": "dark21",
+   "x": 0,
+   "y": 0,
+   "layer": "front"
+  },
+  {
+   "t": 0,
+   "do": "pose",
    "who": "eng",
-   "id": "cp",
-   "prop": "cup"
+   "pose": "sit_slump",
+   "dur": 8.0
+  },
+  {
+   "t": 0,
+   "do": "pose",
+   "who": "bld",
+   "pose": "arms_cross",
+   "dur": 8.0
   },
   {
    "do": "say",
    "who": "narr",
-   "line": "n04",
+   "line": "n06",
    "t": 0.3
   },
   {
-   "do": "give",
-   "with": "n04",
-   "gap": 0.0,
-   "who": "bld",
-   "id": "rl",
-   "prop": "roll"
-  },
-  {
-   "do": "walk",
-   "with": "n04",
-   "gap": 0.1,
-   "who": "bld",
-   "x": 470,
-   "y": 0,
-   "dur": 2.4,
-   "face": "right"
-  },
-  {
-   "do": "emote",
-   "with": "n04",
-   "gap": 0.2,
-   "who": "eng",
-   "emotion": "surprised",
-   "dur": 2.5
+   "do": "move",
+   "with": "n06",
+   "gap": 0.5,
+   "id": "ct",
+   "x": 720,
+   "dur": 1.4,
+   "ease": "inOut"
   },
   {
    "do": "say",
    "who": "narr",
-   "line": "n05",
-   "after": "n04",
-   "gap": 0.6
+   "line": "n07",
+   "after": "n06",
+   "gap": 0.5
   },
   {
-   "do": "pose",
-   "with": "n05",
+   "do": "move",
+   "with": "n07",
    "gap": 0.2,
-   "who": "eng",
-   "pose": "facepalm",
-   "dur": 3.0
+   "id": "ct",
+   "x": 770,
+   "dur": 0.5
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n08",
+   "after": "n07",
+   "gap": 0.5
+  },
+  {
+   "do": "move",
+   "with": "n08",
+   "gap": 0.1,
+   "id": "cu",
+   "x": 850,
+   "y": 1250,
+   "dur": 0.55,
+   "ease": "in",
+   "rot": 240
+  },
+  {
+   "do": "fx",
+   "with": "n08",
+   "gap": 0.65,
+   "kind": "dust",
+   "x": 850,
+   "y": 1250,
+   "dur": 0.8
+  },
+  {
+   "do": "shake",
+   "with": "n08",
+   "gap": 0.65,
+   "dur": 0.5,
+   "amp": 14
   },
   {
    "do": "emote",
-   "after": "n05",
+   "after": "n08",
    "gap": 0,
    "who": "eng",
    "emotion": "neutral",
-   "dur": 2.0
+   "dur": 0.6
   }
  ]
 }

@@ -69,12 +69,29 @@
    "who": "narr",
    "line": "n01",
    "after": "n00",
-   "gap": 0.6
+   "gap": 0.5
   },
   {
    "do": "spawn",
    "with": "n01",
-   "gap": 0.3,
+   "gap": 0.2,
+   "id": "b1",
+   "prop": "bb23bE",
+   "x": 400,
+   "y": 650,
+   "layer": "front",
+   "scale": 1.1
+  },
+  {
+   "do": "remove",
+   "with": "n01",
+   "gap": 2.0,
+   "id": "b1"
+  },
+  {
+   "do": "spawn",
+   "with": "n01",
+   "gap": 1.5,
    "id": "gp",
    "prop": "gravel_pile",
    "x": 760,
@@ -84,8 +101,17 @@
   {
    "do": "remove",
    "with": "n01",
-   "gap": 0.3,
+   "gap": 1.5,
    "id": "pd"
+  },
+  {
+   "do": "fx",
+   "with": "n01",
+   "gap": 1.5,
+   "kind": "dust",
+   "x": 760,
+   "y": 1250,
+   "dur": 0.8
   },
   {
    "do": "emote",
@@ -93,7 +119,7 @@
    "gap": 0,
    "who": "eng",
    "emotion": "neutral",
-   "dur": 1.6
+   "dur": 0.8
   }
  ]
 }

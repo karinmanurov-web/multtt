@@ -73,12 +73,12 @@
   {
    "do": "say",
    "who": "narr",
-   "line": "n02",
+   "line": "n03",
    "t": 0.3
   },
   {
    "do": "move",
-   "with": "n02",
+   "with": "n03",
    "gap": 0.3,
    "id": "mm",
    "rot": 360,
@@ -86,42 +86,72 @@
   },
   {
    "do": "move",
-   "with": "n02",
+   "with": "n03",
    "gap": 0.3,
    "id": "hh",
-   "rot": 120,
+   "rot": 110,
    "dur": 1.6
   },
   {
    "do": "say",
    "who": "narr",
-   "line": "n03",
-   "after": "n02",
-   "gap": 0.6
+   "line": "n04",
+   "after": "n03",
+   "gap": 0.5
   },
   {
    "do": "move",
-   "with": "n03",
+   "with": "n04",
    "gap": 0.0,
    "id": "mm",
-   "rot": 1440,
+   "rot": 1080,
    "dur": 2.4
   },
   {
    "do": "move",
-   "with": "n03",
+   "with": "n04",
    "gap": 0.0,
    "id": "hh",
-   "rot": 210,
+   "rot": 170,
    "dur": 2.4
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n05",
+   "after": "n04",
+   "gap": 0.5
+  },
+  {
+   "do": "move",
+   "with": "n05",
+   "gap": 0.0,
+   "id": "mm",
+   "rot": 1800,
+   "dur": 2.4
+  },
+  {
+   "do": "move",
+   "with": "n05",
+   "gap": 0.0,
+   "id": "hh",
+   "rot": 250,
+   "dur": 2.4
+  },
+  {
+   "do": "shake",
+   "with": "n05",
+   "gap": 1.5,
+   "dur": 0.6,
+   "amp": 10
   },
   {
    "do": "emote",
-   "after": "n03",
+   "after": "n05",
    "gap": 0,
    "who": "eng",
    "emotion": "neutral",
-   "dur": 1.6
+   "dur": 0.8
   }
  ]
 }

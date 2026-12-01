@@ -86,14 +86,66 @@
    "who": "narr",
    "line": "n01",
    "after": "n00",
-   "gap": 0.6
+   "gap": 0.5
   },
   {
-   "do": "pose",
+   "do": "give",
    "with": "n01",
-   "gap": 0.2,
+   "gap": 0.0,
+   "who": "bld",
+   "id": "rl",
+   "prop": "roll"
+  },
+  {
+   "do": "walk",
+   "with": "n01",
+   "gap": 0.1,
+   "who": "bld",
+   "x": 470,
+   "y": 0,
+   "dur": 2.6,
+   "face": "right"
+  },
+  {
+   "do": "spawn",
+   "with": "n01",
+   "gap": 3.0,
+   "id": "b1",
+   "prop": "bb23bA",
+   "x": 470,
+   "y": 650,
+   "layer": "front",
+   "scale": 1.1
+  },
+  {
+   "do": "remove",
+   "with": "n01",
+   "gap": 4.8,
+   "id": "b1"
+  },
+  {
+   "do": "spawn",
+   "with": "n01",
+   "gap": 5.0,
+   "id": "b2",
+   "prop": "bb23bB",
+   "x": 250,
+   "y": 650,
+   "layer": "front",
+   "scale": 1.1
+  },
+  {
+   "do": "remove",
+   "with": "n01",
+   "gap": 6.8,
+   "id": "b2"
+  },
+  {
+   "do": "emote",
+   "with": "n01",
+   "gap": 3.0,
    "who": "eng",
-   "pose": "sit",
+   "emotion": "surprised",
    "dur": 2.0
   },
   {
@@ -102,7 +154,7 @@
    "gap": 0,
    "who": "eng",
    "emotion": "neutral",
-   "dur": 1.6
+   "dur": 1.2
   }
  ]
 }

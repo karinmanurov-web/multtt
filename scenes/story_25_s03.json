@@ -35,19 +35,10 @@
   {
    "t": 0,
    "do": "spawn",
-   "id": "hs",
-   "prop": "frame19",
-   "x": 760,
-   "y": 1250,
-   "layer": "back"
-  },
-  {
-   "t": 0,
-   "do": "spawn",
    "id": "ct",
    "prop": "cat_lie",
-   "x": 760,
-   "y": 776,
+   "x": 820,
+   "y": 1250,
    "layer": "back"
   },
   {
@@ -57,43 +48,97 @@
    "t": 0.3
   },
   {
-   "do": "pose",
+   "do": "spawn",
    "with": "n04",
-   "gap": 0.3,
-   "who": "eng",
-   "pose": "cheer",
-   "dur": 2.5
+   "gap": 0.5,
+   "id": "b1",
+   "prop": "bb23bK",
+   "x": 150,
+   "y": 650,
+   "layer": "front",
+   "scale": 1.1
+  },
+  {
+   "do": "remove",
+   "with": "n04",
+   "gap": 2.5,
+   "id": "b1"
   },
   {
    "do": "pose",
    "with": "n04",
    "gap": 0.3,
    "who": "bld",
-   "pose": "cheer",
-   "dur": 2.5
+   "pose": "shrug",
+   "dur": 2.0
   },
   {
    "do": "say",
    "who": "narr",
    "line": "n05",
    "after": "n04",
-   "gap": 0.6
+   "gap": 0.5
   },
   {
-   "do": "emote",
+   "do": "spawn",
    "with": "n05",
-   "gap": 0.2,
-   "who": "eng",
-   "emotion": "happy",
-   "dur": 3.0
+   "gap": 0.3,
+   "id": "hs",
+   "prop": "frame19",
+   "x": 820,
+   "y": 1250,
+   "layer": "back",
+   "scale": 0.3
   },
   {
-   "do": "emote",
+   "do": "move",
    "with": "n05",
-   "gap": 0.2,
-   "who": "bld",
-   "emotion": "happy",
-   "dur": 3.0
+   "gap": 0.3,
+   "id": "hs",
+   "scale": 1.0,
+   "dur": 0.7,
+   "ease": "out"
+  },
+  {
+   "do": "shake",
+   "with": "n05",
+   "gap": 0.9,
+   "dur": 0.5,
+   "amp": 14
+  },
+  {
+   "do": "fx",
+   "with": "n05",
+   "gap": 0.9,
+   "kind": "dust",
+   "x": 820,
+   "y": 1250,
+   "dur": 0.9
+  },
+  {
+   "do": "fx",
+   "with": "n05",
+   "gap": 0.9,
+   "kind": "stars",
+   "x": 820,
+   "y": 900,
+   "dur": 1.0
+  },
+  {
+   "do": "remove",
+   "with": "n05",
+   "gap": 1.0,
+   "id": "ct"
+  },
+  {
+   "do": "spawn",
+   "with": "n05",
+   "gap": 1.0,
+   "id": "ct2",
+   "prop": "cat_lie",
+   "x": 820,
+   "y": 776,
+   "layer": "back"
   },
   {
    "do": "emote",
@@ -101,7 +146,7 @@
    "gap": 0,
    "who": "eng",
    "emotion": "neutral",
-   "dur": 2.0
+   "dur": 0.6
   }
  ]
 }

@@ -66,9 +66,18 @@
    "ease": "inOut"
   },
   {
+   "do": "fx",
+   "with": "n02",
+   "gap": 1.0,
+   "kind": "dust",
+   "x": 640,
+   "y": 1250,
+   "dur": 0.6
+  },
+  {
    "do": "spawn",
    "with": "n02",
-   "gap": 2.0,
+   "gap": 2.2,
    "id": "m2",
    "prop": "mark_x",
    "x": 900,
@@ -78,18 +87,27 @@
   {
    "do": "move",
    "with": "n02",
-   "gap": 2.6,
+   "gap": 2.8,
    "id": "ct",
    "x": 900,
    "dur": 0.6,
    "ease": "inOut"
   },
   {
+   "do": "fx",
+   "with": "n02",
+   "gap": 3.4,
+   "kind": "dust",
+   "x": 900,
+   "y": 1250,
+   "dur": 0.6
+  },
+  {
    "do": "say",
    "who": "narr",
    "line": "n03",
    "after": "n02",
-   "gap": 0.6
+   "gap": 0.5
   },
   {
    "do": "spawn",
@@ -111,6 +129,50 @@
    "ease": "inOut"
   },
   {
+   "do": "fx",
+   "with": "n03",
+   "gap": 1.4,
+   "kind": "dust",
+   "x": 700,
+   "y": 1250,
+   "dur": 0.6
+  },
+  {
+   "do": "spawn",
+   "with": "n03",
+   "gap": 1.6,
+   "id": "m4",
+   "prop": "mark_x",
+   "x": 820,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "do": "move",
+   "with": "n03",
+   "gap": 2.1,
+   "id": "ct",
+   "x": 820,
+   "dur": 0.6,
+   "ease": "inOut"
+  },
+  {
+   "do": "fx",
+   "with": "n03",
+   "gap": 2.7,
+   "kind": "dust",
+   "x": 820,
+   "y": 1250,
+   "dur": 0.6
+  },
+  {
+   "t": 8.2,
+   "do": "fx",
+   "kind": "sweat",
+   "on": "eng",
+   "dur": 1.5
+  },
+  {
    "do": "pose",
    "with": "n03",
    "gap": 0.3,
@@ -124,7 +186,7 @@
    "gap": 0,
    "who": "eng",
    "emotion": "neutral",
-   "dur": 1.6
+   "dur": 0.6
   }
  ]
 }

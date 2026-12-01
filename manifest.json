@@ -1554,8 +1554,16 @@
   },
   {
    "id": "story_23_s03",
-   "title": "Сюжет №23 · Пять минут · s03 · Чертёж",
+   "title": "Сюжет №23 · Пять минут · s03 · Сон",
    "file": "scenes/story_23_s03.json",
+   "langs": {
+    "ru": "lang/story_23.ru.json"
+   }
+  },
+  {
+   "id": "story_23_s04",
+   "title": "Сюжет №23 · Пять минут · s04 · Подъём",
+   "file": "scenes/story_23_s04.json",
    "langs": {
     "ru": "lang/story_23.ru.json"
    }
@@ -1585,6 +1593,14 @@
    }
   },
   {
+   "id": "story_24_s04",
+   "title": "Сюжет №24 · Лужа · s04 · Пруд",
+   "file": "scenes/story_24_s04.json",
+   "langs": {
+    "ru": "lang/story_24.ru.json"
+   }
+  },
+  {
    "id": "story_25_s01",
    "title": "Сюжет №25 · Место для дома · s01 · План",
    "file": "scenes/story_25_s01.json",
@@ -1604,6 +1620,14 @@
    "id": "story_25_s03",
    "title": "Сюжет №25 · Место для дома · s03 · Дом",
    "file": "scenes/story_25_s03.json",
+   "langs": {
+    "ru": "lang/story_25.ru.json"
+   }
+  },
+  {
+   "id": "story_25_s04",
+   "title": "Сюжет №25 · Место для дома · s04 · Приёмка",
+   "file": "scenes/story_25_s04.json",
    "langs": {
     "ru": "lang/story_25.ru.json"
    }

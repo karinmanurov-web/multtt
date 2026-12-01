@@ -44,16 +44,6 @@
   {
    "t": 0,
    "do": "spawn",
-   "id": "pd",
-   "prop": "puddle",
-   "x": 300,
-   "y": 1264,
-   "layer": "front",
-   "scale": 2.2
-  },
-  {
-   "t": 0,
-   "do": "spawn",
    "id": "rn",
    "prop": "rain",
    "x": 0,
@@ -61,41 +51,84 @@
    "layer": "front"
   },
   {
-   "do": "say",
-   "who": "narr",
-   "line": "n04",
-   "t": 0.3
-  },
-  {
-   "do": "pose",
-   "with": "n04",
-   "gap": 0.3,
-   "who": "eng",
-   "pose": "facepalm",
-   "dur": 3.0
+   "t": 0,
+   "do": "spawn",
+   "id": "pd",
+   "prop": "puddle",
+   "x": 560,
+   "y": 1264,
+   "layer": "front",
+   "scale": 2.2
   },
   {
    "do": "say",
    "who": "narr",
    "line": "n05",
-   "after": "n04",
-   "gap": 0.6
+   "t": 0.3
   },
   {
-   "do": "emote",
+   "do": "move",
    "with": "n05",
-   "gap": 0.2,
-   "who": "bld",
-   "emotion": "surprised",
-   "dur": 3.0
+   "gap": 0.6,
+   "id": "pd",
+   "x": 300,
+   "dur": 1.2,
+   "ease": "inOut"
+  },
+  {
+   "do": "move",
+   "with": "n05",
+   "gap": 0.6,
+   "id": "pd",
+   "scale": 3.2,
+   "dur": 1.2
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n06",
+   "after": "n05",
+   "gap": 0.5
+  },
+  {
+   "do": "spawn",
+   "with": "n06",
+   "gap": 0.4,
+   "id": "b1",
+   "prop": "bb23bF",
+   "x": 150,
+   "y": 650,
+   "layer": "front",
+   "scale": 1.1
+  },
+  {
+   "do": "remove",
+   "with": "n06",
+   "gap": 2.2,
+   "id": "b1"
+  },
+  {
+   "t": 3.2,
+   "do": "fx",
+   "kind": "sweat",
+   "on": "eng",
+   "dur": 1.5
+  },
+  {
+   "do": "pose",
+   "with": "n06",
+   "gap": 0.3,
+   "who": "eng",
+   "pose": "facepalm",
+   "dur": 2.5
   },
   {
    "do": "emote",
-   "after": "n05",
+   "after": "n06",
    "gap": 0,
    "who": "eng",
    "emotion": "neutral",
-   "dur": 2.0
+   "dur": 0.6
   }
  ]
 }
