@@ -60,12 +60,15 @@
 - **cartridge**: `cartridge` 36×60 up рука
 - **cat**: `cat17` 68×112 up; `cat_hat` 68×116 up; `cat_lie` 130×72 up
 - **ceiling**: `ceiling` 1400×1700
+- **ch**: `ch23` 28×119 up
 - **chat**: `chat_lock` 720×460 up; `chat_ok` 720×460 up
 - **chimney**: `chimney` 68×1500 up
 - **clean**: `clean_tap` 110×130; `clean_tool` 250×40
 - **cliff**: `cliff` 1506×456 up
 - **clipboard**: `clipboard` 96×136 up
+- **clk**: `clk23` 460×460 up
 - **clock**: `clock_hour` 60×230; `clock_min` 52×316; `clock_sec` 24×340
+- **cm**: `cm23` 0×160 up
 - **coffee**: `coffee` 60×110 up рука
 - **cold**: `cold_living` 536×536 up; `cold_tint` 6400×4000 up; `cold_waves` — up
 - **cone**: `cone` 88×100 up рука

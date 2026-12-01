@@ -1,0 +1,108 @@
+{
+ "id": "story_23_s01",
+ "start": {
+  "location": "office",
+  "view": "main",
+  "chars": {
+   "narr": {
+    "type": "extra",
+    "x": 540,
+    "face": "left",
+    "hidden": true,
+    "shirt": "#24242a",
+    "sy": 0.8
+   },
+   "eng": {
+    "x": 250,
+    "face": "right"
+   },
+   "bld": {
+    "x": -300,
+    "face": "right"
+   }
+  }
+ },
+ "defs": {},
+ "beats": [
+  {
+   "t": 0,
+   "do": "camera",
+   "x": 540,
+   "y": 1000,
+   "zoom": 0.9,
+   "dur": 0.01
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "dk",
+   "prop": "desk19",
+   "x": 760,
+   "y": 1250,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "kt",
+   "prop": "kettle",
+   "x": 860,
+   "y": 980,
+   "layer": "back"
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "id": "ct",
+   "prop": "cat17",
+   "x": 640,
+   "y": 980,
+   "layer": "back"
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n00",
+   "t": 0.3
+  },
+  {
+   "do": "give",
+   "with": "n00",
+   "gap": 0.3,
+   "who": "eng",
+   "id": "cp",
+   "prop": "cup"
+  },
+  {
+   "do": "emote",
+   "with": "n00",
+   "gap": 0.3,
+   "who": "eng",
+   "emotion": "smug",
+   "dur": 2.0
+  },
+  {
+   "do": "say",
+   "who": "narr",
+   "line": "n01",
+   "after": "n00",
+   "gap": 0.6
+  },
+  {
+   "do": "pose",
+   "with": "n01",
+   "gap": 0.2,
+   "who": "eng",
+   "pose": "sit",
+   "dur": 2.0
+  },
+  {
+   "do": "emote",
+   "after": "n01",
+   "gap": 0,
+   "who": "eng",
+   "emotion": "neutral",
+   "dur": 1.6
+  }
+ ]
+}

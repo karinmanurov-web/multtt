@@ -116,3 +116,6 @@ Props (s21lib): shelf21, book21, bko1/bko2, cam21, dark21, glow21, zz21, food21,
 
 ## №22 · Вход через санузел (7 сцен, ~55 с)
 Props (s22lib): paper22, rm_k/rm_l/rm_b/rm_c/rm_w/rm_w2 (комнаты с подписями), door22, ring22, qm22; фон void20. Сцены s02–s06 — под фильтр blueprint.
+
+## №23–25 · короткие ролики (~25 с)
+Генератор tools/gen/s23scenes.py делает три сюжета по 3 сцены. Новые props: clk23 (циферблат), ch23/cm23 (стрелки, rot 0 = вверх). Цель — тест короткого формата (см. docs/series_format.md).

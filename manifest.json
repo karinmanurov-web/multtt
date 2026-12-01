@@ -1535,6 +1535,78 @@
    "langs": {
     "ru": "lang/story_22.ru.json"
    }
+  },
+  {
+   "id": "story_23_s01",
+   "title": "Сюжет №23 · Пять минут · s01 · Перерыв",
+   "file": "scenes/story_23_s01.json",
+   "langs": {
+    "ru": "lang/story_23.ru.json"
+   }
+  },
+  {
+   "id": "story_23_s02",
+   "title": "Сюжет №23 · Пять минут · s02 · Часы",
+   "file": "scenes/story_23_s02.json",
+   "langs": {
+    "ru": "lang/story_23.ru.json"
+   }
+  },
+  {
+   "id": "story_23_s03",
+   "title": "Сюжет №23 · Пять минут · s03 · Чертёж",
+   "file": "scenes/story_23_s03.json",
+   "langs": {
+    "ru": "lang/story_23.ru.json"
+   }
+  },
+  {
+   "id": "story_24_s01",
+   "title": "Сюжет №24 · Лужа · s01 · Лужа",
+   "file": "scenes/story_24_s01.json",
+   "langs": {
+    "ru": "lang/story_24.ru.json"
+   }
+  },
+  {
+   "id": "story_24_s02",
+   "title": "Сюжет №24 · Лужа · s02 · Дождь",
+   "file": "scenes/story_24_s02.json",
+   "langs": {
+    "ru": "lang/story_24.ru.json"
+   }
+  },
+  {
+   "id": "story_24_s03",
+   "title": "Сюжет №24 · Лужа · s03 · Под ногами",
+   "file": "scenes/story_24_s03.json",
+   "langs": {
+    "ru": "lang/story_24.ru.json"
+   }
+  },
+  {
+   "id": "story_25_s01",
+   "title": "Сюжет №25 · Место для дома · s01 · План",
+   "file": "scenes/story_25_s01.json",
+   "langs": {
+    "ru": "lang/story_25.ru.json"
+   }
+  },
+  {
+   "id": "story_25_s02",
+   "title": "Сюжет №25 · Место для дома · s02 · Колышки",
+   "file": "scenes/story_25_s02.json",
+   "langs": {
+    "ru": "lang/story_25.ru.json"
+   }
+  },
+  {
+   "id": "story_25_s03",
+   "title": "Сюжет №25 · Место для дома · s03 · Дом",
+   "file": "scenes/story_25_s03.json",
+   "langs": {
+    "ru": "lang/story_25.ru.json"
+   }
   }
  ]
 }
